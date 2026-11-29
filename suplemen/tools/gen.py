@@ -122,7 +122,7 @@ if VID == "1":
     s1b = E.say("s1b", 10.45, 20.35, clip=D_)    # Dr Pakar dekat Malaysia yang test/review Ddrops... saya sendiri pernah amalkan
     s2 = E.say("s2", 20.55, 37.95, clip=D_)      # vitamin D3, 1000 IU per drop, 1 drop sehari cukup, 180 drop = 6 bulan, agak lama
     s3 = E.say("s3", 47.25, 58.50, clip=D_)      # bentuk macam ni, 1 drop sehari, satu keluarga, bantu penyerapan kalsium, general health
-    s4 = E.say("s4", 103.05, 113.80, clip=D_)    # jerebu tak terkawal, matahari susah, anak-anak tak terdedah
+    s4 = E.say("s4", 103.05, 114.25, clip=D_)    # jerebu tak terkawal, matahari susah, anak-anak tak terdedah
     s5 = E.say("s5", 119.80, 123.05, clip=D_)    # terpaksalah ambil sedikit dalam bentuk supplement
     for s in (h, s1a, s1b, s2, s3, s4, s5): E.synced(s)
     m0, m1 = montage([("t175730", 0.8, 1.6), ("t175719", 1.2, 1.5)], ["1000 IU", "SETITIS SEHARI"])
@@ -179,14 +179,14 @@ if VID == "1":
 # ======================================================================== VIDEO 2: BLACK TURMERIC+ KIDZ
 if VID == "2":
     h = E.say("h", 34.00, 42.60, clip=B_)       # anak saya tak terkecuali, anak saya ada asma, keluarga kuat sejarah
-    s1 = E.say("s1", 20.75, 33.90, clip=B_)     # sepanjang jerebu 2 bulan, ramai datang klinik: susah nafas, batuk, sakit dada
-    s2 = E.say("s2", 43.20, 49.60, clip=B_)     # sepanjang jerebu saya utamakan sedikit supplement untuk anak
+    s1 = E.say("s1", 20.75, 34.05, clip=B_)     # sepanjang jerebu 2 bulan, ramai datang klinik: susah nafas, batuk, sakit dada
+    s2 = E.say("s2", 43.30, 48.65, clip=B_)     # sepanjang jerebu saya utamakan sedikit supplement untuk anak
     s3 = E.say("s3", 53.00, 59.70, clip=B_)     # tapi untuk anak saya nak jaga batuk supaya boleh pergi sekolah
     s4 = E.say("s4", 66.05, 68.80, clip=B_)     # antara yang saya amalkan adalah black turmeric for kids ni
     for s in (h, s1, s2, s3, s4): E.synced(s)
     m0, m1 = montage([("t175803", 0.6, 1.7), ("v012306", 0.6, 1.6), ("v012342", 1.0, 1.7)], ["BLACK TURMERIC+", "KIDZ", "TABLET KUNYAH"])
     s5 = E.say("s5", 98.05, 108.20, clip=B_)    # beli for kids dapat set, set biru dulu, ni oranye, dia suka tak? suka
-    s6 = E.say("s6", 110.05, 114.70, clip=B_)   # setiap kali anak ada simptom batuk saya start bagi
+    s6 = E.say("s6", 110.05, 115.15, clip=B_)   # setiap kali anak ada simptom batuk saya start bagi
     s7 = E.say("s7", 117.95, 126.10, clip=B_)   # saya bukan nak claim, cuma Alhamdulillah membantu sistem pernafasan anak saya
     s8 = E.say("s8", 130.35, 141.90, clip=B_)   # kalau tak batuk tak bagi sangat; nombor satu pemakanan & lifestyle
     s9 = E.say("s9", 142.25, 149.60, clip=B_)   # bila jerebu teruk, ambil sedikit supplement untuk support sistem
@@ -233,13 +233,13 @@ if VID == "2":
 
 # ======================================================================== VIDEO 3: BLACK TURMERIC DEWASA
 if VID == "3":
-    h = E.say("h", 22.85, 33.90, clip=B_)       # ramai datang klinik: simptom paru-paru, susah nafas, batuk, sakit dada
+    h = E.say("h", 22.85, 34.05, clip=B_)       # ramai datang klinik: simptom paru-paru, susah nafas, batuk, sakit dada
     s1 = E.say("s1", 20.75, 22.45, clip=B_)     # sepanjang jerebu dua bulan ni
     s2 = E.say("s2", 66.05, 72.95, clip=B_)     # kids ni dan untuk dewasa black turmeric yang biasa, dos berbeza
     for s in (h, s1, s2): E.synced(s)
     m0, m1 = montage([("t175813", 0.5, 1.8), ("t175813", 2.6, 1.7)], ["BLACK TURMERIC", "DEWASA"])
     s3 = E.say("s3", 73.30, 91.50, clip=B_)     # baru dapat set terbaru, yang lama tinggal sebiji/tiga biji, restock, combo
-    s4 = E.say("s4", 91.85, 97.80, clip=B_)     # beli dapat for kids & for adults, nak beli asing pun boleh
+    s4 = E.say("s4", 91.85, 98.30, clip=B_)     # beli dapat for kids & for adults, nak beli asing pun boleh
     s5 = E.say("s5", 117.95, 119.20, clip=B_)   # saya bukan nak claim apa-apa
     s6 = E.say("s6", 132.95, 141.90, clip=B_)   # tak nak utamakan supplement no.1; no.1 pemakanan, lifestyle
     s7 = E.say("s7", 142.25, 149.60, clip=B_)   # bila jerebu teruk, ambil sedikit supplement untuk support sistem
