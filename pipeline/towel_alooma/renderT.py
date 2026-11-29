@@ -5,9 +5,10 @@ import sys, os, json, math, subprocess, wave, re
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 ROOT = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ROOT)
-import t_videos as TV
+import importlib
+TV = importlib.import_module(os.environ.get("CFGMOD", "t_videos"))
 KEY = sys.argv[1]; CFG = TV.V[KEY]
-P = f"{ROOT}/p5"; SRC = f"{P}/src"; WORK = f"{P}/work/{KEY}"
+P = f"{ROOT}/" + getattr(TV, "PDIR", "p5"); SRC = f"{P}/src"; WORK = f"{P}/work/{KEY}"
 W, H, FPS = 1080, 1920, 30
 AQUA = (62, 200, 255); NAVY = (14, 32, 78); YEL = (255, 222, 60)
 FD = f"{ROOT}/fontsD"
@@ -55,6 +56,7 @@ for clip in sorted({sg["clip"] for sg in SEGS}):
         if t is None: continue
         core = w["w"].strip(",.?!").lower(); txt = w["w"]
         if core in TV.FIX: txt = re.sub(re.escape(core), TV.FIX[core], txt, flags=re.I)
+        if not re.sub(r"[^\w]", "", txt): continue
         WORDS.append({"w": txt, "t": t, "end": t + (w["e"] - w["s"])})
 WORDS.sort(key=lambda x: x["t"])
 KW = set(k.lower() for k in TV.KEYWORDS)
@@ -92,7 +94,7 @@ def chunk_layer(t, ybase):
         k = (txt, col)
         if k not in _wcache: _wcache[k] = word_img(txt, col)
         items.append((w, _wcache[k]))
-    sp = SUBF.getlength(" ")
+    sp = SUBF.getlength(" ") + 12   # outline eats into the gap
     tot = sum(f.getlength(w["w"].strip(",.?").upper()) for w, (im, pad, f) in items) + sp * (len(items) - 1)
     LW = int(max(W, tot + 240)); L = Image.new("RGBA", (LW, 300), (0, 0, 0, 0)); x = (LW - tot) / 2
     for w, (im, pad, f) in items:
@@ -204,6 +206,21 @@ def clip_frame(asset, u, dur):
                               f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps={FPS}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
         _clip_cache[k] = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
     fr = _clip_cache[k]; return fr[min(len(fr) - 1, int(u * FPS))]
+_img_cache = {}
+def img_layers(name):
+    """landscape photo: blurred full-bleed background + rounded photo card with shadow"""
+    if name not in _img_cache:
+        im = Image.open(f"{SRC}/{name}").convert("RGB")
+        r = max(W / im.width, H / im.height); bg = im.resize((int(im.width * r) + 1, int(im.height * r) + 1), Image.BICUBIC)
+        bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H)).filter(ImageFilter.GaussianBlur(28))
+        bg = Image.fromarray((np.array(bg).astype(np.float32) * 0.75).astype(np.uint8))
+        cw = 980; ch = int(im.height * cw / im.width); card = im.resize((cw, ch), Image.LANCZOS)
+        card = Image.fromarray(grade_bright(np.array(card))).convert("RGBA")
+        mk = Image.new("L", (cw, ch), 0); ImageDraw.Draw(mk).rounded_rectangle((0, 0, cw - 1, ch - 1), 36, fill=255); card.putalpha(mk)
+        sh = Image.new("RGBA", (cw + 120, ch + 120), (0, 0, 0, 0)); sm = Image.new("L", sh.size, 0)
+        ImageDraw.Draw(sm).rounded_rectangle((60, 75, 60 + cw, 75 + ch), 36, fill=150); sh.putalpha(sm.filter(ImageFilter.GaussianBlur(24)))
+        sh.alpha_composite(card, (60, 60)); _img_cache[name] = (bg, sh)
+    return _img_cache[name]
 
 # ---------------------------------------------------------------- grade (bright & clear) + camera
 def grade_bright(rgb):
@@ -217,12 +234,32 @@ def grade_bright(rgb):
     bl = cv2.GaussianBlur(out, (0, 0), 1.6)
     return cv2.addWeighted(out, 1.35, bl, -0.35, 0)          # light sharpening for a "clear" look
 FACES = json.load(open(f"{WORK}/faces.json")) if os.path.exists(f"{WORK}/faces.json") else None
+FRAW = json.load(open(f"{WORK}/faces_raw.json")) if os.path.exists(f"{WORK}/faces_raw.json") else None
+FACECLIPS = set(CFG.get("facecam", [getattr(TV, "L", "")]))
+STRONG = CFG.get("zoom") == "strong"
+KWT = [w["t"] for w in WORDS if is_kw(w["w"])]
+def kw_punch(t):
+    """quick punch-in on keywords (strong mode): +7% over 0.12 s, eases back over 0.5 s"""
+    v = 0.0
+    for k in KWT:
+        d = t - k
+        if -0.12 < d < 0.6: v = max(v, (1 + d / 0.12) if d < 0 else max(0, 1 - d / 0.6) ** 2)
+    return 1 + 0.07 * v
 def cam(t):
-    i = seg_at(t); sg = SEGS[i]; u = t - sg["t"]
-    par = 1.0 if i % 2 == 0 else 1.08
-    push = 1 + 0.03 * min(1, max(0, u) / max(0.5, sg["n"] / FPS))
-    if sg["clip"] == TV.L and FACES:                         # wide living-room shot: frame on the speaker
-        cx, cy, fh = FACES[i]; zb = min(1.7, max(1.2, 0.22 * H / max(fh, 80)))
+    i = seg_at(t); sg = SEGS[i]; u = t - sg["t"]; ln = max(0.5, sg["n"] / FPS); p = min(1, max(0, u) / ln)
+    if STRONG:   # zoom-in / zoom-out alternation across cuts + punch-ins on keywords
+        lv = (1.0, 1.16, 1.06, 1.24)[i % 4]
+        push = (1 + 0.06 * p) if i % 2 == 0 else (1.07 - 0.07 * p)
+        par = lv * kw_punch(t)
+    else:
+        par = 1.0 if i % 2 == 0 else 1.08
+        push = 1 + 0.03 * p
+    fc = FRAW[i] if FRAW else (FACES[i] if FACES else None)
+    if any(c == sg["clip"] and a <= sg["a"] + 0.05 and sg["b"] - 0.05 <= b for c, a, b in CFG.get("calm", [])):
+        z = (1.0 + 0.05 * p) * kw_punch(t) ** 0.5; w, h = W / z, H / z     # product close-up: keep whole frame, gentle push
+        return ((W - w) / 2, (H - h) * 0.6, (W - w) / 2 + w, (H - h) * 0.6 + h)
+    if sg["clip"] in FACECLIPS and fc:                       # wide shot: frame on the speaker
+        cx, cy, fh = fc; zb = min(1.7, max(1.0 if STRONG else 1.2, 0.22 * H / max(fh, 80)))
         z = zb * par * push; w, h = W / z, H / z
         x0 = min(max(cx - w / 2, 0), W - w); y0 = min(max(cy - 0.40 * h, 0), H - h)
         return (x0, y0, x0 + w, y0 + h)
@@ -233,7 +270,15 @@ def compose(rgb, t):
     br = next((b for b in BROLL if b["t0"] <= t < b["t1"]), None)
     if br is not None:
         u = t - br["t0"]; z = 1.0 + 0.06 * u + 0.12 * (1 - min(1, u / 0.2)); w, h = W / z, H / z
-        base = Image.fromarray(grade_bright(clip_frame(br["asset"], u, br["t1"] - br["t0"]))).resize((W, H), Image.BICUBIC, box=((W - w) / 2, (H - h) / 2, (W + w) / 2, (H + h) / 2))
+        if "@" in br["asset"]:
+            base = Image.fromarray(grade_bright(clip_frame(br["asset"], u, br["t1"] - br["t0"]))).resize((W, H), Image.BICUBIC, box=((W - w) / 2, (H - h) / 2, (W + w) / 2, (H + h) / 2))
+        else:
+            bg, card = img_layers(br["asset"]); base = bg.copy().convert("RGBA")
+            e = 1 - (1 - min(1, u / 0.3)) ** 3; sc = (0.85 + 0.15 * e) * (1 + 0.04 * u)
+            cd = card.resize((int(card.width * sc), int(card.height * sc)), Image.BICUBIC)
+            if e < 1: cd.putalpha(cd.getchannel("A").point(lambda v, e=e: int(v * e)))
+            base.alpha_composite(cd, ((W - cd.width) // 2, int(H * 0.42 - cd.height / 2)))
+            base = base.convert("RGB")
     else:
         base = Image.fromarray(rgb).resize((W, H), Image.BICUBIC, box=cam(t))
         i = seg_at(t); u = t - SEGS[i]["t"]
@@ -274,7 +319,20 @@ def build_audio(out):
         return 0.22 * np.sin(2 * np.pi * np.cumsum(f) / sr) * (t / 0.7) + 0.15 * r.normal(0, 1, N) * (t / 0.7) ** 2
     def boom():
         t = np.arange(int(0.6 * sr)) / sr; return 0.9 * np.sin(2 * np.pi * (50 + 70 * np.exp(-t * 18)) * t) * np.exp(-t * 6)
-    lib = {"pop": pop(), "whoosh": whoosh(), "swish": whoosh(0.22) * 0.6, "water": water(), "ding": ding(), "tick": tick(), "riser": riser(), "boom": boom()}
+    def spray():   # aerosol "psssht"
+        N = int(0.55 * sr); x = r.normal(0, 1, N); y = x - np.concatenate([[0], x[:-1]]) * 0.6
+        env = np.minimum(1, np.arange(N) / (0.03 * sr)) * np.exp(-np.arange(N) / (0.28 * sr)); return 0.16 * y * env
+    def sparkle():
+        out = np.zeros(int(0.7 * sr))
+        for j, f in enumerate((2093, 2637, 3136, 4186)):
+            t = np.arange(int(0.45 * sr)) / sr; o = int(j * 0.06 * sr); out[o:o + len(t)] += 0.12 * np.sin(2 * np.pi * f * t) * np.exp(-t * 9)
+        return out
+    def click():
+        t = np.arange(int(0.025 * sr)) / sr; return 0.45 * np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 160) + 0.2 * r.normal(0, 1, len(t)) * np.exp(-t * 300)
+    def zoomin():
+        N = int(0.18 * sr); t = np.arange(N) / sr; f = 300 + 2200 * (t / 0.18) ** 2
+        return 0.10 * np.sin(2 * np.pi * np.cumsum(f) / sr) * np.sin(np.pi * t / 0.18) + 0.12 * np.convolve(r.normal(0, 1, N), np.ones(6) / 6, "same") * np.sin(np.pi * t / 0.18)
+    lib = {"spray": spray(), "sparkle": sparkle(), "click": click(), "zoomin": zoomin(), "pop": pop(), "whoosh": whoosh(), "swish": whoosh(0.22) * 0.6, "water": water(), "ding": ding(), "tick": tick(), "riser": riser(), "boom": boom()}
     def add(k, t, g=1.0):
         s = lib[k] * g; i = int(max(0, t) * sr)
         if i < n - len(s): fx[i:i + len(s)] += s
@@ -282,11 +340,16 @@ def build_audio(out):
     add("riser", HOOK_T1 - 0.6, 0.8); add("whoosh", HOOK_T1 - 0.05)
     for w in WORDS:
         core = re.sub(r"[^\w]", "", w["w"].lower())
-        if core in ("serap", "diserap", "serapan", "air", "licin", "basah", "perah", "penuh"): add("water", w["t"] + 0.02, 0.8)
+        if core in getattr(TV, "WATER", ("serap", "diserap", "serapan", "air", "licin", "basah", "perah", "penuh")): add("water", w["t"] + 0.02, 0.8)
         elif is_kw(w["w"]): add("pop", w["t"], 0.55)
         if core in ("kuning", "approved"): add("ding", w["t"] + 0.08)
+        if STRONG:
+            if core in TV.SPRAY: add("spray", w["t"] + 0.05, 0.9)
+            if core in TV.SPARKLE: add("sparkle", w["t"] + 0.05, 1.0)
+            if core in TV.CLICK: add("click", w["t"], 1.0)
+            if is_kw(w["w"]): add("zoomin", w["t"] - 0.12, 0.8)
     for i, sg in enumerate(SEGS[1:], 1):
-        if i % 2 == 0: add("swish", sg["t"] - 0.08, 0.6)
+        if STRONG or i % 2 == 0: add("swish", sg["t"] - 0.08, 0.6)
     for b in BROLL: add("whoosh", b["t0"] - 0.1)
     for cd in CARDS:
         add("swish", cd.t0 - 0.05, 0.9)
