@@ -270,7 +270,7 @@ if VID == "3":
         pcard("bt_both", "SET BARU", "combo", 560, 460, 430, 500, 3, o(87.0, "s3")),
     ], stamps=[("RESTOCK!", 330, 1150, 86, o(86.6, "s3"))])
     glass_c("SET COMBO", 'Dapat <b>for kids</b> + <b>for adults</b> &mdash; nak asing pun boleh', s4["out"] + .2, s5["out"] - .1)
-    tag("BUKAN CLAIM &mdash; PENGALAMAN SAYA", s5["out"], s6["out"] + 2)
+    tag("BUKAN CLAIM &mdash; PENGALAMAN SAYA", s5["out"], s6["out"] + .35)
     canvas("Nombor 1 tetap", "makan &amp; lifestyle", s6["out"] + .5, s7["out"] + .1, [
         wcard("Pemakanan", "&#129367;", 220, 470, 640, False, o(137.0, "s6")),
         wcard("Lifestyle", "&#127939;", 220, 650, 640, False, o(138.1, "s6")),
