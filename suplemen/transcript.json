@@ -1,0 +1,6022 @@
+[
+{
+"text": "Sari",
+"start": 0.23,
+"end": 0.94,
+"id": "w0",
+"file": "t175234"
+},
+{
+"text": "kata",
+"start": 0.94,
+"end": 1.88,
+"id": "w1",
+"file": "t175234"
+},
+{
+"text": "by",
+"start": 1.88,
+"end": 2.35,
+"id": "w2",
+"file": "t175234"
+},
+{
+"text": "Anwar",
+"start": 2.35,
+"end": 3.52,
+"id": "w3",
+"file": "t175234"
+},
+{
+"text": "Hashim",
+"start": 3.52,
+"end": 5,
+"id": "w4",
+"file": "t175234"
+},
+{
+"text": "Mediacorp",
+"start": 5,
+"end": 7.8,
+"id": "w5",
+"file": "t175234"
+},
+{
+"text": "Pte",
+"start": 7.8,
+"end": 10.6,
+"id": "w6",
+"file": "t175234"
+},
+{
+"text": "Ltd",
+"start": 10.6,
+"end": 13.4,
+"id": "w7",
+"file": "t175234"
+},
+{
+"text": "Okay.",
+"start": 12.02,
+"end": 13,
+"id": "w0",
+"file": "t175234"
+},
+{
+"text": "Ya.",
+"start": 15.02,
+"end": 16,
+"id": "w1",
+"file": "t175234"
+},
+{
+"text": "Guys,",
+"start": 16,
+"end": 18,
+"id": "w2",
+"file": "t175234"
+},
+{
+"text": "sepanjang",
+"start": 18,
+"end": 19.55,
+"id": "w3",
+"file": "t175234"
+},
+{
+"text": "Jerebu,",
+"start": 19.55,
+"end": 21.05,
+"id": "w4",
+"file": "t175234"
+},
+{
+"text": "sepanjang",
+"start": 21.08,
+"end": 21.39,
+"id": "w5",
+"file": "t175234"
+},
+{
+"text": "Jerebu",
+"start": 21.39,
+"end": 21.6,
+"id": "w6",
+"file": "t175234"
+},
+{
+"text": "dua",
+"start": 21.6,
+"end": 21.71,
+"id": "w7",
+"file": "t175234"
+},
+{
+"text": "bulan",
+"start": 21.71,
+"end": 21.89,
+"id": "w8",
+"file": "t175234"
+},
+{
+"text": "ni,",
+"start": 21.89,
+"end": 22.3,
+"id": "w9",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 22.3,
+"end": 22.91,
+"id": "w10",
+"file": "t175234"
+},
+{
+"text": "perasan",
+"start": 22.91,
+"end": 23.99,
+"id": "w11",
+"file": "t175234"
+},
+{
+"text": "memang",
+"start": 23.99,
+"end": 24.27,
+"id": "w12",
+"file": "t175234"
+},
+{
+"text": "ramai",
+"start": 24.27,
+"end": 24.48,
+"id": "w13",
+"file": "t175234"
+},
+{
+"text": "sangat",
+"start": 24.53,
+"end": 24.76,
+"id": "w14",
+"file": "t175234"
+},
+{
+"text": "orang",
+"start": 24.76,
+"end": 25,
+"id": "w15",
+"file": "t175234"
+},
+{
+"text": "datang",
+"start": 25,
+"end": 25.34,
+"id": "w16",
+"file": "t175234"
+},
+{
+"text": "dekat",
+"start": 25.34,
+"end": 25.62,
+"id": "w17",
+"file": "t175234"
+},
+{
+"text": "klinik",
+"start": 25.62,
+"end": 26,
+"id": "w18",
+"file": "t175234"
+},
+{
+"text": "yang",
+"start": 26,
+"end": 26.29,
+"id": "w19",
+"file": "t175234"
+},
+{
+"text": "dengan",
+"start": 26.29,
+"end": 26.73,
+"id": "w20",
+"file": "t175234"
+},
+{
+"text": "simptom-simptom,",
+"start": 26.79,
+"end": 28,
+"id": "w21",
+"file": "t175234"
+},
+{
+"text": "lebih",
+"start": 28,
+"end": 28.28,
+"id": "w22",
+"file": "t175234"
+},
+{
+"text": "kepada",
+"start": 28.28,
+"end": 28.62,
+"id": "w23",
+"file": "t175234"
+},
+{
+"text": "paru-paru",
+"start": 28.62,
+"end": 29.11,
+"id": "w24",
+"file": "t175234"
+},
+{
+"text": "punya",
+"start": 29.11,
+"end": 29.39,
+"id": "w25",
+"file": "t175234"
+},
+{
+"text": "simptom",
+"start": 29.39,
+"end": 29.78,
+"id": "w26",
+"file": "t175234"
+},
+{
+"text": "lah,",
+"start": 29.78,
+"end": 30.21,
+"id": "w27",
+"file": "t175234"
+},
+{
+"text": "susah",
+"start": 30.21,
+"end": 30.73,
+"id": "w28",
+"file": "t175234"
+},
+{
+"text": "nafas,",
+"start": 30.73,
+"end": 31.46,
+"id": "w29",
+"file": "t175234"
+},
+{
+"text": "batuk",
+"start": 31.46,
+"end": 31.99,
+"id": "w30",
+"file": "t175234"
+},
+{
+"text": "yang",
+"start": 31.99,
+"end": 32.25,
+"id": "w31",
+"file": "t175234"
+},
+{
+"text": "berpanjangan,",
+"start": 32.25,
+"end": 33.14,
+"id": "w32",
+"file": "t175234"
+},
+{
+"text": "sakit",
+"start": 33.14,
+"end": 33.49,
+"id": "w33",
+"file": "t175234"
+},
+{
+"text": "dada.",
+"start": 33.49,
+"end": 34,
+"id": "w34",
+"file": "t175234"
+},
+{
+"text": "Dan",
+"start": 34,
+"end": 34.24,
+"id": "w35",
+"file": "t175234"
+},
+{
+"text": "anak",
+"start": 34.24,
+"end": 34.56,
+"id": "w36",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 34.56,
+"end": 34.88,
+"id": "w37",
+"file": "t175234"
+},
+{
+"text": "pun",
+"start": 34.98,
+"end": 35.12,
+"id": "w38",
+"file": "t175234"
+},
+{
+"text": "tak",
+"start": 35.12,
+"end": 35.26,
+"id": "w39",
+"file": "t175234"
+},
+{
+"text": "terkecuali",
+"start": 35.44,
+"end": 36.16,
+"id": "w40",
+"file": "t175234"
+},
+{
+"text": "sebab",
+"start": 36.16,
+"end": 36.56,
+"id": "w41",
+"file": "t175234"
+},
+{
+"text": "anak",
+"start": 36.56,
+"end": 36.88,
+"id": "w42",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 36.88,
+"end": 37.2,
+"id": "w43",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 37.2,
+"end": 37.36,
+"id": "w44",
+"file": "t175234"
+},
+{
+"text": "ada",
+"start": 37.36,
+"end": 37.6,
+"id": "w45",
+"file": "t175234"
+},
+{
+"text": "asma.",
+"start": 37.6,
+"end": 38,
+"id": "w46",
+"file": "t175234"
+},
+{
+"text": "Dan",
+"start": 38,
+"end": 38.2,
+"id": "w47",
+"file": "t175234"
+},
+{
+"text": "keluarga",
+"start": 38.2,
+"end": 38.73,
+"id": "w48",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 38.97,
+"end": 38.99,
+"id": "w49",
+"file": "t175234"
+},
+{
+"text": "memang",
+"start": 38.99,
+"end": 39.26,
+"id": "w50",
+"file": "t175234"
+},
+{
+"text": "antara",
+"start": 39.44,
+"end": 39.79,
+"id": "w51",
+"file": "t175234"
+},
+{
+"text": "keluarga",
+"start": 39.79,
+"end": 40.32,
+"id": "w52",
+"file": "t175234"
+},
+{
+"text": "yang",
+"start": 40.32,
+"end": 40.58,
+"id": "w53",
+"file": "t175234"
+},
+{
+"text": "kuat,",
+"start": 40.62,
+"end": 40.92,
+"id": "w54",
+"file": "t175234"
+},
+{
+"text": "dia",
+"start": 40.92,
+"end": 41.52,
+"id": "w55",
+"file": "t175234"
+},
+{
+"text": "punya",
+"start": 41.52,
+"end": 41.72,
+"id": "w56",
+"file": "t175234"
+},
+{
+"text": "sejarah",
+"start": 41.72,
+"end": 42,
+"id": "w57",
+"file": "t175234"
+},
+{
+"text": "yang",
+"start": 42,
+"end": 42.3,
+"id": "w58",
+"file": "t175234"
+},
+{
+"text": "kuat.",
+"start": 42.3,
+"end": 42.6,
+"id": "w59",
+"file": "t175234"
+},
+{
+"text": "asma",
+"start": 42.67,
+"end": 43,
+"id": "w61",
+"file": "t175234"
+},
+{
+"text": "Sepanjang",
+"start": 43.28,
+"end": 43.9,
+"id": "w62",
+"file": "t175234"
+},
+{
+"text": "jerebu",
+"start": 43.9,
+"end": 44.5,
+"id": "w63",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 44.5,
+"end": 44.7,
+"id": "w64",
+"file": "t175234"
+},
+{
+"text": "guys,",
+"start": 44.7,
+"end": 45.3,
+"id": "w65",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 45.3,
+"end": 45.7,
+"id": "w66",
+"file": "t175234"
+},
+{
+"text": "memang",
+"start": 45.7,
+"end": 46.3,
+"id": "w67",
+"file": "t175234"
+},
+{
+"text": "utamakan",
+"start": 46.3,
+"end": 47.1,
+"id": "w68",
+"file": "t175234"
+},
+{
+"text": "sedikit",
+"start": 47.1,
+"end": 47.8,
+"id": "w69",
+"file": "t175234"
+},
+{
+"text": "suplimen",
+"start": 47.8,
+"end": 48.6,
+"id": "w70",
+"file": "t175234"
+},
+{
+"text": "untuk",
+"start": 48.6,
+"end": 49.08,
+"id": "w71",
+"file": "t175234"
+},
+{
+"text": "anak",
+"start": 49.1,
+"end": 49.49,
+"id": "w72",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 49.49,
+"end": 50,
+"id": "w73",
+"file": "t175234"
+},
+{
+"text": "which",
+"start": 50.29,
+"end": 50.33,
+"id": "w74",
+"file": "t175234"
+},
+{
+"text": "is",
+"start": 50.33,
+"end": 50.46,
+"id": "w75",
+"file": "t175234"
+},
+{
+"text": "sebenarnya",
+"start": 50.46,
+"end": 51.12,
+"id": "w76",
+"file": "t175234"
+},
+{
+"text": "suplimen",
+"start": 51.12,
+"end": 51.64,
+"id": "w77",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 51.64,
+"end": 51.77,
+"id": "w78",
+"file": "t175234"
+},
+{
+"text": "bukanlah",
+"start": 51.77,
+"end": 52.3,
+"id": "w79",
+"file": "t175234"
+},
+{
+"text": "nombor",
+"start": 52.3,
+"end": 52.69,
+"id": "w80",
+"file": "t175234"
+},
+{
+"text": "satu,",
+"start": 52.69,
+"end": 53.09,
+"id": "w81",
+"file": "t175234"
+},
+{
+"text": "tapi",
+"start": 53.09,
+"end": 53.36,
+"id": "w82",
+"file": "t175234"
+},
+{
+"text": "untuk",
+"start": 53.36,
+"end": 53.69,
+"id": "w83",
+"file": "t175234"
+},
+{
+"text": "anak",
+"start": 53.69,
+"end": 53.96,
+"id": "w84",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 53.96,
+"end": 54.22,
+"id": "w85",
+"file": "t175234"
+},
+{
+"text": "disebabkan",
+"start": 54.23,
+"end": 55,
+"id": "w86",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 55,
+"end": 56,
+"id": "w87",
+"file": "t175234"
+},
+{
+"text": "nak",
+"start": 56,
+"end": 56.1,
+"id": "w88",
+"file": "t175234"
+},
+{
+"text": "jaga",
+"start": 56.1,
+"end": 56.2,
+"id": "w89",
+"file": "t175234"
+},
+{
+"text": "dia",
+"start": 56.2,
+"end": 56.3,
+"id": "w90",
+"file": "t175234"
+},
+{
+"text": "punya",
+"start": 56.3,
+"end": 56.59,
+"id": "w91",
+"file": "t175234"
+},
+{
+"text": "batuk",
+"start": 56.59,
+"end": 56.95,
+"id": "w92",
+"file": "t175234"
+},
+{
+"text": "tu",
+"start": 56.95,
+"end": 57.09,
+"id": "w93",
+"file": "t175234"
+},
+{
+"text": "dan",
+"start": 57.09,
+"end": 57.31,
+"id": "w94",
+"file": "t175234"
+},
+{
+"text": "supaya",
+"start": 57.31,
+"end": 57.75,
+"id": "w95",
+"file": "t175234"
+},
+{
+"text": "dia",
+"start": 57.75,
+"end": 57.97,
+"id": "w96",
+"file": "t175234"
+},
+{
+"text": "boleh",
+"start": 57.97,
+"end": 58.34,
+"id": "w97",
+"file": "t175234"
+},
+{
+"text": "pergi",
+"start": 58.34,
+"end": 58.71,
+"id": "w98",
+"file": "t175234"
+},
+{
+"text": "sekolah",
+"start": 58.71,
+"end": 59.2,
+"id": "w99",
+"file": "t175234"
+},
+{
+"text": "dengan",
+"start": 59.2,
+"end": 59.65,
+"id": "w100",
+"file": "t175234"
+},
+{
+"text": "baik,",
+"start": 59.65,
+"end": 60.22,
+"id": "w101",
+"file": "t175234"
+},
+{
+"text": "ataupun",
+"start": 60.22,
+"end": 61,
+"id": "w102",
+"file": "t175234"
+},
+{
+"text": "simptom",
+"start": 61,
+"end": 62,
+"id": "w103",
+"file": "t175234"
+},
+{
+"text": "simptom",
+"start": 62.23,
+"end": 62.53,
+"id": "w104",
+"file": "t175234"
+},
+{
+"text": "paru-paru,",
+"start": 62.53,
+"end": 63.35,
+"id": "w105",
+"file": "t175234"
+},
+{
+"text": "simptom",
+"start": 63.35,
+"end": 63.88,
+"id": "w106",
+"file": "t175234"
+},
+{
+"text": "penafasan",
+"start": 63.88,
+"end": 64.57,
+"id": "w107",
+"file": "t175234"
+},
+{
+"text": "dia",
+"start": 64.57,
+"end": 64.8,
+"id": "w108",
+"file": "t175234"
+},
+{
+"text": "tak",
+"start": 64.81,
+"end": 65.03,
+"id": "w109",
+"file": "t175234"
+},
+{
+"text": "teruk",
+"start": 65.03,
+"end": 65.41,
+"id": "w110",
+"file": "t175234"
+},
+{
+"text": "sangat,",
+"start": 65.41,
+"end": 66.09,
+"id": "w111",
+"file": "t175234"
+},
+{
+"text": "so",
+"start": 66.09,
+"end": 66.17,
+"id": "w112",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 66.18,
+"end": 66.36,
+"id": "w113",
+"file": "t175234"
+},
+{
+"text": "antara",
+"start": 66.36,
+"end": 66.62,
+"id": "w114",
+"file": "t175234"
+},
+{
+"text": "yang",
+"start": 66.62,
+"end": 66.8,
+"id": "w115",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 66.8,
+"end": 67,
+"id": "w116",
+"file": "t175234"
+},
+{
+"text": "amalkan",
+"start": 67,
+"end": 67.29,
+"id": "w117",
+"file": "t175234"
+},
+{
+"text": "adalah",
+"start": 67.29,
+"end": 67.39,
+"id": "w118",
+"file": "t175234"
+},
+{
+"text": "black",
+"start": 67.39,
+"end": 67.71,
+"id": "w119",
+"file": "t175234"
+},
+{
+"text": "turmeric",
+"start": 67.71,
+"end": 68.23,
+"id": "w120",
+"file": "t175234"
+},
+{
+"text": "for",
+"start": 68.23,
+"end": 68.42,
+"id": "w121",
+"file": "t175234"
+},
+{
+"text": "kids",
+"start": 68.42,
+"end": 68.68,
+"id": "w122",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 68.68,
+"end": 68.81,
+"id": "w123",
+"file": "t175234"
+},
+{
+"text": "dan",
+"start": 68.81,
+"end": 69,
+"id": "w124",
+"file": "t175234"
+},
+{
+"text": "untuk",
+"start": 69,
+"end": 69.32,
+"id": "w125",
+"file": "t175234"
+},
+{
+"text": "dewasa",
+"start": 69.32,
+"end": 69.7,
+"id": "w126",
+"file": "t175234"
+},
+{
+"text": "adalah",
+"start": 69.7,
+"end": 70.09,
+"id": "w127",
+"file": "t175234"
+},
+{
+"text": "black",
+"start": 70.09,
+"end": 70.41,
+"id": "w128",
+"file": "t175234"
+},
+{
+"text": "turmeric",
+"start": 70.41,
+"end": 71,
+"id": "w129",
+"file": "t175234"
+},
+{
+"text": "yang",
+"start": 71,
+"end": 71.36,
+"id": "w130",
+"file": "t175234"
+},
+{
+"text": "biasa",
+"start": 71.36,
+"end": 71.81,
+"id": "w131",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 71.84,
+"end": 72,
+"id": "w132",
+"file": "t175234"
+},
+{
+"text": "so",
+"start": 72,
+"end": 72.3,
+"id": "w133",
+"file": "t175234"
+},
+{
+"text": "dos",
+"start": 72.3,
+"end": 72.43,
+"id": "w134",
+"file": "t175234"
+},
+{
+"text": "dia",
+"start": 72.43,
+"end": 72.69,
+"id": "w135",
+"file": "t175234"
+},
+{
+"text": "berbeza",
+"start": 72.69,
+"end": 73.29,
+"id": "w136",
+"file": "t175234"
+},
+{
+"text": "dan",
+"start": 73.29,
+"end": 73.55,
+"id": "w137",
+"file": "t175234"
+},
+{
+"text": "baru-baru",
+"start": 73.55,
+"end": 74.32,
+"id": "w138",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 74.32,
+"end": 74.48,
+"id": "w139",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 74.49,
+"end": 74.83,
+"id": "w140",
+"file": "t175234"
+},
+{
+"text": "dapatkan",
+"start": 74.84,
+"end": 75.53,
+"id": "w141",
+"file": "t175234"
+},
+{
+"text": "juga",
+"start": 75.53,
+"end": 76,
+"id": "w142",
+"file": "t175234"
+},
+{
+"text": "satu",
+"start": 76,
+"end": 76.36,
+"id": "w143",
+"file": "t175234"
+},
+{
+"text": "lagi",
+"start": 76.36,
+"end": 76.72,
+"id": "w144",
+"file": "t175234"
+},
+{
+"text": "set,",
+"start": 76.72,
+"end": 77.14,
+"id": "w145",
+"file": "t175234"
+},
+{
+"text": "ini",
+"start": 77.14,
+"end": 77.35,
+"id": "w146",
+"file": "t175234"
+},
+{
+"text": "adalah",
+"start": 77.35,
+"end": 77.77,
+"id": "w147",
+"file": "t175234"
+},
+{
+"text": "set",
+"start": 77.77,
+"end": 78,
+"id": "w148",
+"file": "t175234"
+},
+{
+"text": "yang",
+"start": 78,
+"end": 78.1,
+"id": "w149",
+"file": "t175234"
+},
+{
+"text": "terbaru",
+"start": 78.1,
+"end": 78.2,
+"id": "w150",
+"file": "t175234"
+},
+{
+"text": "so",
+"start": 78.2,
+"end": 78.3,
+"id": "w151",
+"file": "t175234"
+},
+{
+"text": "ini",
+"start": 78.3,
+"end": 78.4,
+"id": "w152",
+"file": "t175234"
+},
+{
+"text": "adalah",
+"start": 78.4,
+"end": 78.88,
+"id": "w153",
+"file": "t175234"
+},
+{
+"text": "yang",
+"start": 78.88,
+"end": 79.2,
+"id": "w154",
+"file": "t175234"
+},
+{
+"text": "lama",
+"start": 79.2,
+"end": 79.52,
+"id": "w155",
+"file": "t175234"
+},
+{
+"text": "dan",
+"start": 79.52,
+"end": 79.76,
+"id": "w156",
+"file": "t175234"
+},
+{
+"text": "tengok,",
+"start": 79.76,
+"end": 80.4,
+"id": "w157",
+"file": "t175234"
+},
+{
+"text": "memang",
+"start": 80.4,
+"end": 80.88,
+"id": "w158",
+"file": "t175234"
+},
+{
+"text": "tinggal",
+"start": 80.93,
+"end": 81.43,
+"id": "w159",
+"file": "t175234"
+},
+{
+"text": "sebiji",
+"start": 81.43,
+"end": 82,
+"id": "w160",
+"file": "t175234"
+},
+{
+"text": "je",
+"start": 82,
+"end": 82.1,
+"id": "w161",
+"file": "t175234"
+},
+{
+"text": "untuk",
+"start": 82.1,
+"end": 82.35,
+"id": "w162",
+"file": "t175234"
+},
+{
+"text": "black",
+"start": 82.35,
+"end": 82.6,
+"id": "w163",
+"file": "t175234"
+},
+{
+"text": "turmeric",
+"start": 82.6,
+"end": 83,
+"id": "w164",
+"file": "t175234"
+},
+{
+"text": "yang",
+"start": 83,
+"end": 83.44,
+"id": "w165",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 83.44,
+"end": 83.66,
+"id": "w166",
+"file": "t175234"
+},
+{
+"text": "pun",
+"start": 83.66,
+"end": 84,
+"id": "w167",
+"file": "t175234"
+},
+{
+"text": "tinggal",
+"start": 84,
+"end": 84,
+"id": "w168",
+"file": "t175234"
+},
+{
+"text": "tiga",
+"start": 84,
+"end": 84.25,
+"id": "w169",
+"file": "t175234"
+},
+{
+"text": "biji",
+"start": 84.3,
+"end": 84.5,
+"id": "w170",
+"file": "t175234"
+},
+{
+"text": "sahaja,",
+"start": 84.5,
+"end": 85,
+"id": "w171",
+"file": "t175234"
+},
+{
+"text": "so",
+"start": 85,
+"end": 85.12,
+"id": "w172",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 85.12,
+"end": 85.37,
+"id": "w173",
+"file": "t175234"
+},
+{
+"text": "rasa",
+"start": 85.37,
+"end": 85.62,
+"id": "w174",
+"file": "t175234"
+},
+{
+"text": "memang",
+"start": 85.62,
+"end": 86,
+"id": "w175",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 86,
+"end": 86.25,
+"id": "w176",
+"file": "t175234"
+},
+{
+"text": "perlu",
+"start": 86.25,
+"end": 86.55,
+"id": "w177",
+"file": "t175234"
+},
+{
+"text": "restock",
+"start": 86.56,
+"end": 87,
+"id": "w178",
+"file": "t175234"
+},
+{
+"text": "dan",
+"start": 87,
+"end": 87.19,
+"id": "w179",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 87.19,
+"end": 87.43,
+"id": "w180",
+"file": "t175234"
+},
+{
+"text": "dapatkan",
+"start": 87.43,
+"end": 88,
+"id": "w181",
+"file": "t175234"
+},
+{
+"text": "stock",
+"start": 88,
+"end": 88.55,
+"id": "w182",
+"file": "t175234"
+},
+{
+"text": "yang",
+"start": 88.55,
+"end": 89,
+"id": "w183",
+"file": "t175234"
+},
+{
+"text": "ada",
+"start": 89,
+"end": 89.3,
+"id": "w184",
+"file": "t175234"
+},
+{
+"text": "ni,",
+"start": 89.3,
+"end": 89.53,
+"id": "w185",
+"file": "t175234"
+},
+{
+"text": "so",
+"start": 89.53,
+"end": 89.68,
+"id": "w186",
+"file": "t175234"
+},
+{
+"text": "stock",
+"start": 89.68,
+"end": 90.07,
+"id": "w187",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 90.07,
+"end": 90.22,
+"id": "w188",
+"file": "t175234"
+},
+{
+"text": "adalah",
+"start": 90.22,
+"end": 90.69,
+"id": "w189",
+"file": "t175234"
+},
+{
+"text": "stock",
+"start": 90.69,
+"end": 91.08,
+"id": "w190",
+"file": "t175234"
+},
+{
+"text": "yang",
+"start": 91.08,
+"end": 91.39,
+"id": "w191",
+"file": "t175234"
+},
+{
+"text": "combo,",
+"start": 91.39,
+"end": 91.92,
+"id": "w192",
+"file": "t175234"
+},
+{
+"text": "bila",
+"start": 91.93,
+"end": 92.23,
+"id": "w193",
+"file": "t175234"
+},
+{
+"text": "korang",
+"start": 92.23,
+"end": 92.69,
+"id": "w194",
+"file": "t175234"
+},
+{
+"text": "beli",
+"start": 92.69,
+"end": 92.99,
+"id": "w195",
+"file": "t175234"
+},
+{
+"text": "korang",
+"start": 92.99,
+"end": 93.45,
+"id": "w196",
+"file": "t175234"
+},
+{
+"text": "dapat",
+"start": 93.45,
+"end": 94,
+"id": "w197",
+"file": "t175234"
+},
+{
+"text": "black",
+"start": 94,
+"end": 94.31,
+"id": "w198",
+"file": "t175234"
+},
+{
+"text": "turmeric",
+"start": 94.31,
+"end": 94.8,
+"id": "w199",
+"file": "t175234"
+},
+{
+"text": "for",
+"start": 94.8,
+"end": 95,
+"id": "w200",
+"file": "t175234"
+},
+{
+"text": "kids",
+"start": 95,
+"end": 95,
+"id": "w201",
+"file": "t175234"
+},
+{
+"text": "dan",
+"start": 95,
+"end": 95.14,
+"id": "w202",
+"file": "t175234"
+},
+{
+"text": "black",
+"start": 95.29,
+"end": 95.38,
+"id": "w203",
+"file": "t175234"
+},
+{
+"text": "turmeric",
+"start": 95.38,
+"end": 95.76,
+"id": "w204",
+"file": "t175234"
+},
+{
+"text": "for",
+"start": 95.76,
+"end": 95.9,
+"id": "w205",
+"file": "t175234"
+},
+{
+"text": "adults,",
+"start": 95.9,
+"end": 96.28,
+"id": "w206",
+"file": "t175234"
+},
+{
+"text": "kalau",
+"start": 96.28,
+"end": 96.52,
+"id": "w207",
+"file": "t175234"
+},
+{
+"text": "korang",
+"start": 96.52,
+"end": 96.8,
+"id": "w208",
+"file": "t175234"
+},
+{
+"text": "nak",
+"start": 96.8,
+"end": 96.94,
+"id": "w209",
+"file": "t175234"
+},
+{
+"text": "beli",
+"start": 96.94,
+"end": 97.12,
+"id": "w210",
+"file": "t175234"
+},
+{
+"text": "asin-asin",
+"start": 97.12,
+"end": 97.52,
+"id": "w211",
+"file": "t175234"
+},
+{
+"text": "pun",
+"start": 97.52,
+"end": 97.66,
+"id": "w212",
+"file": "t175234"
+},
+{
+"text": "boleh,",
+"start": 97.66,
+"end": 98.11,
+"id": "w213",
+"file": "t175234"
+},
+{
+"text": "kalau",
+"start": 98.11,
+"end": 98.39,
+"id": "w214",
+"file": "t175234"
+},
+{
+"text": "korang",
+"start": 98.39,
+"end": 98.74,
+"id": "w215",
+"file": "t175234"
+},
+{
+"text": "beli",
+"start": 98.74,
+"end": 99,
+"id": "w216",
+"file": "t175234"
+},
+{
+"text": "yang",
+"start": 99,
+"end": 99.28,
+"id": "w217",
+"file": "t175234"
+},
+{
+"text": "for",
+"start": 99.28,
+"end": 99.29,
+"id": "w218",
+"file": "t175234"
+},
+{
+"text": "kids",
+"start": 99.3,
+"end": 99.46,
+"id": "w219",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 99.46,
+"end": 99.54,
+"id": "w220",
+"file": "t175234"
+},
+{
+"text": "dia",
+"start": 99.54,
+"end": 99.66,
+"id": "w221",
+"file": "t175234"
+},
+{
+"text": "akan",
+"start": 99.66,
+"end": 99.83,
+"id": "w222",
+"file": "t175234"
+},
+{
+"text": "dapat",
+"start": 99.83,
+"end": 100.04,
+"id": "w223",
+"file": "t175234"
+},
+{
+"text": "sekali",
+"start": 100.04,
+"end": 100.29,
+"id": "w224",
+"file": "t175234"
+},
+{
+"text": "dengan",
+"start": 100.29,
+"end": 100.54,
+"id": "w225",
+"file": "t175234"
+},
+{
+"text": "set",
+"start": 100.54,
+"end": 100.66,
+"id": "w226",
+"file": "t175234"
+},
+{
+"text": "macam",
+"start": 100.66,
+"end": 100.87,
+"id": "w227",
+"file": "t175234"
+},
+{
+"text": "ni,",
+"start": 100.87,
+"end": 101.12,
+"id": "w228",
+"file": "t175234"
+},
+{
+"text": "sebelum",
+"start": 101.12,
+"end": 101.55,
+"id": "w229",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 101.55,
+"end": 101.67,
+"id": "w230",
+"file": "t175234"
+},
+{
+"text": "kita",
+"start": 101.67,
+"end": 101.91,
+"id": "w231",
+"file": "t175234"
+},
+{
+"text": "punya",
+"start": 101.93,
+"end": 102.23,
+"id": "w232",
+"file": "t175234"
+},
+{
+"text": "set",
+"start": 102.23,
+"end": 102.41,
+"id": "w233",
+"file": "t175234"
+},
+{
+"text": "warna",
+"start": 102.41,
+"end": 102.71,
+"id": "w234",
+"file": "t175234"
+},
+{
+"text": "biru",
+"start": 102.71,
+"end": 103,
+"id": "w235",
+"file": "t175234"
+},
+{
+"text": "so",
+"start": 103,
+"end": 103.3,
+"id": "w236",
+"file": "t175234"
+},
+{
+"text": "ini",
+"start": 103.3,
+"end": 103.48,
+"id": "w237",
+"file": "t175234"
+},
+{
+"text": "set",
+"start": 103.48,
+"end": 103.76,
+"id": "w238",
+"file": "t175234"
+},
+{
+"text": "yang",
+"start": 103.77,
+"end": 104.16,
+"id": "w239",
+"file": "t175234"
+},
+{
+"text": "warna",
+"start": 104.16,
+"end": 104.64,
+"id": "w240",
+"file": "t175234"
+},
+{
+"text": "oranye,",
+"start": 104.64,
+"end": 105.4,
+"id": "w241",
+"file": "t175234"
+},
+{
+"text": "dia",
+"start": 105.4,
+"end": 105.69,
+"id": "w242",
+"file": "t175234"
+},
+{
+"text": "suka",
+"start": 105.69,
+"end": 106.08,
+"id": "w243",
+"file": "t175234"
+},
+{
+"text": "tak",
+"start": 106.08,
+"end": 106.37,
+"id": "w244",
+"file": "t175234"
+},
+{
+"text": "black",
+"start": 106.37,
+"end": 106.86,
+"id": "w245",
+"file": "t175234"
+},
+{
+"text": "turmeric?",
+"start": 106.86,
+"end": 108,
+"id": "w246",
+"file": "t175234"
+},
+{
+"text": "Suka",
+"start": 108,
+"end": 108.1,
+"id": "w247",
+"file": "t175234"
+},
+{
+"text": "kan?",
+"start": 108.1,
+"end": 108.2,
+"id": "w248",
+"file": "t175234"
+},
+{
+"text": "so",
+"start": 108.2,
+"end": 108.3,
+"id": "w249",
+"file": "t175234"
+},
+{
+"text": "ini",
+"start": 108.3,
+"end": 108.43,
+"id": "w250",
+"file": "t175234"
+},
+{
+"text": "adalah",
+"start": 108.43,
+"end": 108.95,
+"id": "w251",
+"file": "t175234"
+},
+{
+"text": "yang",
+"start": 108.95,
+"end": 109.29,
+"id": "w252",
+"file": "t175234"
+},
+{
+"text": "terakhir,",
+"start": 109.29,
+"end": 110.13,
+"id": "w253",
+"file": "t175234"
+},
+{
+"text": "setiap",
+"start": 110.13,
+"end": 110.52,
+"id": "w254",
+"file": "t175234"
+},
+{
+"text": "kali",
+"start": 110.52,
+"end": 110.79,
+"id": "w255",
+"file": "t175234"
+},
+{
+"text": "anak",
+"start": 110.79,
+"end": 111.06,
+"id": "w256",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 111.06,
+"end": 111.32,
+"id": "w257",
+"file": "t175234"
+},
+{
+"text": "ada",
+"start": 111.32,
+"end": 111.52,
+"id": "w258",
+"file": "t175234"
+},
+{
+"text": "simptom-simptom",
+"start": 111.52,
+"end": 112.51,
+"id": "w259",
+"file": "t175234"
+},
+{
+"text": "batuk",
+"start": 112.51,
+"end": 113,
+"id": "w260",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 113.29,
+"end": 113.34,
+"id": "w261",
+"file": "t175234"
+},
+{
+"text": "memang",
+"start": 113.34,
+"end": 113.86,
+"id": "w262",
+"file": "t175234"
+},
+{
+"text": "akan",
+"start": 113.86,
+"end": 114.2,
+"id": "w263",
+"file": "t175234"
+},
+{
+"text": "start",
+"start": 114.2,
+"end": 114.63,
+"id": "w264",
+"file": "t175234"
+},
+{
+"text": "bagi,",
+"start": 114.63,
+"end": 115.09,
+"id": "w265",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 115.09,
+"end": 115.18,
+"id": "w266",
+"file": "t175234"
+},
+{
+"text": "kids",
+"start": 115.18,
+"end": 115.37,
+"id": "w267",
+"file": "t175234"
+},
+{
+"text": "kan?",
+"start": 115.37,
+"end": 115.65,
+"id": "w268",
+"file": "t175234"
+},
+{
+"text": "Ya",
+"start": 115.65,
+"end": 115.74,
+"id": "w269",
+"file": "t175234"
+},
+{
+"text": "betul,",
+"start": 115.74,
+"end": 116.07,
+"id": "w270",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 116.07,
+"end": 116.23,
+"id": "w271",
+"file": "t175234"
+},
+{
+"text": "memang",
+"start": 116.23,
+"end": 116.46,
+"id": "w272",
+"file": "t175234"
+},
+{
+"text": "akan",
+"start": 116.46,
+"end": 116.62,
+"id": "w273",
+"file": "t175234"
+},
+{
+"text": "start",
+"start": 116.62,
+"end": 116.82,
+"id": "w274",
+"file": "t175234"
+},
+{
+"text": "bagi",
+"start": 116.82,
+"end": 117,
+"id": "w275",
+"file": "t175234"
+},
+{
+"text": "black",
+"start": 117,
+"end": 117.33,
+"id": "w276",
+"file": "t175234"
+},
+{
+"text": "turmeric",
+"start": 117.33,
+"end": 117.86,
+"id": "w277",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 117.86,
+"end": 118,
+"id": "w278",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 118,
+"end": 118.3,
+"id": "w279",
+"file": "t175234"
+},
+{
+"text": "bukan",
+"start": 118.3,
+"end": 118.45,
+"id": "w280",
+"file": "t175234"
+},
+{
+"text": "nak",
+"start": 118.45,
+"end": 118.6,
+"id": "w281",
+"file": "t175234"
+},
+{
+"text": "claim",
+"start": 118.6,
+"end": 118.85,
+"id": "w282",
+"file": "t175234"
+},
+{
+"text": "apa-apa,",
+"start": 118.85,
+"end": 119.3,
+"id": "w283",
+"file": "t175234"
+},
+{
+"text": "cuma",
+"start": 119.3,
+"end": 119.5,
+"id": "w284",
+"file": "t175234"
+},
+{
+"text": "black",
+"start": 119.5,
+"end": 119.75,
+"id": "w285",
+"file": "t175234"
+},
+{
+"text": "turmeric",
+"start": 119.75,
+"end": 120.16,
+"id": "w286",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 120.16,
+"end": 120.25,
+"id": "w287",
+"file": "t175234"
+},
+{
+"text": "Alhamdulillah",
+"start": 120.26,
+"end": 121,
+"id": "w288",
+"file": "t175234"
+},
+{
+"text": "untuk",
+"start": 121,
+"end": 121.45,
+"id": "w289",
+"file": "t175234"
+},
+{
+"text": "kids",
+"start": 121.45,
+"end": 121.81,
+"id": "w290",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 121.81,
+"end": 122,
+"id": "w291",
+"file": "t175234"
+},
+{
+"text": "memang",
+"start": 122,
+"end": 123,
+"id": "w292",
+"file": "t175234"
+},
+{
+"text": "membantu",
+"start": 123.28,
+"end": 123.64,
+"id": "w293",
+"file": "t175234"
+},
+{
+"text": "anak",
+"start": 123.64,
+"end": 123.96,
+"id": "w294",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 123.96,
+"end": 124.28,
+"id": "w295",
+"file": "t175234"
+},
+{
+"text": "punya",
+"start": 124.28,
+"end": 124.68,
+"id": "w296",
+"file": "t175234"
+},
+{
+"text": "sistem",
+"start": 124.68,
+"end": 125.16,
+"id": "w297",
+"file": "t175234"
+},
+{
+"text": "pernafasan,",
+"start": 125.16,
+"end": 126.14,
+"id": "w298",
+"file": "t175234"
+},
+{
+"text": "so",
+"start": 126.14,
+"end": 126.28,
+"id": "w299",
+"file": "t175234"
+},
+{
+"text": "bila",
+"start": 126.28,
+"end": 126.57,
+"id": "w300",
+"file": "t175234"
+},
+{
+"text": "dia",
+"start": 126.57,
+"end": 126.79,
+"id": "w301",
+"file": "t175234"
+},
+{
+"text": "batuk",
+"start": 126.79,
+"end": 127.15,
+"id": "w302",
+"file": "t175234"
+},
+{
+"text": "lama",
+"start": 127.15,
+"end": 127.44,
+"id": "w303",
+"file": "t175234"
+},
+{
+"text": "ataupun",
+"start": 127.44,
+"end": 128,
+"id": "w304",
+"file": "t175234"
+},
+{
+"text": "sesama",
+"start": 128,
+"end": 128.59,
+"id": "w305",
+"file": "t175234"
+},
+{
+"text": "lama",
+"start": 128.59,
+"end": 129,
+"id": "w306",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 129,
+"end": 129.3,
+"id": "w307",
+"file": "t175234"
+},
+{
+"text": "memang",
+"start": 129.3,
+"end": 129.57,
+"id": "w308",
+"file": "t175234"
+},
+{
+"text": "akan",
+"start": 129.57,
+"end": 129.8,
+"id": "w309",
+"file": "t175234"
+},
+{
+"text": "start",
+"start": 129.8,
+"end": 130.08,
+"id": "w310",
+"file": "t175234"
+},
+{
+"text": "bagi,",
+"start": 130.08,
+"end": 130.41,
+"id": "w311",
+"file": "t175234"
+},
+{
+"text": "tapi",
+"start": 130.41,
+"end": 130.64,
+"id": "w312",
+"file": "t175234"
+},
+{
+"text": "kalau",
+"start": 130.64,
+"end": 130.92,
+"id": "w313",
+"file": "t175234"
+},
+{
+"text": "dia",
+"start": 130.92,
+"end": 131.09,
+"id": "w314",
+"file": "t175234"
+},
+{
+"text": "dah",
+"start": 131.09,
+"end": 131.25,
+"id": "w315",
+"file": "t175234"
+},
+{
+"text": "tak",
+"start": 131.26,
+"end": 131.43,
+"id": "w316",
+"file": "t175234"
+},
+{
+"text": "batuk",
+"start": 131.43,
+"end": 131.71,
+"id": "w317",
+"file": "t175234"
+},
+{
+"text": "tu,",
+"start": 131.71,
+"end": 131.92,
+"id": "w318",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 131.94,
+"end": 132.16,
+"id": "w319",
+"file": "t175234"
+},
+{
+"text": "tak",
+"start": 132.16,
+"end": 132.32,
+"id": "w320",
+"file": "t175234"
+},
+{
+"text": "bagi",
+"start": 132.32,
+"end": 132.55,
+"id": "w321",
+"file": "t175234"
+},
+{
+"text": "sangatlah",
+"start": 132.55,
+"end": 133,
+"id": "w322",
+"file": "t175234"
+},
+{
+"text": "sebab",
+"start": 133,
+"end": 133.31,
+"id": "w323",
+"file": "t175234"
+},
+{
+"text": "saya",
+"start": 133.31,
+"end": 133.55,
+"id": "w324",
+"file": "t175234"
+},
+{
+"text": "tak",
+"start": 133.56,
+"end": 133.75,
+"id": "w325",
+"file": "t175234"
+},
+{
+"text": "nak",
+"start": 133.75,
+"end": 133.94,
+"id": "w326",
+"file": "t175234"
+},
+{
+"text": "utamakan",
+"start": 133.94,
+"end": 134.43,
+"id": "w327",
+"file": "t175234"
+},
+{
+"text": "suplimen",
+"start": 134.43,
+"end": 134.92,
+"id": "w328",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 134.92,
+"end": 135.04,
+"id": "w329",
+"file": "t175234"
+},
+{
+"text": "jadi",
+"start": 135.04,
+"end": 135.29,
+"id": "w330",
+"file": "t175234"
+},
+{
+"text": "nombor",
+"start": 135.29,
+"end": 135.66,
+"id": "w331",
+"file": "t175234"
+},
+{
+"text": "satu,",
+"start": 135.66,
+"end": 136.16,
+"id": "w332",
+"file": "t175234"
+},
+{
+"text": "nombor",
+"start": 136.16,
+"end": 136.64,
+"id": "w333",
+"file": "t175234"
+},
+{
+"text": "satu",
+"start": 136.64,
+"end": 137,
+"id": "w334",
+"file": "t175234"
+},
+{
+"text": "still",
+"start": 137,
+"end": 137,
+"id": "w335",
+"file": "t175234"
+},
+{
+"text": "pemakanan",
+"start": 137,
+"end": 137,
+"id": "w336",
+"file": "t175234"
+},
+{
+"text": "nombor",
+"start": 137,
+"end": 137.45,
+"id": "w337",
+"file": "t175234"
+},
+{
+"text": "satu",
+"start": 137.45,
+"end": 137.75,
+"id": "w338",
+"file": "t175234"
+},
+{
+"text": "still",
+"start": 137.75,
+"end": 138.13,
+"id": "w339",
+"file": "t175234"
+},
+{
+"text": "lifestyle,",
+"start": 138.13,
+"end": 138.97,
+"id": "w340",
+"file": "t175234"
+},
+{
+"text": "kena",
+"start": 138.97,
+"end": 139.26,
+"id": "w341",
+"file": "t175234"
+},
+{
+"text": "jaga",
+"start": 139.27,
+"end": 139.57,
+"id": "w342",
+"file": "t175234"
+},
+{
+"text": "pemakanan,",
+"start": 139.57,
+"end": 140.4,
+"id": "w343",
+"file": "t175234"
+},
+{
+"text": "kena",
+"start": 140.4,
+"end": 140.7,
+"id": "w344",
+"file": "t175234"
+},
+{
+"text": "jaga",
+"start": 140.7,
+"end": 141,
+"id": "w345",
+"file": "t175234"
+},
+{
+"text": "lifestyle",
+"start": 141,
+"end": 141.69,
+"id": "w346",
+"file": "t175234"
+},
+{
+"text": "dia",
+"start": 141.69,
+"end": 142,
+"id": "w347",
+"file": "t175234"
+},
+{
+"text": "tapi",
+"start": 142.28,
+"end": 142.3,
+"id": "w348",
+"file": "t175234"
+},
+{
+"text": "selebihnya",
+"start": 142.3,
+"end": 143.04,
+"id": "w349",
+"file": "t175234"
+},
+{
+"text": "bila",
+"start": 143.04,
+"end": 143.33,
+"id": "w350",
+"file": "t175234"
+},
+{
+"text": "keadaan",
+"start": 143.33,
+"end": 143.85,
+"id": "w351",
+"file": "t175234"
+},
+{
+"text": "jerebu",
+"start": 143.85,
+"end": 144.29,
+"id": "w352",
+"file": "t175234"
+},
+{
+"text": "yang",
+"start": 144.29,
+"end": 144.59,
+"id": "w353",
+"file": "t175234"
+},
+{
+"text": "teruk",
+"start": 144.59,
+"end": 144.96,
+"id": "w354",
+"file": "t175234"
+},
+{
+"text": "dan",
+"start": 144.97,
+"end": 145.18,
+"id": "w355",
+"file": "t175234"
+},
+{
+"text": "sebagainya,",
+"start": 145.18,
+"end": 146.12,
+"id": "w356",
+"file": "t175234"
+},
+{
+"text": "kita",
+"start": 146.12,
+"end": 146.37,
+"id": "w357",
+"file": "t175234"
+},
+{
+"text": "perlu",
+"start": 146.37,
+"end": 146.68,
+"id": "w358",
+"file": "t175234"
+},
+{
+"text": "ambil",
+"start": 146.68,
+"end": 147,
+"id": "w359",
+"file": "t175234"
+},
+{
+"text": "sedikit",
+"start": 147,
+"end": 147.16,
+"id": "w360",
+"file": "t175234"
+},
+{
+"text": "suplimen",
+"start": 147.16,
+"end": 147.64,
+"id": "w361",
+"file": "t175234"
+},
+{
+"text": "untuk",
+"start": 147.64,
+"end": 148.04,
+"id": "w362",
+"file": "t175234"
+},
+{
+"text": "support",
+"start": 148.04,
+"end": 148.6,
+"id": "w363",
+"file": "t175234"
+},
+{
+"text": "lah",
+"start": 148.6,
+"end": 148.84,
+"id": "w364",
+"file": "t175234"
+},
+{
+"text": "dia",
+"start": 148.84,
+"end": 149.08,
+"id": "w365",
+"file": "t175234"
+},
+{
+"text": "punya",
+"start": 149.08,
+"end": 149.48,
+"id": "w366",
+"file": "t175234"
+},
+{
+"text": "sistem,",
+"start": 149.48,
+"end": 150.07,
+"id": "w367",
+"file": "t175234"
+},
+{
+"text": "so",
+"start": 150.07,
+"end": 150.14,
+"id": "w368",
+"file": "t175234"
+},
+{
+"text": "kalau",
+"start": 150.14,
+"end": 150.32,
+"id": "w369",
+"file": "t175234"
+},
+{
+"text": "korang",
+"start": 150.32,
+"end": 150.55,
+"id": "w370",
+"file": "t175234"
+},
+{
+"text": "nak",
+"start": 150.55,
+"end": 150.66,
+"id": "w371",
+"file": "t175234"
+},
+{
+"text": "dapatkan",
+"start": 150.66,
+"end": 151,
+"id": "w372",
+"file": "t175234"
+},
+{
+"text": "black",
+"start": 151,
+"end": 151.33,
+"id": "w373",
+"file": "t175234"
+},
+{
+"text": "turmeric",
+"start": 151.33,
+"end": 151.86,
+"id": "w374",
+"file": "t175234"
+},
+{
+"text": "ni",
+"start": 151.86,
+"end": 152,
+"id": "w375",
+"file": "t175234"
+},
+{
+"text": "korang",
+"start": 152.18,
+"end": 152.36,
+"id": "w376",
+"file": "t175234"
+},
+{
+"text": "boleh",
+"start": 152.36,
+"end": 152.66,
+"id": "w377",
+"file": "t175234"
+},
+{
+"text": "dapatkan",
+"start": 152.66,
+"end": 153.14,
+"id": "w378",
+"file": "t175234"
+},
+{
+"text": "dekat",
+"start": 153.14,
+"end": 153.43,
+"id": "w379",
+"file": "t175234"
+},
+{
+"text": "beg",
+"start": 153.44,
+"end": 153.62,
+"id": "w380",
+"file": "t175234"
+},
+{
+"text": "kuning,",
+"start": 153.62,
+"end": 154.22,
+"id": "w381",
+"file": "t175234"
+},
+{
+"text": "approve",
+"start": 154.22,
+"end": 155,
+"id": "w382",
+"file": "t175234"
+},
+{
+"text": "Terima",
+"start": 159.3,
+"end": 160.08,
+"id": "w383",
+"file": "t175234"
+},
+{
+"text": "kasih",
+"start": 160.08,
+"end": 161,
+"id": "w384",
+"file": "t175234"
+},
+{
+"text": "kerana",
+"start": 161,
+"end": 161.3,
+"id": "w385",
+"file": "t175234"
+},
+{
+"text": "menonton!",
+"start": 161.3,
+"end": 161.6,
+"id": "w386",
+"file": "t175234"
+},
+{
+"text": "Jangan",
+"start": 0,
+"end": 0.69,
+"id": "w0",
+"file": "t175627"
+},
+{
+"text": "cakap",
+"start": 0.69,
+"end": 1.2,
+"id": "w1",
+"file": "t175627"
+},
+{
+"text": "banyak",
+"start": 1.39,
+"end": 1.96,
+"id": "w2",
+"file": "t175627"
+},
+{
+"text": "Hari",
+"start": 1.96,
+"end": 3.245,
+"id": "w3",
+"file": "t175627"
+},
+{
+"text": "itu",
+"start": 3.245,
+"end": 4.53,
+"id": "w4",
+"file": "t175627"
+},
+{
+"text": "saya",
+"start": 4.53,
+"end": 5.815,
+"id": "w5",
+"file": "t175627"
+},
+{
+"text": "Hari",
+"start": 5,
+"end": 5.48,
+"id": "w0",
+"file": "t175627"
+},
+{
+"text": "tu",
+"start": 5.48,
+"end": 5.72,
+"id": "w1",
+"file": "t175627"
+},
+{
+"text": "saya",
+"start": 5.72,
+"end": 6.19,
+"id": "w2",
+"file": "t175627"
+},
+{
+"text": "ada",
+"start": 6.39,
+"end": 6.56,
+"id": "w3",
+"file": "t175627"
+},
+{
+"text": "tengok",
+"start": 6.56,
+"end": 7.28,
+"id": "w4",
+"file": "t175627"
+},
+{
+"text": "video",
+"start": 7.28,
+"end": 7.88,
+"id": "w5",
+"file": "t175627"
+},
+{
+"text": "seorang",
+"start": 7.88,
+"end": 8.72,
+"id": "w6",
+"file": "t175627"
+},
+{
+"text": "Dr.",
+"start": 8.72,
+"end": 9.32,
+"id": "w7",
+"file": "t175627"
+},
+{
+"text": "Pakar",
+"start": 9.32,
+"end": 10,
+"id": "w8",
+"file": "t175627"
+},
+{
+"text": "ni.",
+"start": 10,
+"end": 10.23,
+"id": "w9",
+"file": "t175627"
+},
+{
+"text": "Dr.",
+"start": 10.29,
+"end": 10.6,
+"id": "w10",
+"file": "t175627"
+},
+{
+"text": "Pakar",
+"start": 10.6,
+"end": 11.08,
+"id": "w11",
+"file": "t175627"
+},
+{
+"text": "dekat",
+"start": 11.08,
+"end": 11.33,
+"id": "w12",
+"file": "t175627"
+},
+{
+"text": "Malaysia",
+"start": 11.33,
+"end": 11.76,
+"id": "w13",
+"file": "t175627"
+},
+{
+"text": "yang",
+"start": 11.76,
+"end": 12.35,
+"id": "w14",
+"file": "t175627"
+},
+{
+"text": "test",
+"start": 12.67,
+"end": 13.32,
+"id": "w15",
+"file": "t175627"
+},
+{
+"text": "D-Drop",
+"start": 13.32,
+"end": 13.99,
+"id": "w16",
+"file": "t175627"
+},
+{
+"text": "yang",
+"start": 14,
+"end": 14.36,
+"id": "w17",
+"file": "t175627"
+},
+{
+"text": "review",
+"start": 14.36,
+"end": 14.76,
+"id": "w18",
+"file": "t175627"
+},
+{
+"text": "D-Drop",
+"start": 14.76,
+"end": 15.26,
+"id": "w19",
+"file": "t175627"
+},
+{
+"text": "ni",
+"start": 15.31,
+"end": 15.5,
+"id": "w20",
+"file": "t175627"
+},
+{
+"text": "dan",
+"start": 15.5,
+"end": 16.04,
+"id": "w21",
+"file": "t175627"
+},
+{
+"text": "saya",
+"start": 16.04,
+"end": 16.28,
+"id": "w22",
+"file": "t175627"
+},
+{
+"text": "lepas",
+"start": 16.28,
+"end": 16.57,
+"id": "w23",
+"file": "t175627"
+},
+{
+"text": "tu",
+"start": 16.6,
+"end": 16.72,
+"id": "w24",
+"file": "t175627"
+},
+{
+"text": "saya",
+"start": 16.72,
+"end": 16.91,
+"id": "w25",
+"file": "t175627"
+},
+{
+"text": "rasa",
+"start": 16.91,
+"end": 17.1,
+"id": "w26",
+"file": "t175627"
+},
+{
+"text": "macam",
+"start": 17.1,
+"end": 17.34,
+"id": "w27",
+"file": "t175627"
+},
+{
+"text": "tertarik",
+"start": 17.34,
+"end": 17.68,
+"id": "w28",
+"file": "t175627"
+},
+{
+"text": "which",
+"start": 18.1,
+"end": 18.24,
+"id": "w29",
+"file": "t175627"
+},
+{
+"text": "is",
+"start": 18.24,
+"end": 18.44,
+"id": "w30",
+"file": "t175627"
+},
+{
+"text": "saya",
+"start": 18.44,
+"end": 18.6,
+"id": "w31",
+"file": "t175627"
+},
+{
+"text": "sendiri",
+"start": 18.62,
+"end": 18.91,
+"id": "w32",
+"file": "t175627"
+},
+{
+"text": "pernah",
+"start": 18.91,
+"end": 19.17,
+"id": "w33",
+"file": "t175627"
+},
+{
+"text": "ambalkan",
+"start": 19.17,
+"end": 19.51,
+"id": "w34",
+"file": "t175627"
+},
+{
+"text": "lah",
+"start": 19.51,
+"end": 19.68,
+"id": "w35",
+"file": "t175627"
+},
+{
+"text": "D-Drop",
+"start": 19.68,
+"end": 19.94,
+"id": "w36",
+"file": "t175627"
+},
+{
+"text": "ni.",
+"start": 19.94,
+"end": 20.2,
+"id": "w37",
+"file": "t175627"
+},
+{
+"text": "Jadi",
+"start": 20.2,
+"end": 20.53,
+"id": "w38",
+"file": "t175627"
+},
+{
+"text": "ini",
+"start": 20.53,
+"end": 20.78,
+"id": "w39",
+"file": "t175627"
+},
+{
+"text": "adalah",
+"start": 20.78,
+"end": 21.27,
+"id": "w40",
+"file": "t175627"
+},
+{
+"text": "Vitamin",
+"start": 21.59,
+"end": 21.84,
+"id": "w41",
+"file": "t175627"
+},
+{
+"text": "D3",
+"start": 21.85,
+"end": 22.18,
+"id": "w42",
+"file": "t175627"
+},
+{
+"text": "yang",
+"start": 22.3,
+"end": 22.54,
+"id": "w46",
+"file": "t175627"
+},
+{
+"text": "mana",
+"start": 22.54,
+"end": 22.75,
+"id": "w47",
+"file": "t175627"
+},
+{
+"text": "dia",
+"start": 22.75,
+"end": 22.98,
+"id": "w48",
+"file": "t175627"
+},
+{
+"text": "ada",
+"start": 22.98,
+"end": 23.16,
+"id": "w49",
+"file": "t175627"
+},
+{
+"text": "seribu",
+"start": 23.16,
+"end": 23.52,
+"id": "w50",
+"file": "t175627"
+},
+{
+"text": "ayat",
+"start": 23.52,
+"end": 23.96,
+"id": "w51",
+"file": "t175627"
+},
+{
+"text": "per",
+"start": 23.96,
+"end": 24.32,
+"id": "w52",
+"file": "t175627"
+},
+{
+"text": "drop",
+"start": 24.32,
+"end": 24.8,
+"id": "w53",
+"file": "t175627"
+},
+{
+"text": "maksudnya",
+"start": 25.02,
+"end": 25.42,
+"id": "w54",
+"file": "t175627"
+},
+{
+"text": "kalau",
+"start": 25.42,
+"end": 25.75,
+"id": "w55",
+"file": "t175627"
+},
+{
+"text": "untuk",
+"start": 25.75,
+"end": 26.02,
+"id": "w56",
+"file": "t175627"
+},
+{
+"text": "anak",
+"start": 26.02,
+"end": 26.35,
+"id": "w57",
+"file": "t175627"
+},
+{
+"text": "ataupun",
+"start": 26.46,
+"end": 26.77,
+"id": "w58",
+"file": "t175627"
+},
+{
+"text": "untuk",
+"start": 26.77,
+"end": 27.13,
+"id": "w59",
+"file": "t175627"
+},
+{
+"text": "dewasa",
+"start": 27.14,
+"end": 27.54,
+"id": "w60",
+"file": "t175627"
+},
+{
+"text": "ni",
+"start": 27.54,
+"end": 27.74,
+"id": "w61",
+"file": "t175627"
+},
+{
+"text": "satu",
+"start": 27.74,
+"end": 28.01,
+"id": "w62",
+"file": "t175627"
+},
+{
+"text": "drop",
+"start": 28.01,
+"end": 28.26,
+"id": "w63",
+"file": "t175627"
+},
+{
+"text": "sehari",
+"start": 28.26,
+"end": 28.65,
+"id": "w64",
+"file": "t175627"
+},
+{
+"text": "pun",
+"start": 28.65,
+"end": 28.85,
+"id": "w65",
+"file": "t175627"
+},
+{
+"text": "dah",
+"start": 28.85,
+"end": 29.04,
+"id": "w66",
+"file": "t175627"
+},
+{
+"text": "cukup",
+"start": 29.04,
+"end": 29.38,
+"id": "w67",
+"file": "t175627"
+},
+{
+"text": "dah",
+"start": 29.38,
+"end": 29.61,
+"id": "w68",
+"file": "t175627"
+},
+{
+"text": "dan",
+"start": 29.61,
+"end": 29.89,
+"id": "w69",
+"file": "t175627"
+},
+{
+"text": "dia",
+"start": 29.89,
+"end": 30.1,
+"id": "w70",
+"file": "t175627"
+},
+{
+"text": "ada",
+"start": 30.1,
+"end": 30.34,
+"id": "w71",
+"file": "t175627"
+},
+{
+"text": "180",
+"start": 30.34,
+"end": 31.01,
+"id": "w72",
+"file": "t175627"
+},
+{
+"text": "drop",
+"start": 31.26,
+"end": 31.4,
+"id": "w73",
+"file": "t175627"
+},
+{
+"text": "so",
+"start": 31.4,
+"end": 31.53,
+"id": "w74",
+"file": "t175627"
+},
+{
+"text": "kalau",
+"start": 31.67,
+"end": 31.86,
+"id": "w75",
+"file": "t175627"
+},
+{
+"text": "contoh",
+"start": 31.86,
+"end": 32.25,
+"id": "w76",
+"file": "t175627"
+},
+{
+"text": "lah",
+"start": 32.25,
+"end": 32.46,
+"id": "w77",
+"file": "t175627"
+},
+{
+"text": "korang",
+"start": 32.46,
+"end": 32.83,
+"id": "w78",
+"file": "t175627"
+},
+{
+"text": "ambil",
+"start": 32.92,
+"end": 33.15,
+"id": "w79",
+"file": "t175627"
+},
+{
+"text": "satu",
+"start": 33.15,
+"end": 33.35,
+"id": "w80",
+"file": "t175627"
+},
+{
+"text": "drop",
+"start": 33.39,
+"end": 33.64,
+"id": "w81",
+"file": "t175627"
+},
+{
+"text": "sehari",
+"start": 33.64,
+"end": 34.06,
+"id": "w82",
+"file": "t175627"
+},
+{
+"text": "benda",
+"start": 34.06,
+"end": 34.43,
+"id": "w83",
+"file": "t175627"
+},
+{
+"text": "ni",
+"start": 34.47,
+"end": 34.58,
+"id": "w84",
+"file": "t175627"
+},
+{
+"text": "boleh",
+"start": 34.58,
+"end": 34.96,
+"id": "w85",
+"file": "t175627"
+},
+{
+"text": "bertahan",
+"start": 34.96,
+"end": 35.55,
+"id": "w86",
+"file": "t175627"
+},
+{
+"text": "selama",
+"start": 35.7,
+"end": 36.01,
+"id": "w87",
+"file": "t175627"
+},
+{
+"text": "180",
+"start": 36.01,
+"end": 36.7,
+"id": "w88",
+"file": "t175627"
+},
+{
+"text": "hari",
+"start": 36.71,
+"end": 37.08,
+"id": "w89",
+"file": "t175627"
+},
+{
+"text": "which",
+"start": 37.35,
+"end": 37.4,
+"id": "w90",
+"file": "t175627"
+},
+{
+"text": "is",
+"start": 37.4,
+"end": 37.52,
+"id": "w91",
+"file": "t175627"
+},
+{
+"text": "6",
+"start": 37.53,
+"end": 37.72,
+"id": "w92",
+"file": "t175627"
+},
+{
+"text": "bulan",
+"start": 37.72,
+"end": 38.06,
+"id": "w93",
+"file": "t175627"
+},
+{
+"text": "agak",
+"start": 38.06,
+"end": 38.51,
+"id": "w94",
+"file": "t175627"
+},
+{
+"text": "lama",
+"start": 38.72,
+"end": 38.97,
+"id": "w95",
+"file": "t175627"
+},
+{
+"text": "dan",
+"start": 39.25,
+"end": 39.74,
+"id": "w96",
+"file": "t175627"
+},
+{
+"text": "dia",
+"start": 39.74,
+"end": 39.94,
+"id": "w97",
+"file": "t175627"
+},
+{
+"text": "punya",
+"start": 39.94,
+"end": 40.27,
+"id": "w98",
+"file": "t175627"
+},
+{
+"text": "harga",
+"start": 40.27,
+"end": 40.5,
+"id": "w99",
+"file": "t175627"
+},
+{
+"text": "dia",
+"start": 40.62,
+"end": 40.84,
+"id": "w100",
+"file": "t175627"
+},
+{
+"text": "agak",
+"start": 40.84,
+"end": 41.09,
+"id": "w101",
+"file": "t175627"
+},
+{
+"text": "berbaloi",
+"start": 41.09,
+"end": 41.62,
+"id": "w102",
+"file": "t175627"
+},
+{
+"text": "sebenarnya",
+"start": 41.62,
+"end": 41.96,
+"id": "w103",
+"file": "t175627"
+},
+{
+"text": "kalau",
+"start": 41.96,
+"end": 42.36,
+"id": "w104",
+"file": "t175627"
+},
+{
+"text": "untuk",
+"start": 42.36,
+"end": 42.76,
+"id": "w105",
+"file": "t175627"
+},
+{
+"text": "6",
+"start": 42.76,
+"end": 43,
+"id": "w106",
+"file": "t175627"
+},
+{
+"text": "bulan",
+"start": 43,
+"end": 43.41,
+"id": "w107",
+"file": "t175627"
+},
+{
+"text": "so",
+"start": 43.41,
+"end": 43.69,
+"id": "w108",
+"file": "t175627"
+},
+{
+"text": "bentuknya",
+"start": 43.69,
+"end": 44.54,
+"id": "w109",
+"file": "t175627"
+},
+{
+"text": "macam",
+"start": 44.54,
+"end": 44.97,
+"id": "w110",
+"file": "t175627"
+},
+{
+"text": "ni",
+"start": 45.06,
+"end": 45.25,
+"id": "w111",
+"file": "t175627"
+},
+{
+"text": "je",
+"start": 45.25,
+"end": 45.37,
+"id": "w112",
+"file": "t175627"
+},
+{
+"text": "satu",
+"start": 45.77,
+"end": 45.84,
+"id": "w113",
+"file": "t175627"
+},
+{
+"text": "drop",
+"start": 45.84,
+"end": 46.18,
+"id": "w114",
+"file": "t175627"
+},
+{
+"text": "untuk",
+"start": 46.18,
+"end": 46.61,
+"id": "w115",
+"file": "t175627"
+},
+{
+"text": "satu",
+"start": 46.61,
+"end": 46.94,
+"id": "w116",
+"file": "t175627"
+},
+{
+"text": "hari",
+"start": 47.14,
+"end": 47.32,
+"id": "w117",
+"file": "t175627"
+},
+{
+"text": "dan",
+"start": 47.32,
+"end": 47.59,
+"id": "w118",
+"file": "t175627"
+},
+{
+"text": "korang",
+"start": 47.59,
+"end": 47.89,
+"id": "w119",
+"file": "t175627"
+},
+{
+"text": "boleh",
+"start": 47.89,
+"end": 48.19,
+"id": "w120",
+"file": "t175627"
+},
+{
+"text": "amalkan",
+"start": 48.2,
+"end": 48.63,
+"id": "w121",
+"file": "t175627"
+},
+{
+"text": "satu",
+"start": 48.63,
+"end": 48.88,
+"id": "w122",
+"file": "t175627"
+},
+{
+"text": "keluarga",
+"start": 48.96,
+"end": 49.37,
+"id": "w123",
+"file": "t175627"
+},
+{
+"text": "which",
+"start": 49.69,
+"end": 49.84,
+"id": "w124",
+"file": "t175627"
+},
+{
+"text": "is",
+"start": 49.84,
+"end": 50.01,
+"id": "w125",
+"file": "t175627"
+},
+{
+"text": "vitamin",
+"start": 50.01,
+"end": 50.57,
+"id": "w126",
+"file": "t175627"
+},
+{
+"text": "D3",
+"start": 50.59,
+"end": 50.94,
+"id": "w127",
+"file": "t175627"
+},
+{
+"text": "ni",
+"start": 51.06,
+"end": 51.14,
+"id": "w128",
+"file": "t175627"
+},
+{
+"text": "sangatlah",
+"start": 51.14,
+"end": 51.92,
+"id": "w129",
+"file": "t175627"
+},
+{
+"text": "bagus",
+"start": 51.92,
+"end": 52.36,
+"id": "w130",
+"file": "t175627"
+},
+{
+"text": "untuk",
+"start": 52,
+"end": 52.47,
+"id": "w0",
+"file": "t175627"
+},
+{
+"text": "kita",
+"start": 52.47,
+"end": 52.85,
+"id": "w1",
+"file": "t175627"
+},
+{
+"text": "membantu",
+"start": 52.85,
+"end": 53.61,
+"id": "w2",
+"file": "t175627"
+},
+{
+"text": "penyarapan",
+"start": 53.61,
+"end": 54.55,
+"id": "w3",
+"file": "t175627"
+},
+{
+"text": "calcium",
+"start": 54.55,
+"end": 55.23,
+"id": "w4",
+"file": "t175627"
+},
+{
+"text": "dan",
+"start": 55.24,
+"end": 55.72,
+"id": "w5",
+"file": "t175627"
+},
+{
+"text": "juga",
+"start": 55.72,
+"end": 55.98,
+"id": "w6",
+"file": "t175627"
+},
+{
+"text": "untuk",
+"start": 56,
+"end": 56.71,
+"id": "w7",
+"file": "t175627"
+},
+{
+"text": "general",
+"start": 57.13,
+"end": 57.9,
+"id": "w8",
+"file": "t175627"
+},
+{
+"text": "health",
+"start": 57.9,
+"end": 59.98,
+"id": "w9",
+"file": "t175627"
+},
+{
+"text": "general",
+"start": 60,
+"end": 62.54,
+"id": "w10",
+"file": "t175627"
+},
+{
+"text": "body,",
+"start": 62.54,
+"end": 64.05,
+"id": "w11",
+"file": "t175627"
+},
+{
+"text": "general",
+"start": 64.05,
+"end": 64.23,
+"id": "w12",
+"file": "t175627"
+},
+{
+"text": "health",
+"start": 64.23,
+"end": 64.39,
+"id": "w13",
+"file": "t175627"
+},
+{
+"text": "lah.",
+"start": 64.39,
+"end": 64.55,
+"id": "w14",
+"file": "t175627"
+},
+{
+"text": "So",
+"start": 64.56,
+"end": 64.6,
+"id": "w15",
+"file": "t175627"
+},
+{
+"text": "kalau",
+"start": 64.6,
+"end": 64.7,
+"id": "w16",
+"file": "t175627"
+},
+{
+"text": "kita",
+"start": 64.7,
+"end": 64.83,
+"id": "w17",
+"file": "t175627"
+},
+{
+"text": "ambil",
+"start": 64.83,
+"end": 65,
+"id": "w18",
+"file": "t175627"
+},
+{
+"text": "ni",
+"start": 65.13,
+"end": 65.5,
+"id": "w19",
+"file": "t175627"
+},
+{
+"text": "memang",
+"start": 65.5,
+"end": 66.99,
+"id": "w20",
+"file": "t175627"
+},
+{
+"text": "yang",
+"start": 66.68,
+"end": 67.393,
+"id": "w155",
+"file": "t175627"
+},
+{
+"text": "ini",
+"start": 67.393,
+"end": 68.107,
+"id": "w156",
+"file": "t175627"
+},
+{
+"text": "pula",
+"start": 68.107,
+"end": 68.82,
+"id": "w157",
+"file": "t175627"
+},
+{
+"text": "memang",
+"start": 68.82,
+"end": 68.93,
+"id": "w158",
+"file": "t175627"
+},
+{
+"text": "D-drop",
+"start": 69.05,
+"end": 69.66,
+"id": "w159",
+"file": "t175627"
+},
+{
+"text": "ni",
+"start": 69.66,
+"end": 69.9,
+"id": "w160",
+"file": "t175627"
+},
+{
+"text": "sebenarnya",
+"start": 69.92,
+"end": 70.83,
+"id": "w161",
+"file": "t175627"
+},
+{
+"text": "produk",
+"start": 71.18,
+"end": 72.32,
+"id": "w162",
+"file": "t175627"
+},
+{
+"text": "D-drop",
+"start": 72.32,
+"end": 73.453,
+"id": "w163",
+"file": "t175627"
+},
+{
+"text": "ni",
+"start": 73.453,
+"end": 74.587,
+"id": "w164",
+"file": "t175627"
+},
+{
+"text": "sebenarnya",
+"start": 74.587,
+"end": 75.72,
+"id": "w165",
+"file": "t175627"
+},
+{
+"text": "dia",
+"start": 75.72,
+"end": 76.853,
+"id": "w166",
+"file": "t175627"
+},
+{
+"text": "ada",
+"start": 76.853,
+"end": 77.987,
+"id": "w167",
+"file": "t175627"
+},
+{
+"text": "produk",
+"start": 77.987,
+"end": 79.12,
+"id": "w168",
+"file": "t175627"
+},
+{
+"text": "daripada",
+"start": 79.12,
+"end": 80.05,
+"id": "w169",
+"file": "t175627"
+},
+{
+"text": "Luang",
+"start": 80.05,
+"end": 81.07,
+"id": "w170",
+"file": "t175627"
+},
+{
+"text": "Gara",
+"start": 81.07,
+"end": 81.96,
+"id": "w171",
+"file": "t175627"
+},
+{
+"text": "tapi",
+"start": 82.23,
+"end": 82.26,
+"id": "w172",
+"file": "t175627"
+},
+{
+"text": "yang",
+"start": 82.26,
+"end": 82.56,
+"id": "w173",
+"file": "t175627"
+},
+{
+"text": "ini",
+"start": 82.56,
+"end": 82.78,
+"id": "w174",
+"file": "t175627"
+},
+{
+"text": "bila",
+"start": 82.78,
+"end": 83.07,
+"id": "w175",
+"file": "t175627"
+},
+{
+"text": "kita",
+"start": 83.07,
+"end": 83.35,
+"id": "w176",
+"file": "t175627"
+},
+{
+"text": "beli",
+"start": 83.42,
+"end": 83.72,
+"id": "w177",
+"file": "t175627"
+},
+{
+"text": "dia",
+"start": 83.72,
+"end": 83.99,
+"id": "w178",
+"file": "t175627"
+},
+{
+"text": "memang",
+"start": 83.99,
+"end": 84.33,
+"id": "w179",
+"file": "t175627"
+},
+{
+"text": "khas",
+"start": 84.33,
+"end": 84.58,
+"id": "w180",
+"file": "t175627"
+},
+{
+"text": "yang",
+"start": 84.58,
+"end": 84.86,
+"id": "w181",
+"file": "t175627"
+},
+{
+"text": "untuk",
+"start": 84.86,
+"end": 85.19,
+"id": "w182",
+"file": "t175627"
+},
+{
+"text": "jual",
+"start": 85.19,
+"end": 85.46,
+"id": "w183",
+"file": "t175627"
+},
+{
+"text": "dekat",
+"start": 85.46,
+"end": 85.73,
+"id": "w184",
+"file": "t175627"
+},
+{
+"text": "Malaysia",
+"start": 85.78,
+"end": 86.41,
+"id": "w185",
+"file": "t175627"
+},
+{
+"text": "so",
+"start": 86.41,
+"end": 86.69,
+"id": "w186",
+"file": "t175627"
+},
+{
+"text": "dia",
+"start": 86.69,
+"end": 86.79,
+"id": "w187",
+"file": "t175627"
+},
+{
+"text": "memang",
+"start": 86.79,
+"end": 87.24,
+"id": "w188",
+"file": "t175627"
+},
+{
+"text": "dapat",
+"start": 87.24,
+"end": 87.6,
+"id": "w189",
+"file": "t175627"
+},
+{
+"text": "award,",
+"start": 87.62,
+"end": 88.11,
+"id": "w190",
+"file": "t175627"
+},
+{
+"text": "ada",
+"start": 88.11,
+"end": 88.25,
+"id": "w191",
+"file": "t175627"
+},
+{
+"text": "juga",
+"start": 88.25,
+"end": 88.37,
+"id": "w192",
+"file": "t175627"
+},
+{
+"text": "dapat",
+"start": 88.37,
+"end": 88.68,
+"id": "w193",
+"file": "t175627"
+},
+{
+"text": "award",
+"start": 88.68,
+"end": 88.94,
+"id": "w194",
+"file": "t175627"
+},
+{
+"text": "dan",
+"start": 88.94,
+"end": 89.58,
+"id": "w195",
+"file": "t175627"
+},
+{
+"text": "juga",
+"start": 89.6,
+"end": 90.44,
+"id": "w196",
+"file": "t175627"
+},
+{
+"text": "dia",
+"start": 90.44,
+"end": 90.5,
+"id": "w197",
+"file": "t175627"
+},
+{
+"text": "saya",
+"start": 90.77,
+"end": 91.07,
+"id": "w198",
+"file": "t175627"
+},
+{
+"text": "rasa",
+"start": 91.07,
+"end": 91.61,
+"id": "w199",
+"file": "t175627"
+},
+{
+"text": "memang",
+"start": 91.63,
+"end": 92.05,
+"id": "w200",
+"file": "t175627"
+},
+{
+"text": "sangat-sangat",
+"start": 92.14,
+"end": 93.17,
+"id": "w201",
+"file": "t175627"
+},
+{
+"text": "bagus",
+"start": 93.19,
+"end": 93.58,
+"id": "w202",
+"file": "t175627"
+},
+{
+"text": "lah",
+"start": 93.58,
+"end": 93.88,
+"id": "w203",
+"file": "t175627"
+},
+{
+"text": "terutamanya",
+"start": 94.15,
+"end": 95.03,
+"id": "w204",
+"file": "t175627"
+},
+{
+"text": "saya",
+"start": 95.15,
+"end": 95.43,
+"id": "w205",
+"file": "t175627"
+},
+{
+"text": "rasa",
+"start": 95.52,
+"end": 95.89,
+"id": "w206",
+"file": "t175627"
+},
+{
+"text": "memang",
+"start": 95.98,
+"end": 96.67,
+"id": "w207",
+"file": "t175627"
+},
+{
+"text": "sangat-sangat",
+"start": 96.67,
+"end": 98.15,
+"id": "w208",
+"file": "t175627"
+},
+{
+"text": "bagus",
+"start": 98.15,
+"end": 98.78,
+"id": "w209",
+"file": "t175627"
+},
+{
+"text": "di",
+"start": 98.78,
+"end": 99.05,
+"id": "w210",
+"file": "t175627"
+},
+{
+"text": "drop",
+"start": 99.05,
+"end": 99.44,
+"id": "w211",
+"file": "t175627"
+},
+{
+"text": "yang",
+"start": 99.44,
+"end": 99.86,
+"id": "w212",
+"file": "t175627"
+},
+{
+"text": "vitamin",
+"start": 99.88,
+"end": 100.65,
+"id": "w213",
+"file": "t175627"
+},
+{
+"text": "Dvitamin",
+"start": 100.65,
+"end": 101.17,
+"id": "w214",
+"file": "t175627"
+},
+{
+"text": "D3",
+"start": 101.19,
+"end": 101.38,
+"id": "w215",
+"file": "t175627"
+},
+{
+"text": "ni",
+"start": 101.38,
+"end": 101.49,
+"id": "w216",
+"file": "t175627"
+},
+{
+"text": "sebenarnya",
+"start": 101.49,
+"end": 102.04,
+"id": "w217",
+"file": "t175627"
+},
+{
+"text": "sangat-sangat",
+"start": 102.04,
+"end": 102.73,
+"id": "w218",
+"file": "t175627"
+},
+{
+"text": "bagus",
+"start": 102.73,
+"end": 103.07,
+"id": "w219",
+"file": "t175627"
+},
+{
+"text": "terutamanya",
+"start": 103.07,
+"end": 103.88,
+"id": "w220",
+"file": "t175627"
+},
+{
+"text": "dalam",
+"start": 103.88,
+"end": 104.13,
+"id": "w221",
+"file": "t175627"
+},
+{
+"text": "keadaan",
+"start": 104.13,
+"end": 104.46,
+"id": "w222",
+"file": "t175627"
+},
+{
+"text": "sekarang",
+"start": 104.46,
+"end": 104.88,
+"id": "w223",
+"file": "t175627"
+},
+{
+"text": "yang",
+"start": 104.88,
+"end": 105.23,
+"id": "w224",
+"file": "t175627"
+},
+{
+"text": "mana",
+"start": 105.29,
+"end": 105.68,
+"id": "w225",
+"file": "t175627"
+},
+{
+"text": "kita",
+"start": 105.95,
+"end": 106.06,
+"id": "w226",
+"file": "t175627"
+},
+{
+"text": "jerebu",
+"start": 106.09,
+"end": 106.61,
+"id": "w227",
+"file": "t175627"
+},
+{
+"text": "dia",
+"start": 106.61,
+"end": 106.86,
+"id": "w228",
+"file": "t175627"
+},
+{
+"text": "tak",
+"start": 106.87,
+"end": 107.17,
+"id": "w229",
+"file": "t175627"
+},
+{
+"text": "terkawal",
+"start": 107.32,
+"end": 107.95,
+"id": "w230",
+"file": "t175627"
+},
+{
+"text": "matahari",
+"start": 108.17,
+"end": 108.52,
+"id": "w231",
+"file": "t175627"
+},
+{
+"text": "kita",
+"start": 108.52,
+"end": 108.8,
+"id": "w232",
+"file": "t175627"
+},
+{
+"text": "susah",
+"start": 108.8,
+"end": 109.14,
+"id": "w233",
+"file": "t175627"
+},
+{
+"text": "nak",
+"start": 109.14,
+"end": 109.36,
+"id": "w234",
+"file": "t175627"
+},
+{
+"text": "dapat",
+"start": 109.6,
+"end": 109.76,
+"id": "w235",
+"file": "t175627"
+},
+{
+"text": "terutama",
+"start": 109.76,
+"end": 110.37,
+"id": "w236",
+"file": "t175627"
+},
+{
+"text": "anak-anak",
+"start": 110.37,
+"end": 111.04,
+"id": "w237",
+"file": "t175627"
+},
+{
+"text": "kita",
+"start": 111.04,
+"end": 111.38,
+"id": "w238",
+"file": "t175627"
+},
+{
+"text": "kan",
+"start": 111.38,
+"end": 111.4,
+"id": "w239",
+"file": "t175627"
+},
+{
+"text": "yang",
+"start": 111.67,
+"end": 111.68,
+"id": "w240",
+"file": "t175627"
+},
+{
+"text": "memang",
+"start": 111.68,
+"end": 112.11,
+"id": "w241",
+"file": "t175627"
+},
+{
+"text": "tak",
+"start": 112.11,
+"end": 112.32,
+"id": "w242",
+"file": "t175627"
+},
+{
+"text": "terdedah",
+"start": 112.32,
+"end": 112.88,
+"id": "w243",
+"file": "t175627"
+},
+{
+"text": "sangat",
+"start": 113.04,
+"end": 113.31,
+"id": "w244",
+"file": "t175627"
+},
+{
+"text": "dengan",
+"start": 113.31,
+"end": 113.69,
+"id": "w245",
+"file": "t175627"
+},
+{
+"text": "matahari",
+"start": 113.72,
+"end": 114.34,
+"id": "w246",
+"file": "t175627"
+},
+{
+"text": "dan",
+"start": 114.34,
+"end": 114.61,
+"id": "w247",
+"file": "t175627"
+},
+{
+"text": "kita",
+"start": 114.61,
+"end": 114.85,
+"id": "w248",
+"file": "t175627"
+},
+{
+"text": "juga",
+"start": 114.85,
+"end": 115.14,
+"id": "w249",
+"file": "t175627"
+},
+{
+"text": "pun",
+"start": 115.14,
+"end": 115.36,
+"id": "w250",
+"file": "t175627"
+},
+{
+"text": "tak",
+"start": 115.36,
+"end": 115.57,
+"id": "w251",
+"file": "t175627"
+},
+{
+"text": "terdedah",
+"start": 115.57,
+"end": 116.16,
+"id": "w252",
+"file": "t175627"
+},
+{
+"text": "sangat",
+"start": 116.16,
+"end": 116.35,
+"id": "w253",
+"file": "t175627"
+},
+{
+"text": "dengan",
+"start": 116.55,
+"end": 117.04,
+"id": "w254",
+"file": "t175627"
+},
+{
+"text": "matahari",
+"start": 117.04,
+"end": 117.65,
+"id": "w255",
+"file": "t175627"
+},
+{
+"text": "so",
+"start": 117.93,
+"end": 118.4,
+"id": "w256",
+"file": "t175627"
+},
+{
+"text": "kita",
+"start": 118.4,
+"end": 118.62,
+"id": "w257",
+"file": "t175627"
+},
+{
+"text": "nak",
+"start": 118.62,
+"end": 118.78,
+"id": "w258",
+"file": "t175627"
+},
+{
+"text": "dapatkan",
+"start": 118.78,
+"end": 119.21,
+"id": "w259",
+"file": "t175627"
+},
+{
+"text": "daripada",
+"start": 119.3,
+"end": 119.61,
+"id": "w260",
+"file": "t175627"
+},
+{
+"text": "mana",
+"start": 119.69,
+"end": 119.93,
+"id": "w261",
+"file": "t175627"
+},
+{
+"text": "terpaksalah",
+"start": 119.93,
+"end": 120.48,
+"id": "w262",
+"file": "t175627"
+},
+{
+"text": "kita",
+"start": 120.48,
+"end": 120.65,
+"id": "w263",
+"file": "t175627"
+},
+{
+"text": "ambil",
+"start": 120.65,
+"end": 120.88,
+"id": "w264",
+"file": "t175627"
+},
+{
+"text": "sedikit",
+"start": 120.88,
+"end": 121.27,
+"id": "w265",
+"file": "t175627"
+},
+{
+"text": "daripada",
+"start": 121.29,
+"end": 121.73,
+"id": "w266",
+"file": "t175627"
+},
+{
+"text": "bentuk",
+"start": 121.73,
+"end": 122.12,
+"id": "w267",
+"file": "t175627"
+},
+{
+"text": "supliment",
+"start": 122.12,
+"end": 123.06,
+"id": "w268",
+"file": "t175627"
+},
+{
+"text": "dan",
+"start": 123.06,
+"end": 123.33,
+"id": "w269",
+"file": "t175627"
+},
+{
+"text": "ini",
+"start": 123.33,
+"end": 123.48,
+"id": "w270",
+"file": "t175627"
+},
+{
+"text": "adalah",
+"start": 123.48,
+"end": 123.91,
+"id": "w271",
+"file": "t175627"
+},
+{
+"text": "satu",
+"start": 123.91,
+"end": 124.2,
+"id": "w272",
+"file": "t175627"
+},
+{
+"text": "drop",
+"start": 124.2,
+"end": 124.52,
+"id": "w273",
+"file": "t175627"
+},
+{
+"text": "which",
+"start": 124.7,
+"end": 124.8,
+"id": "w274",
+"file": "t175627"
+},
+{
+"text": "is",
+"start": 124.8,
+"end": 124.91,
+"id": "w275",
+"file": "t175627"
+},
+{
+"text": "sangat-sangat",
+"start": 124.91,
+"end": 125.63,
+"id": "w276",
+"file": "t175627"
+},
+{
+"text": "senang",
+"start": 125.63,
+"end": 126,
+"id": "w277",
+"file": "t175627"
+},
+{
+"text": "korang",
+"start": 126.25,
+"end": 126.5,
+"id": "w278",
+"file": "t175627"
+},
+{
+"text": "just",
+"start": 126.5,
+"end": 126.83,
+"id": "w279",
+"file": "t175627"
+},
+{
+"text": "buka",
+"start": 126.83,
+"end": 127.15,
+"id": "w280",
+"file": "t175627"
+},
+{
+"text": "sahaja",
+"start": 127.15,
+"end": 127.68,
+"id": "w281",
+"file": "t175627"
+},
+{
+"text": "korang",
+"start": 127.83,
+"end": 127.98,
+"id": "w282",
+"file": "t175627"
+},
+{
+"text": "boleh",
+"start": 127.98,
+"end": 128.23,
+"id": "w283",
+"file": "t175627"
+},
+{
+"text": "drop",
+"start": 128.23,
+"end": 128.42,
+"id": "w284",
+"file": "t175627"
+},
+{
+"text": "dekat",
+"start": 128.42,
+"end": 128.68,
+"id": "w285",
+"file": "t175627"
+},
+{
+"text": "dalam",
+"start": 128.68,
+"end": 128.91,
+"id": "w286",
+"file": "t175627"
+},
+{
+"text": "mulut",
+"start": 128.91,
+"end": 129.2,
+"id": "w287",
+"file": "t175627"
+},
+{
+"text": "direct",
+"start": 129.32,
+"end": 129.63,
+"id": "w288",
+"file": "t175627"
+},
+{
+"text": "ataupun",
+"start": 129.63,
+"end": 130.01,
+"id": "w289",
+"file": "t175627"
+},
+{
+"text": "korang",
+"start": 130.01,
+"end": 130.33,
+"id": "w290",
+"file": "t175627"
+},
+{
+"text": "letak",
+"start": 130.33,
+"end": 130.59,
+"id": "w291",
+"file": "t175627"
+},
+{
+"text": "dalam",
+"start": 130.59,
+"end": 130.85,
+"id": "w292",
+"file": "t175627"
+},
+{
+"text": "sudut",
+"start": 130.86,
+"end": 131.16,
+"id": "w293",
+"file": "t175627"
+},
+{
+"text": "so",
+"start": 131.16,
+"end": 131.29,
+"id": "w294",
+"file": "t175627"
+},
+{
+"text": "macam",
+"start": 131.43,
+"end": 131.62,
+"id": "w295",
+"file": "t175627"
+},
+{
+"text": "ni",
+"start": 131.62,
+"end": 131.75,
+"id": "w296",
+"file": "t175627"
+},
+{
+"text": "contohnya",
+"start": 131.75,
+"end": 132.34,
+"id": "w297",
+"file": "t175627"
+},
+{
+"text": "korang",
+"start": 132.35,
+"end": 132.86,
+"id": "w298",
+"file": "t175627"
+},
+{
+"text": "boleh",
+"start": 132.86,
+"end": 133.17,
+"id": "w299",
+"file": "t175627"
+},
+{
+"text": "tengok",
+"start": 133.26,
+"end": 133.79,
+"id": "w300",
+"file": "t175627"
+},
+{
+"text": "sini",
+"start": 133.79,
+"end": 134.15,
+"id": "w301",
+"file": "t175627"
+},
+{
+"text": "kita",
+"start": 134.43,
+"end": 134.72,
+"id": "w302",
+"file": "t175627"
+},
+{
+"text": "tekan",
+"start": 134.72,
+"end": 135.36,
+"id": "w303",
+"file": "t175627"
+},
+{
+"text": "je",
+"start": 135.36,
+"end": 135.7,
+"id": "w304",
+"file": "t175627"
+},
+{
+"text": "tu",
+"start": 135.8,
+"end": 136,
+"id": "w305",
+"file": "t175627"
+},
+{
+"text": "haa,",
+"start": 136.23,
+"end": 136.57,
+"id": "w306",
+"file": "t175627"
+},
+{
+"text": "satu",
+"start": 136.57,
+"end": 137.04,
+"id": "w307",
+"file": "t175627"
+},
+{
+"text": "drop",
+"start": 137.04,
+"end": 137.48,
+"id": "w308",
+"file": "t175627"
+},
+{
+"text": "dua",
+"start": 137.64,
+"end": 137.86,
+"id": "w309",
+"file": "t175627"
+},
+{
+"text": "drop",
+"start": 137.86,
+"end": 138.02,
+"id": "w310",
+"file": "t175627"
+},
+{
+"text": "Dan",
+"start": 138,
+"end": 138.21,
+"id": "w0",
+"file": "t175627"
+},
+{
+"text": "dia",
+"start": 138.41,
+"end": 138.44,
+"id": "w1",
+"file": "t175627"
+},
+{
+"text": "tak",
+"start": 138.44,
+"end": 138.66,
+"id": "w2",
+"file": "t175627"
+},
+{
+"text": "ada",
+"start": 138.66,
+"end": 138.88,
+"id": "w3",
+"file": "t175627"
+},
+{
+"text": "rasa",
+"start": 138.88,
+"end": 139.13,
+"id": "w4",
+"file": "t175627"
+},
+{
+"text": "apa,",
+"start": 139.2,
+"end": 139.55,
+"id": "w5",
+"file": "t175627"
+},
+{
+"text": "dia",
+"start": 139.55,
+"end": 139.77,
+"id": "w6",
+"file": "t175627"
+},
+{
+"text": "daripada",
+"start": 139.77,
+"end": 140.3,
+"id": "w7",
+"file": "t175627"
+},
+{
+"text": "coconut,",
+"start": 140.37,
+"end": 141.07,
+"id": "w8",
+"file": "t175627"
+},
+{
+"text": "jadi",
+"start": 141.11,
+"end": 141.37,
+"id": "w9",
+"file": "t175627"
+},
+{
+"text": "daripada",
+"start": 141.37,
+"end": 141.86,
+"id": "w10",
+"file": "t175627"
+},
+{
+"text": "sumber",
+"start": 142.2,
+"end": 146.07,
+"id": "w11",
+"file": "t175627"
+},
+{
+"text": "Dan",
+"start": 146.07,
+"end": 147.638,
+"id": "w12",
+"file": "t175627"
+},
+{
+"text": "D-drop",
+"start": 147.638,
+"end": 149.205,
+"id": "w13",
+"file": "t175627"
+},
+{
+"text": "ni",
+"start": 149.205,
+"end": 150.773,
+"id": "w14",
+"file": "t175627"
+},
+{
+"text": "daripada",
+"start": 150.773,
+"end": 152.34,
+"id": "w15",
+"file": "t175627"
+},
+{
+"text": "sumber",
+"start": 152.34,
+"end": 153.46,
+"id": "w16",
+"file": "t175627"
+},
+{
+"text": "kelapa,",
+"start": 153.46,
+"end": 155.33,
+"id": "w17",
+"file": "t175627"
+},
+{
+"text": "jadi",
+"start": 155.45,
+"end": 155.55,
+"id": "w18",
+"file": "t175627"
+},
+{
+"text": "dia",
+"start": 155.55,
+"end": 155.71,
+"id": "w19",
+"file": "t175627"
+},
+{
+"text": "memang",
+"start": 155.71,
+"end": 156.03,
+"id": "w20",
+"file": "t175627"
+},
+{
+"text": "tak",
+"start": 156.03,
+"end": 156.1,
+"id": "w21",
+"file": "t175627"
+},
+{
+"text": "ada",
+"start": 156.1,
+"end": 156.35,
+"id": "w22",
+"file": "t175627"
+},
+{
+"text": "rasa",
+"start": 156.54,
+"end": 156.56,
+"id": "w23",
+"file": "t175627"
+},
+{
+"text": "apa-apa",
+"start": 156.56,
+"end": 156.84,
+"id": "w24",
+"file": "t175627"
+},
+{
+"text": "Anak",
+"start": 156.84,
+"end": 157.07,
+"id": "w25",
+"file": "t175627"
+},
+{
+"text": "korang",
+"start": 157.25,
+"end": 157.42,
+"id": "w26",
+"file": "t175627"
+},
+{
+"text": "memang",
+"start": 157.42,
+"end": 157.77,
+"id": "w27",
+"file": "t175627"
+},
+{
+"text": "boleh",
+"start": 157.77,
+"end": 158.07,
+"id": "w28",
+"file": "t175627"
+},
+{
+"text": "minum",
+"start": 158.07,
+"end": 158.36,
+"id": "w29",
+"file": "t175627"
+},
+{
+"text": "dengan",
+"start": 158.36,
+"end": 158.7,
+"id": "w30",
+"file": "t175627"
+},
+{
+"text": "senang.",
+"start": 158.7,
+"end": 159.35,
+"id": "w31",
+"file": "t175627"
+},
+{
+"text": "Sophia!",
+"start": 159.35,
+"end": 159.84,
+"id": "w32",
+"file": "t175627"
+},
+{
+"text": "vitamin",
+"start": 161.21,
+"end": 161.81,
+"id": "w351",
+"file": "t175627"
+},
+{
+"text": "Dingat",
+"start": 161.81,
+"end": 162.27,
+"id": "w352",
+"file": "t175627"
+},
+{
+"text": "tak",
+"start": 162.27,
+"end": 162.47,
+"id": "w353",
+"file": "t175627"
+},
+{
+"text": "dulu?",
+"start": 162.49,
+"end": 162.8,
+"id": "w354",
+"file": "t175627"
+},
+{
+"text": "ingat",
+"start": 162.95,
+"end": 163.05,
+"id": "w355",
+"file": "t175627"
+},
+{
+"text": "tak",
+"start": 163.07,
+"end": 163.19,
+"id": "w356",
+"file": "t175627"
+},
+{
+"text": "dulu",
+"start": 163.21,
+"end": 163.4,
+"id": "w357",
+"file": "t175627"
+},
+{
+"text": "kita",
+"start": 163.4,
+"end": 163.6,
+"id": "w358",
+"file": "t175627"
+},
+{
+"text": "minum?",
+"start": 163.6,
+"end": 163.86,
+"id": "w359",
+"file": "t175627"
+},
+{
+"text": "nak?",
+"start": 163.9,
+"end": 164.72,
+"id": "w360",
+"file": "t175627"
+},
+{
+"text": "jadi",
+"start": 164.72,
+"end": 164.99,
+"id": "w361",
+"file": "t175627"
+},
+{
+"text": "senang",
+"start": 164.99,
+"end": 165.26,
+"id": "w362",
+"file": "t175627"
+},
+{
+"text": "je,",
+"start": 165.27,
+"end": 165.56,
+"id": "w363",
+"file": "t175627"
+},
+{
+"text": "satu",
+"start": 165.56,
+"end": 165.87,
+"id": "w364",
+"file": "t175627"
+},
+{
+"text": "drop",
+"start": 165.89,
+"end": 166.21,
+"id": "w365",
+"file": "t175627"
+},
+{
+"text": "macam",
+"start": 166.36,
+"end": 166.64,
+"id": "w366",
+"file": "t175627"
+},
+{
+"text": "ni",
+"start": 166.64,
+"end": 166.74,
+"id": "w367",
+"file": "t175627"
+},
+{
+"text": "korang",
+"start": 167.1,
+"end": 167.36,
+"id": "w368",
+"file": "t175627"
+},
+{
+"text": "tengok",
+"start": 167.36,
+"end": 167.9,
+"id": "w369",
+"file": "t175627"
+},
+{
+"text": "cukup,",
+"start": 168.17,
+"end": 168.64,
+"id": "w370",
+"file": "t175627"
+},
+{
+"text": "dalam",
+"start": 168.64,
+"end": 169.01,
+"id": "w371",
+"file": "t175627"
+},
+{
+"text": "satu",
+"start": 169.01,
+"end": 169.32,
+"id": "w372",
+"file": "t175627"
+},
+{
+"text": "drop",
+"start": 169.54,
+"end": 169.62,
+"id": "w373",
+"file": "t175627"
+},
+{
+"text": "tu",
+"start": 169.62,
+"end": 169.77,
+"id": "w374",
+"file": "t175627"
+},
+{
+"text": "dah",
+"start": 169.77,
+"end": 169.91,
+"id": "w375",
+"file": "t175627"
+},
+{
+"text": "ada",
+"start": 169.96,
+"end": 170.21,
+"id": "w376",
+"file": "t175627"
+},
+{
+"text": "seribu",
+"start": 170.21,
+"end": 170.65,
+"id": "w377",
+"file": "t175627"
+},
+{
+"text": "ayu",
+"start": 170.65,
+"end": 170.92,
+"id": "w378",
+"file": "t175627"
+},
+{
+"text": "korang",
+"start": 171.19,
+"end": 171.52,
+"id": "w379",
+"file": "t175627"
+},
+{
+"text": "tengok",
+"start": 171.52,
+"end": 172.1,
+"id": "w380",
+"file": "t175627"
+},
+{
+"text": "lah,",
+"start": 172.11,
+"end": 172.62,
+"id": "w381",
+"file": "t175627"
+},
+{
+"text": "tak",
+"start": 172.62,
+"end": 172.87,
+"id": "w382",
+"file": "t175627"
+},
+{
+"text": "ada",
+"start": 172.87,
+"end": 173.21,
+"id": "w383",
+"file": "t175627"
+},
+{
+"text": "rasa",
+"start": 173.21,
+"end": 173.62,
+"id": "w384",
+"file": "t175627"
+},
+{
+"text": "apa-apa",
+"start": 173.62,
+"end": 174.32,
+"id": "w385",
+"file": "t175627"
+},
+{
+"text": "pun",
+"start": 174.32,
+"end": 174.66,
+"id": "w386",
+"file": "t175627"
+},
+{
+"text": "sedap?",
+"start": 174.93,
+"end": 175.66,
+"id": "w387",
+"file": "t175627"
+},
+{
+"text": "boleh,",
+"start": 175.93,
+"end": 176.22,
+"id": "w388",
+"file": "t175627"
+},
+{
+"text": "nak",
+"start": 176.22,
+"end": 176.46,
+"id": "w389",
+"file": "t175627"
+},
+{
+"text": "lagi",
+"start": 176.46,
+"end": 176.8,
+"id": "w390",
+"file": "t175627"
+},
+{
+"text": "nak",
+"start": 176.8,
+"end": 177.07,
+"id": "w391",
+"file": "t175627"
+},
+{
+"text": "lagi",
+"start": 177.07,
+"end": 177.41,
+"id": "w392",
+"file": "t175627"
+},
+{
+"text": "kan?",
+"start": 177.41,
+"end": 177.74,
+"id": "w393",
+"file": "t175627"
+},
+{
+"text": "tengok",
+"start": 177.74,
+"end": 177.86,
+"id": "w394",
+"file": "t175627"
+},
+{
+"text": "memang",
+"start": 177.87,
+"end": 178.17,
+"id": "w395",
+"file": "t175627"
+},
+{
+"text": "takkan",
+"start": 178.17,
+"end": 178.48,
+"id": "w396",
+"file": "t175627"
+},
+{
+"text": "cukup",
+"start": 178.48,
+"end": 178.72,
+"id": "w397",
+"file": "t175627"
+},
+{
+"text": "satu",
+"start": 178.72,
+"end": 178.82,
+"id": "w398",
+"file": "t175627"
+},
+{
+"text": "drop",
+"start": 178.9,
+"end": 179.16,
+"id": "w399",
+"file": "t175627"
+},
+{
+"text": "tapi",
+"start": 179.16,
+"end": 179.43,
+"id": "w400",
+"file": "t175627"
+},
+{
+"text": "satu",
+"start": 179.43,
+"end": 179.55,
+"id": "w401",
+"file": "t175627"
+},
+{
+"text": "drop..",
+"start": 179.57,
+"end": 180.06,
+"id": "w402",
+"file": "t175627"
+},
+{
+"text": "dia",
+"start": 180.06,
+"end": 180.2,
+"id": "w403",
+"file": "t175627"
+},
+{
+"text": "rasa",
+"start": 180.2,
+"end": 180.39,
+"id": "w404",
+"file": "t175627"
+},
+{
+"text": "jagung",
+"start": 180.39,
+"end": 180.71,
+"id": "w405",
+"file": "t175627"
+},
+{
+"text": "iya,",
+"start": 180.92,
+"end": 181.41,
+"id": "w406",
+"file": "t175627"
+},
+{
+"text": "dan",
+"start": 181.41,
+"end": 181.6,
+"id": "w407",
+"file": "t175627"
+},
+{
+"text": "satu",
+"start": 181.6,
+"end": 181.88,
+"id": "w408",
+"file": "t175627"
+},
+{
+"text": "drop",
+"start": 181.88,
+"end": 182.14,
+"id": "w409",
+"file": "t175627"
+},
+{
+"text": "tu",
+"start": 182.15,
+"end": 182.28,
+"id": "w410",
+"file": "t175627"
+},
+{
+"text": "bersama",
+"start": 182.38,
+"end": 182.69,
+"id": "w411",
+"file": "t175627"
+},
+{
+"text": "dengan",
+"start": 182.69,
+"end": 183.16,
+"id": "w412",
+"file": "t175627"
+},
+{
+"text": "seribu",
+"start": 183.16,
+"end": 183.55,
+"id": "w413",
+"file": "t175627"
+},
+{
+"text": "ayu",
+"start": 183.55,
+"end": 183.86,
+"id": "w414",
+"file": "t175627"
+},
+{
+"text": "which",
+"start": 183.86,
+"end": 184.13,
+"id": "w415",
+"file": "t175627"
+},
+{
+"text": "is",
+"start": 184.13,
+"end": 184.17,
+"id": "w416",
+"file": "t175627"
+},
+{
+"text": "sangat-sangat",
+"start": 184.17,
+"end": 184.71,
+"id": "w417",
+"file": "t175627"
+},
+{
+"text": "cukup",
+"start": 184.72,
+"end": 184.92,
+"id": "w418",
+"file": "t175627"
+},
+{
+"text": "untuk",
+"start": 184.93,
+"end": 185.14,
+"id": "w419",
+"file": "t175627"
+},
+{
+"text": "anak",
+"start": 185.14,
+"end": 185.33,
+"id": "w420",
+"file": "t175627"
+},
+{
+"text": "korang",
+"start": 185.38,
+"end": 185.66,
+"id": "w421",
+"file": "t175627"
+},
+{
+"text": "dan",
+"start": 185.66,
+"end": 185.93,
+"id": "w422",
+"file": "t175627"
+},
+{
+"text": "juga",
+"start": 185.93,
+"end": 186.18,
+"id": "w423",
+"file": "t175627"
+},
+{
+"text": "cukup",
+"start": 186.18,
+"end": 186.54,
+"id": "w424",
+"file": "t175627"
+},
+{
+"text": "untuk",
+"start": 186.55,
+"end": 186.84,
+"id": "w425",
+"file": "t175627"
+},
+{
+"text": "maintain",
+"start": 187.05,
+"end": 187.56,
+"id": "w426",
+"file": "t175627"
+},
+{
+"text": "korang",
+"start": 187.56,
+"end": 188,
+"id": "w427",
+"file": "t175627"
+},
+{
+"text": "punya",
+"start": 188,
+"end": 188.4,
+"id": "w428",
+"file": "t175627"
+},
+{
+"text": "vitamin",
+"start": 188.4,
+"end": 188.9,
+"id": "w429",
+"file": "t175627"
+},
+{
+"text": "D3",
+"start": 188.9,
+"end": 189.2,
+"id": "w430",
+"file": "t175627"
+},
+{
+"text": "dalam",
+"start": 189.21,
+"end": 189.47,
+"id": "w431",
+"file": "t175627"
+},
+{
+"text": "badan",
+"start": 189.54,
+"end": 189.74,
+"id": "w432",
+"file": "t175627"
+},
+{
+"text": "seribu",
+"start": 189.96,
+"end": 190.18,
+"id": "w433",
+"file": "t175627"
+},
+{
+"text": "hingga",
+"start": 190.18,
+"end": 190.62,
+"id": "w434",
+"file": "t175627"
+},
+{
+"text": "lima",
+"start": 190.63,
+"end": 190.9,
+"id": "w435",
+"file": "t175627"
+},
+{
+"text": "ribu",
+"start": 190.91,
+"end": 191.26,
+"id": "w436",
+"file": "t175627"
+},
+{
+"text": "so",
+"start": 191.26,
+"end": 191.37,
+"id": "w437",
+"file": "t175627"
+},
+{
+"text": "kalau",
+"start": 191.53,
+"end": 191.64,
+"id": "w438",
+"file": "t175627"
+},
+{
+"text": "korang",
+"start": 191.67,
+"end": 191.95,
+"id": "w439",
+"file": "t175627"
+},
+{
+"text": "nak",
+"start": 191.96,
+"end": 192.11,
+"id": "w440",
+"file": "t175627"
+},
+{
+"text": "dapatkan",
+"start": 192.12,
+"end": 192.6,
+"id": "w441",
+"file": "t175627"
+},
+{
+"text": "di",
+"start": 192.6,
+"end": 192.72,
+"id": "w442",
+"file": "t175627"
+},
+{
+"text": "drop",
+"start": 192.9,
+"end": 192.96,
+"id": "w443",
+"file": "t175627"
+},
+{
+"text": "ni",
+"start": 192.96,
+"end": 193.1,
+"id": "w444",
+"file": "t175627"
+},
+{
+"text": "saya",
+"start": 193.1,
+"end": 193.37,
+"id": "w445",
+"file": "t175627"
+},
+{
+"text": "ada",
+"start": 193.37,
+"end": 193.48,
+"id": "w446",
+"file": "t175627"
+},
+{
+"text": "letak",
+"start": 193.51,
+"end": 193.75,
+"id": "w447",
+"file": "t175627"
+},
+{
+"text": "dekat",
+"start": 193.75,
+"end": 194.02,
+"id": "w448",
+"file": "t175627"
+},
+{
+"text": "bawah,",
+"start": 194.02,
+"end": 194.38,
+"id": "w449",
+"file": "t175627"
+},
+{
+"text": "dekat",
+"start": 194.38,
+"end": 194.53,
+"id": "w450",
+"file": "t175627"
+},
+{
+"text": "belakang",
+"start": 194.53,
+"end": 194.75,
+"id": "w451",
+"file": "t175627"
+},
+{
+"text": "kuning",
+"start": 194.77,
+"end": 194.99,
+"id": "w452",
+"file": "t175627"
+},
+{
+"text": "korang",
+"start": 195,
+"end": 195.22,
+"id": "w453",
+"file": "t175627"
+},
+{
+"text": "boleh",
+"start": 195.27,
+"end": 195.39,
+"id": "w454",
+"file": "t175627"
+},
+{
+"text": "cekat",
+"start": 195.41,
+"end": 195.58,
+"id": "w455",
+"file": "t175627"
+},
+{
+"text": "terus",
+"start": 195.58,
+"end": 195.76,
+"id": "w456",
+"file": "t175627"
+},
+{
+"text": "dekat",
+"start": 195.77,
+"end": 195.95,
+"id": "w457",
+"file": "t175627"
+},
+{
+"text": "belakang",
+"start": 195.95,
+"end": 196.24,
+"id": "w458",
+"file": "t175627"
+},
+{
+"text": "kuning",
+"start": 196.24,
+"end": 196.56,
+"id": "w459",
+"file": "t175627"
+},
+{
+"text": "approved!",
+"start": 196.83,
+"end": 198.57,
+"id": "w460",
+"file": "t175627"
+},
+{
+"text": "saya",
+"start": 199.25,
+"end": 199.55,
+"id": "w461",
+"file": "t175627"
+},
+{
+"text": "rasa",
+"start": 199.55,
+"end": 200.09,
+"id": "w462",
+"file": "t175627"
+},
+{
+"text": "jagung",
+"start": 200.09,
+"end": 200.93,
+"id": "w463",
+"file": "t175627"
+},
+{
+"text": "eh,",
+"start": 201.16,
+"end": 201.34,
+"id": "w464",
+"file": "t175627"
+},
+{
+"text": "nak",
+"start": 201.35,
+"end": 201.61,
+"id": "w465",
+"file": "t175627"
+},
+{
+"text": "lagi?",
+"start": 201.61,
+"end": 202,
+"id": "w466",
+"file": "t175627"
+},
+{
+"text": "tak",
+"start": 202,
+"end": 202.27,
+"id": "w467",
+"file": "t175627"
+},
+{
+"text": "boleh,",
+"start": 202.27,
+"end": 202.86,
+"id": "w468",
+"file": "t175627"
+},
+{
+"text": "satu",
+"start": 202.86,
+"end": 203.18,
+"id": "w469",
+"file": "t175627"
+},
+{
+"text": "ati",
+"start": 203.19,
+"end": 203.47,
+"id": "w470",
+"file": "t175627"
+},
+{
+"text": "satu",
+"start": 203.64,
+"end": 203.86,
+"id": "w471",
+"file": "t175627"
+},
+{
+"text": "je",
+"start": 203.86,
+"end": 203.95,
+"id": "w472",
+"file": "t175627"
+}
+]
