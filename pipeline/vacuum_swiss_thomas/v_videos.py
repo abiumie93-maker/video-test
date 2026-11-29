@@ -3,7 +3,7 @@ PDIR = "p7"
 EXP = "VID_20260929_174125"; WIFE = "X_20260929_205415"; TEST = "X_20260929_213215"; UNBOX = "X_20260929_221149"
 EGG = "VID_20260928_210142"; WASH = "VID_20260928_210409"; SELF = "VID_20260928_210746"; TANK = "VID_20261004_091506"
 SETUP = "VID_20261004_091802"; RACE1 = "VID_20260929_134751"; RACE2 = "VID_20260929_134808"; RACE3 = "VID_20260929_134826"
-SHIFT = {EXP: -0.12, WIFE: -0.04, TEST: -0.08, UNBOX: -0.12, SETUP: -0.16, WASH: -0.20, TANK: -0.16, EGG: -0.16, SELF: -0.16,
+SHIFT = {EXP: -0.12, WIFE: -0.04, TEST: -0.12, UNBOX: -0.12, SETUP: -0.16, WASH: -0.20, TANK: -0.16, EGG: -0.16, SELF: -0.16,
          RACE1: -0.12, RACE2: -0.12, RACE3: -0.12}   # SyncNet (low-confidence clips take the value of the same phone/day)
 COMMON_SFX = {"kuning": (1992, 0.45), "murah": (2000, 0.4), "mahal": (946, 0.25), "wow": (3083, 0.5), "button": (2585, 0.55),
               "klik": (1120, 0.6), "lock": (1120, 0.6), "tekan": (2585, 0.5), "approved": (2870, 0.35)}
