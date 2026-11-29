@@ -180,7 +180,7 @@ if VID == "1":
 if VID == "2":
     h = E.say("h", 34.00, 42.60, clip=B_)       # anak saya tak terkecuali, anak saya ada asma, keluarga kuat sejarah
     s1 = E.say("s1", 20.75, 34.05, clip=B_)     # sepanjang jerebu 2 bulan, ramai datang klinik: susah nafas, batuk, sakit dada
-    s2 = E.say("s2", 43.30, 48.65, clip=B_)     # sepanjang jerebu saya utamakan sedikit supplement untuk anak
+    s2 = E.say("s2", 43.30, 49.35, clip=B_)     # sepanjang jerebu saya utamakan sedikit supplement untuk anak
     s3 = E.say("s3", 53.00, 59.70, clip=B_)     # tapi untuk anak saya nak jaga batuk supaya boleh pergi sekolah
     s4 = E.say("s4", 66.05, 68.80, clip=B_)     # antara yang saya amalkan adalah black turmeric for kids ni
     for s in (h, s1, s2, s3, s4): E.synced(s)
