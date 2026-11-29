@@ -220,7 +220,7 @@ FACES = json.load(open(f"{WORK}/faces.json")) if os.path.exists(f"{WORK}/faces.j
 def cam(t):
     i = seg_at(t); sg = SEGS[i]; u = t - sg["t"]
     par = 1.0 if i % 2 == 0 else 1.08
-    push = 1 + 0.03 * min(1, u / max(0.5, sg["n"] / FPS))
+    push = 1 + 0.03 * min(1, max(0, u) / max(0.5, sg["n"] / FPS))
     if sg["clip"] == TV.L and FACES:                         # wide living-room shot: frame on the speaker
         cx, cy, fh = FACES[i]; zb = min(1.7, max(1.2, 0.22 * H / max(fh, 80)))
         z = zb * par * push; w, h = W / z, H / z
