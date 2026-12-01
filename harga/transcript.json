@@ -1,0 +1,898 @@
+[
+{
+"text": "Tengok",
+"start": 0.16,
+"end": 0.98,
+"id": "w0",
+"file": "main"
+},
+{
+"text": "ni",
+"start": 0.98,
+"end": 1.31,
+"id": "w1",
+"file": "main"
+},
+{
+"text": "guys,",
+"start": 1.31,
+"end": 2.13,
+"id": "w2",
+"file": "main"
+},
+{
+"text": "wife",
+"start": 2.13,
+"end": 2.39,
+"id": "w3",
+"file": "main"
+},
+{
+"text": "saya",
+"start": 2.39,
+"end": 2.64,
+"id": "w4",
+"file": "main"
+},
+{
+"text": "nak",
+"start": 2.64,
+"end": 2.85,
+"id": "w5",
+"file": "main"
+},
+{
+"text": "beli",
+"start": 2.85,
+"end": 3.1,
+"id": "w6",
+"file": "main"
+},
+{
+"text": "bunga",
+"start": 3.11,
+"end": 3.43,
+"id": "w7",
+"file": "main"
+},
+{
+"text": "ni,",
+"start": 3.43,
+"end": 3.81,
+"id": "w8",
+"file": "main"
+},
+{
+"text": "pasu",
+"start": 3.81,
+"end": 4.22,
+"id": "w9",
+"file": "main"
+},
+{
+"text": "bunga",
+"start": 4.23,
+"end": 4.76,
+"id": "w10",
+"file": "main"
+},
+{
+"text": "ni.",
+"start": 4.76,
+"end": 5,
+"id": "w11",
+"file": "main"
+},
+{
+"text": "So",
+"start": 5,
+"end": 5.27,
+"id": "w12",
+"file": "main"
+},
+{
+"text": "bila",
+"start": 5.27,
+"end": 5.57,
+"id": "w13",
+"file": "main"
+},
+{
+"text": "buka",
+"start": 5.57,
+"end": 5.95,
+"id": "w14",
+"file": "main"
+},
+{
+"text": "dekat",
+"start": 5.95,
+"end": 6.39,
+"id": "w15",
+"file": "main"
+},
+{
+"text": "TikTok",
+"start": 6.99,
+"end": 7.01,
+"id": "w16",
+"file": "main"
+},
+{
+"text": "biasa,",
+"start": 7.01,
+"end": 7.67,
+"id": "w17",
+"file": "main"
+},
+{
+"text": "dia",
+"start": 7.67,
+"end": 7.9,
+"id": "w18",
+"file": "main"
+},
+{
+"text": "akan",
+"start": 7.9,
+"end": 8.19,
+"id": "w19",
+"file": "main"
+},
+{
+"text": "suruh.",
+"start": 8.2,
+"end": 8.71,
+"id": "w20",
+"file": "main"
+},
+{
+"text": "Bukalah",
+"start": 8.71,
+"end": 9,
+"id": "w21",
+"file": "main"
+},
+{
+"text": "dia",
+"start": 9,
+"end": 9.12,
+"id": "w22",
+"file": "main"
+},
+{
+"text": "akan",
+"start": 9.12,
+"end": 9.28,
+"id": "w23",
+"file": "main"
+},
+{
+"text": "suruh,",
+"start": 9.28,
+"end": 9.61,
+"id": "w24",
+"file": "main"
+},
+{
+"text": "dia",
+"start": 9.61,
+"end": 9.63,
+"id": "w25",
+"file": "main"
+},
+{
+"text": "akan",
+"start": 9.75,
+"end": 10,
+"id": "w26",
+"file": "main"
+},
+{
+"text": "bagi",
+"start": 10.16,
+"end": 10.68,
+"id": "w27",
+"file": "main"
+},
+{
+"text": "kita",
+"start": 10.68,
+"end": 10.94,
+"id": "w28",
+"file": "main"
+},
+{
+"text": "dua",
+"start": 11.05,
+"end": 11.12,
+"id": "w29",
+"file": "main"
+},
+{
+"text": "harga",
+"start": 11.12,
+"end": 11.6,
+"id": "w30",
+"file": "main"
+},
+{
+"text": "yang",
+"start": 11.6,
+"end": 11.79,
+"id": "w31",
+"file": "main"
+},
+{
+"text": "mana",
+"start": 11.82,
+"end": 12,
+"id": "w32",
+"file": "main"
+},
+{
+"text": "sangat",
+"start": 12,
+"end": 12.36,
+"id": "w33",
+"file": "main"
+},
+{
+"text": "jauh",
+"start": 12.66,
+"end": 13,
+"id": "w34",
+"file": "main"
+},
+{
+"text": "dan",
+"start": 13.27,
+"end": 13.29,
+"id": "w35",
+"file": "main"
+},
+{
+"text": "dia",
+"start": 13.39,
+"end": 13.58,
+"id": "w36",
+"file": "main"
+},
+{
+"text": "nak",
+"start": 13.62,
+"end": 13.87,
+"id": "w37",
+"file": "main"
+},
+{
+"text": "encourage",
+"start": 13.87,
+"end": 14.4,
+"id": "w38",
+"file": "main"
+},
+{
+"text": "wife",
+"start": 14.99,
+"end": 15.11,
+"id": "w39",
+"file": "main"
+},
+{
+"text": "saya",
+"start": 15.11,
+"end": 15.49,
+"id": "w40",
+"file": "main"
+},
+{
+"text": "untuk",
+"start": 15.49,
+"end": 15.94,
+"id": "w41",
+"file": "main"
+},
+{
+"text": "download",
+"start": 15.99,
+"end": 16.76,
+"id": "w42",
+"file": "main"
+},
+{
+"text": "TikTok",
+"start": 16.76,
+"end": 17.33,
+"id": "w43",
+"file": "main"
+},
+{
+"text": "Shop",
+"start": 17.33,
+"end": 17.62,
+"id": "w44",
+"file": "main"
+},
+{
+"text": "App.",
+"start": 17.83,
+"end": 18.14,
+"id": "w45",
+"file": "main"
+},
+{
+"text": "So",
+"start": 18.16,
+"end": 18.24,
+"id": "w46",
+"file": "main"
+},
+{
+"text": "bila",
+"start": 18.24,
+"end": 18.43,
+"id": "w47",
+"file": "main"
+},
+{
+"text": "kita",
+"start": 18.43,
+"end": 18.63,
+"id": "w48",
+"file": "main"
+},
+{
+"text": "tekan",
+"start": 18.63,
+"end": 18.87,
+"id": "w49",
+"file": "main"
+},
+{
+"text": "ni,",
+"start": 18.87,
+"end": 19.27,
+"id": "w50",
+"file": "main"
+},
+{
+"text": "kita",
+"start": 19.27,
+"end": 19.81,
+"id": "w51",
+"file": "main"
+},
+{
+"text": "open",
+"start": 19.81,
+"end": 20.36,
+"id": "w52",
+"file": "main"
+},
+{
+"text": "TikTok",
+"start": 20.36,
+"end": 20.37,
+"id": "w53",
+"file": "main"
+},
+{
+"text": "Shop",
+"start": 20.66,
+"end": 20.84,
+"id": "w54",
+"file": "main"
+},
+{
+"text": "App",
+"start": 20.84,
+"end": 21,
+"id": "w55",
+"file": "main"
+},
+{
+"text": "So",
+"start": 21,
+"end": 21.29,
+"id": "w56",
+"file": "main"
+},
+{
+"text": "kita",
+"start": 21.29,
+"end": 21.49,
+"id": "w57",
+"file": "main"
+},
+{
+"text": "kena",
+"start": 21.56,
+"end": 21.76,
+"id": "w58",
+"file": "main"
+},
+{
+"text": "download",
+"start": 21.84,
+"end": 22.39,
+"id": "w59",
+"file": "main"
+},
+{
+"text": "TikTok",
+"start": 22.39,
+"end": 23,
+"id": "w60",
+"file": "main"
+},
+{
+"text": "Shop",
+"start": 23,
+"end": 23.32,
+"id": "w61",
+"file": "main"
+},
+{
+"text": "untuk",
+"start": 23.32,
+"end": 23.74,
+"id": "w62",
+"file": "main"
+},
+{
+"text": "dapatkan",
+"start": 23.74,
+"end": 24.41,
+"id": "w63",
+"file": "main"
+},
+{
+"text": "harga",
+"start": 24.41,
+"end": 24.82,
+"id": "w64",
+"file": "main"
+},
+{
+"text": "yang",
+"start": 24.82,
+"end": 25.13,
+"id": "w65",
+"file": "main"
+},
+{
+"text": "lagi",
+"start": 25.16,
+"end": 25.48,
+"id": "w66",
+"file": "main"
+},
+{
+"text": "jimat.",
+"start": 25.48,
+"end": 26.17,
+"id": "w67",
+"file": "main"
+},
+{
+"text": "Dan",
+"start": 26.17,
+"end": 26.34,
+"id": "w68",
+"file": "main"
+},
+{
+"text": "memang",
+"start": 26.34,
+"end": 26.69,
+"id": "w69",
+"file": "main"
+},
+{
+"text": "betul,",
+"start": 26.69,
+"end": 27.07,
+"id": "w70",
+"file": "main"
+},
+{
+"text": "bila",
+"start": 27.07,
+"end": 27.22,
+"id": "w71",
+"file": "main"
+},
+{
+"text": "saya",
+"start": 27.22,
+"end": 27.38,
+"id": "w72",
+"file": "main"
+},
+{
+"text": "buka",
+"start": 27.38,
+"end": 27.53,
+"id": "w73",
+"file": "main"
+},
+{
+"text": "dekat",
+"start": 27.53,
+"end": 27.76,
+"id": "w74",
+"file": "main"
+},
+{
+"text": "phone",
+"start": 27.76,
+"end": 28,
+"id": "w75",
+"file": "main"
+},
+{
+"text": "saya",
+"start": 28,
+"end": 28.27,
+"id": "w76",
+"file": "main"
+},
+{
+"text": "harga",
+"start": 28.27,
+"end": 28.55,
+"id": "w77",
+"file": "main"
+},
+{
+"text": "yang",
+"start": 28.62,
+"end": 28.99,
+"id": "w78",
+"file": "main"
+},
+{
+"text": "saya",
+"start": 28.99,
+"end": 29.39,
+"id": "w79",
+"file": "main"
+},
+{
+"text": "dapat.",
+"start": 29.99,
+"end": 30.25,
+"id": "w80",
+"file": "main"
+},
+{
+"text": "Contoh",
+"start": 30.25,
+"end": 30.76,
+"id": "w81",
+"file": "main"
+},
+{
+"text": "macam",
+"start": 30.76,
+"end": 31.18,
+"id": "w82",
+"file": "main"
+},
+{
+"text": "ni,",
+"start": 31.18,
+"end": 31.48,
+"id": "w83",
+"file": "main"
+},
+{
+"text": "kita",
+"start": 31.51,
+"end": 31.86,
+"id": "w84",
+"file": "main"
+},
+{
+"text": "tengok",
+"start": 31.86,
+"end": 32.37,
+"id": "w85",
+"file": "main"
+},
+{
+"text": "sendiri.",
+"start": 32.37,
+"end": 33.2,
+"id": "w86",
+"file": "main"
+},
+{
+"text": "Harga",
+"start": 33.23,
+"end": 33.55,
+"id": "w87",
+"file": "main"
+},
+{
+"text": "yang",
+"start": 33.55,
+"end": 33.83,
+"id": "w88",
+"file": "main"
+},
+{
+"text": "ni,",
+"start": 33.84,
+"end": 34.23,
+"id": "w89",
+"file": "main"
+},
+{
+"text": "GT1",
+"start": 34.23,
+"end": 34.81,
+"id": "w90",
+"file": "main"
+},
+{
+"text": "Living",
+"start": 34.81,
+"end": 35.36,
+"id": "w91",
+"file": "main"
+},
+{
+"text": "My",
+"start": 35.66,
+"end": 35.74,
+"id": "w92",
+"file": "main"
+},
+{
+"text": "ni",
+"start": 35.74,
+"end": 36,
+"id": "w93",
+"file": "main"
+},
+{
+"text": "kedai",
+"start": 36,
+"end": 36.35,
+"id": "w94",
+"file": "main"
+},
+{
+"text": "yang",
+"start": 36.37,
+"end": 36.4,
+"id": "w95",
+"file": "main"
+},
+{
+"text": "sama",
+"start": 36.81,
+"end": 37,
+"id": "w96",
+"file": "main"
+},
+{
+"text": "GT1",
+"start": 37.18,
+"end": 37.45,
+"id": "w97",
+"file": "main"
+},
+{
+"text": "Living",
+"start": 37.57,
+"end": 37.99,
+"id": "w98",
+"file": "main"
+},
+{
+"text": "My,",
+"start": 37.99,
+"end": 38.35,
+"id": "w99",
+"file": "main"
+},
+{
+"text": "kalau",
+"start": 38.35,
+"end": 38.4,
+"id": "w100",
+"file": "main"
+},
+{
+"text": "saya",
+"start": 39,
+"end": 39.16,
+"id": "w101",
+"file": "main"
+},
+{
+"text": "tekan",
+"start": 39.17,
+"end": 39.61,
+"id": "w102",
+"file": "main"
+},
+{
+"text": "TikTok",
+"start": 39.61,
+"end": 40.15,
+"id": "w103",
+"file": "main"
+},
+{
+"text": "Shop",
+"start": 40.15,
+"end": 40.48,
+"id": "w104",
+"file": "main"
+},
+{
+"text": "biasa,",
+"start": 40.5,
+"end": 41.3,
+"id": "w105",
+"file": "main"
+},
+{
+"text": "satu",
+"start": 41.3,
+"end": 41.63,
+"id": "w106",
+"file": "main"
+},
+{
+"text": "branch,",
+"start": 42.16,
+"end": 43.13,
+"id": "w107",
+"file": "main"
+},
+{
+"text": "dua",
+"start": 43.13,
+"end": 43.59,
+"id": "w108",
+"file": "main"
+},
+{
+"text": "dry",
+"start": 43.59,
+"end": 44.05,
+"id": "w109",
+"file": "main"
+},
+{
+"text": "branch,",
+"start": 44.05,
+"end": 45.21,
+"id": "w110",
+"file": "main"
+},
+{
+"text": "RM32.59.",
+"start": 45.21,
+"end": 47.02,
+"id": "w111",
+"file": "main"
+},
+{
+"text": "Kalau",
+"start": 47.38,
+"end": 47.41,
+"id": "w112",
+"file": "main"
+},
+{
+"text": "tengok",
+"start": 47.41,
+"end": 47.7,
+"id": "w113",
+"file": "main"
+},
+{
+"text": "dekat",
+"start": 47.75,
+"end": 48,
+"id": "w114",
+"file": "main"
+},
+{
+"text": "saya",
+"start": 48,
+"end": 48.3,
+"id": "w115",
+"file": "main"
+},
+{
+"text": "punya",
+"start": 48.3,
+"end": 48.6,
+"id": "w116",
+"file": "main"
+},
+{
+"text": "Kalau",
+"start": 0.04,
+"end": 0.32,
+"id": "w0",
+"file": "hn"
+},
+{
+"text": "korang",
+"start": 0.36,
+"end": 0.7,
+"id": "w1",
+"file": "hn"
+},
+{
+"text": "belum",
+"start": 0.7,
+"end": 1.02,
+"id": "w2",
+"file": "hn"
+},
+{
+"text": "download",
+"start": 1.02,
+"end": 1.53,
+"id": "w3",
+"file": "hn"
+},
+{
+"text": "aplikasi",
+"start": 1.53,
+"end": 2.04,
+"id": "w4",
+"file": "hn"
+},
+{
+"text": "TikTok",
+"start": 2.06,
+"end": 2.44,
+"id": "w5",
+"file": "hn"
+},
+{
+"text": "Shop,",
+"start": 2.44,
+"end": 2.82,
+"id": "w6",
+"file": "hn"
+},
+{
+"text": "video",
+"start": 3.02,
+"end": 3.45,
+"id": "w7",
+"file": "hn"
+},
+{
+"text": "ni",
+"start": 3.45,
+"end": 3.69,
+"id": "w8",
+"file": "hn"
+},
+{
+"text": "untuk",
+"start": 3.69,
+"end": 4.33,
+"id": "w9",
+"file": "hn"
+},
+{
+"text": "korang.",
+"start": 4.33,
+"end": 5.14,
+"id": "w10",
+"file": "hn"
+}
+]
