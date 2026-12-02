@@ -41,6 +41,10 @@ Cakap dengan pengguna dalam Bahasa Melayu santai ("awak/korang"). Dalam teks skr
 - **Muzik mesti selamat untuk komersial** (TikTok Shop / beg kuning dan YouTube — pengguna minta): guna hanya trek
   public domain / CC0 (FreePD dalam `promo/assets/music/`, `CREDITS.txt`). Jangan guna lagu popular atau muzik "free"
   yang bersyarat (cth. non-commercial, atau perlu atribusi yang mungkin terlupa).
+- **TikTok Shop / beg kuning: muzik CC0 pun kena MUTE** (2026-12-02, video Sihaté: "Get more views: Change sounds to unmute").
+  TikTok hanya benarkan bunyi dari **Commercial Music Library** dia untuk post affiliate. Jadi untuk setiap video beg kuning,
+  hantar juga versi **TANPA MUZIK** (`NOMUSIC=1 python3 tools/mix.py vN render.mp4 out.mp4`: suara + SFX sahaja) dan beritahu
+  pengguna tambah muzik dalam app TikTok dari "Commercial sounds" (volume rendah). Versi dengan muzik FreePD untuk YouTube/FB/IG.
 
 ---
 

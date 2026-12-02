@@ -21,8 +21,9 @@ for i, s in enumerate(plan["vo"]):
               f"afade=t=out:st={d - .035:.3f}:d=0.035,volume=1.0,adelay={ms}|{ms}[v{i}]")
     labels.append(f"[v{i}]")
 
-# music: piecewise-linear level from keyframes
-kf = plan["music"]
+# music: piecewise-linear level from keyframes (NOMUSIC=1 -> voice + SFX only, for TikTok Shop posts:
+# TikTok mutes affiliate/beg-kuning posts whose music is not in its Commercial Music Library, even CC0 tracks)
+kf = [] if os.environ.get("NOMUSIC") else plan["music"]
 expr = "0"
 for (t0, l0), (t1, l1) in reversed(list(zip(kf, kf[1:]))):
     seg = f"({l0}+({l1}-{l0})*(t-{t0})/{max(t1 - t0, 1e-3)})"

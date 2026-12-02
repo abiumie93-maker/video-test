@@ -22,7 +22,7 @@ for i, s in enumerate(plan["vo"]):
     labels.append(f"[v{i}]")
 
 # music: piecewise-linear level from keyframes
-kf = plan["music"]
+kf = [] if os.environ.get("NOMUSIC") else plan["music"]  # NOMUSIC=1: voice + SFX only (TikTok Shop)
 expr = "0"
 for (t0, l0), (t1, l1) in reversed(list(zip(kf, kf[1:]))):
     seg = f"({l0}+({l1}-{l0})*(t-{t0})/{max(t1 - t0, 1e-3)})"
