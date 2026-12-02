@@ -118,7 +118,7 @@ if VID == "1":
     h = E.say("h", 39.85, 44.60, clip=M_)        # "Let's go, bismillah" + ayah minum 15ml + reaksi
     s1a = E.say("s1a", 6.35, 8.62, clip=M_)      # Jom, sebelum tidur kita amalkan
     s1b = E.say("s1b", 9.42, 16.66, clip=M_)     # minyak zaitun, olive oil. Ini untuk anak-anak ke untuk dewasa lah? Untuk kanak-kanak.
-    s3 = E.say("s3", 18.95, 20.85, clip=M_)      # Bismillah (anak minum)
+    s3 = E.say("s3", 18.95, 20.20, clip=M_)      # Bismillah (anak minum); cut false start "So minyak..." at 20.3
     s4 = E.say("s4", 26.45, 27.30, clip=M_)      # MashaAllah!
     s5 = E.say("s5", 32.15, 38.90, clip=M_)      # Jadi minyak zaitun ni juga boleh untuk dewasa, tak ada masalah pun. Dan saya ambil 15ml.
     for s in (h, s1a, s1b, s3, s4, s5): E.synced(s)
