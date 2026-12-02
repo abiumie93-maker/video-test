@@ -894,5 +894,579 @@
 "end": 5.14,
 "id": "w10",
 "file": "hn"
+},
+{
+"text": "tengok",
+"start": 1.96,
+"end": 2.08,
+"id": "app0",
+"file": "app"
+},
+{
+"text": "dekat",
+"start": 2.08,
+"end": 2.31,
+"id": "app1",
+"file": "app"
+},
+{
+"text": "saya",
+"start": 2.31,
+"end": 2.5,
+"id": "app2",
+"file": "app"
+},
+{
+"text": "punya",
+"start": 2.5,
+"end": 2.74,
+"id": "app3",
+"file": "app"
+},
+{
+"text": "pula,",
+"start": 2.74,
+"end": 3.07,
+"id": "app4",
+"file": "app"
+},
+{
+"text": "ni",
+"start": 3.07,
+"end": 3.15,
+"id": "app5",
+"file": "app"
+},
+{
+"text": "saya",
+"start": 3.19,
+"end": 3.4,
+"id": "app6",
+"file": "app"
+},
+{
+"text": "punya",
+"start": 3.4,
+"end": 3.68,
+"id": "app7",
+"file": "app"
+},
+{
+"text": "akaun",
+"start": 3.68,
+"end": 3.89,
+"id": "app8",
+"file": "app"
+},
+{
+"text": "GT1",
+"start": 4.26,
+"end": 4.59,
+"id": "app9",
+"file": "app"
+},
+{
+"text": "Living",
+"start": 4.59,
+"end": 5.18,
+"id": "app10",
+"file": "app"
+},
+{
+"text": "My,",
+"start": 5.18,
+"end": 5.62,
+"id": "app11",
+"file": "app"
+},
+{
+"text": "sama",
+"start": 5.63,
+"end": 6.1,
+"id": "app12",
+"file": "app"
+},
+{
+"text": "tekan",
+"start": 6.46,
+"end": 7.09,
+"id": "app13",
+"file": "app"
+},
+{
+"text": "buy",
+"start": 7.09,
+"end": 7.37,
+"id": "app14",
+"file": "app"
+},
+{
+"text": "now,",
+"start": 7.37,
+"end": 8.07,
+"id": "app15",
+"file": "app"
+},
+{
+"text": "2",
+"start": 8.07,
+"end": 8.57,
+"id": "app16",
+"file": "app"
+},
+{
+"text": "dry",
+"start": 8.57,
+"end": 8.94,
+"id": "app17",
+"file": "app"
+},
+{
+"text": "branches",
+"start": 8.94,
+"end": 9.91,
+"id": "app18",
+"file": "app"
+},
+{
+"text": "hot",
+"start": 10.12,
+"end": 10.26,
+"id": "app19",
+"file": "app"
+},
+{
+"text": "RM25.49",
+"start": 10.58,
+"end": 11.64,
+"id": "app20",
+"file": "app"
+},
+{
+"text": "guys.",
+"start": 11.64,
+"end": 12.24,
+"id": "app21",
+"file": "app"
+},
+{
+"text": "Nampak",
+"start": 12.4,
+"end": 12.7,
+"id": "app22",
+"file": "app"
+},
+{
+"text": "tak?",
+"start": 12.7,
+"end": 12.99,
+"id": "app23",
+"file": "app"
+},
+{
+"text": "beza",
+"start": 13.0,
+"end": 13.23,
+"id": "app24",
+"file": "app"
+},
+{
+"text": "berapa",
+"start": 13.24,
+"end": 13.54,
+"id": "app25",
+"file": "app"
+},
+{
+"text": "ringgit.",
+"start": 13.63,
+"end": 13.93,
+"id": "app26",
+"file": "app"
+},
+{
+"text": "Ini",
+"start": 14.04,
+"end": 14.19,
+"id": "app27",
+"file": "app"
+},
+{
+"text": "baru",
+"start": 14.19,
+"end": 14.52,
+"id": "app28",
+"file": "app"
+},
+{
+"text": "satu",
+"start": 14.52,
+"end": 14.79,
+"id": "app29",
+"file": "app"
+},
+{
+"text": "item.",
+"start": 14.88,
+"end": 15.39,
+"id": "app30",
+"file": "app"
+},
+{
+"text": "Kalau",
+"start": 15.64,
+"end": 15.75,
+"id": "app31",
+"file": "app"
+},
+{
+"text": "kita",
+"start": 15.75,
+"end": 15.96,
+"id": "app32",
+"file": "app"
+},
+{
+"text": "beli",
+"start": 16.0,
+"end": 16.22,
+"id": "app33",
+"file": "app"
+},
+{
+"text": "lagi",
+"start": 16.23,
+"end": 16.46,
+"id": "app34",
+"file": "app"
+},
+{
+"text": "banyak",
+"start": 16.47,
+"end": 16.83,
+"id": "app35",
+"file": "app"
+},
+{
+"text": "item.",
+"start": 16.84,
+"end": 17.44,
+"id": "app36",
+"file": "app"
+},
+{
+"text": "So",
+"start": 17.45,
+"end": 17.54,
+"id": "app37",
+"file": "app"
+},
+{
+"text": "memang",
+"start": 17.54,
+"end": 17.9,
+"id": "app38",
+"file": "app"
+},
+{
+"text": "dia orang",
+"start": 17.9,
+"end": 18.35,
+"id": "app39",
+"file": "app"
+},
+{
+"text": "memang",
+"start": 18.35,
+"end": 18.71,
+"id": "app40",
+"file": "app"
+},
+{
+"text": "nak",
+"start": 18.84,
+"end": 19.02,
+"id": "app41",
+"file": "app"
+},
+{
+"text": "kita",
+"start": 19.02,
+"end": 19.31,
+"id": "app42",
+"file": "app"
+},
+{
+"text": "encourage",
+"start": 19.37,
+"end": 19.83,
+"id": "app43",
+"file": "app"
+},
+{
+"text": "beli",
+"start": 19.83,
+"end": 20.05,
+"id": "app44",
+"file": "app"
+},
+{
+"text": "dekat",
+"start": 20.05,
+"end": 20.49,
+"id": "app45",
+"file": "app"
+},
+{
+"text": "TikTok",
+"start": 20.49,
+"end": 20.9,
+"id": "app46",
+"file": "app"
+},
+{
+"text": "Shop",
+"start": 21.02,
+"end": 21.34,
+"id": "app47",
+"file": "app"
+},
+{
+"text": "App",
+"start": 21.36,
+"end": 21.46,
+"id": "app48",
+"file": "app"
+},
+{
+"text": "Lebih",
+"start": 21.61,
+"end": 21.83,
+"id": "app49",
+"file": "app"
+},
+{
+"text": "kepada",
+"start": 22.04,
+"end": 22.46,
+"id": "app50",
+"file": "app"
+},
+{
+"text": "TikTok",
+"start": 22.85,
+"end": 23.11,
+"id": "app51",
+"file": "app"
+},
+{
+"text": "Shop",
+"start": 23.11,
+"end": 23.45,
+"id": "app52",
+"file": "app"
+},
+{
+"text": "App",
+"start": 23.45,
+"end": 23.65,
+"id": "app53",
+"file": "app"
+},
+{
+"text": "Haa",
+"start": 23.65,
+"end": 23.83,
+"id": "app54",
+"file": "app"
+},
+{
+"text": "macam",
+"start": 23.83,
+"end": 24.32,
+"id": "app55",
+"file": "app"
+},
+{
+"text": "tu",
+"start": 24.32,
+"end": 24.49,
+"id": "app56",
+"file": "app"
+},
+{
+"text": "So,",
+"start": 24.71,
+"end": 24.88,
+"id": "app57",
+"file": "app"
+},
+{
+"text": "korang",
+"start": 24.91,
+"end": 25.16,
+"id": "app58",
+"file": "app"
+},
+{
+"text": "yang",
+"start": 25.16,
+"end": 25.35,
+"id": "app59",
+"file": "app"
+},
+{
+"text": "belum",
+"start": 25.35,
+"end": 25.59,
+"id": "app60",
+"file": "app"
+},
+{
+"text": "ada",
+"start": 25.59,
+"end": 25.72,
+"id": "app61",
+"file": "app"
+},
+{
+"text": "TikTok",
+"start": 25.73,
+"end": 26.02,
+"id": "app62",
+"file": "app"
+},
+{
+"text": "Shop",
+"start": 26.02,
+"end": 26.21,
+"id": "app63",
+"file": "app"
+},
+{
+"text": "App",
+"start": 26.21,
+"end": 26.25,
+"id": "app64",
+"file": "app"
+},
+{
+"text": "tu,",
+"start": 26.38,
+"end": 26.51,
+"id": "app65",
+"file": "app"
+},
+{
+"text": "korang",
+"start": 26.57,
+"end": 26.8,
+"id": "app66",
+"file": "app"
+},
+{
+"text": "dah",
+"start": 26.8,
+"end": 26.92,
+"id": "app67",
+"file": "app"
+},
+{
+"text": "nonton",
+"start": 26.92,
+"end": 27.15,
+"id": "app68",
+"file": "app"
+},
+{
+"text": "belum?",
+"start": 27.15,
+"end": 27.35,
+"id": "app69",
+"file": "app"
+},
+{
+"text": "Korang",
+"start": 27.62,
+"end": 27.73,
+"id": "app70",
+"file": "app"
+},
+{
+"text": "dah",
+"start": 27.73,
+"end": 27.85,
+"id": "app71",
+"file": "app"
+},
+{
+"text": "tengok",
+"start": 27.85,
+"end": 28.07,
+"id": "app72",
+"file": "app"
+},
+{
+"text": "belum?",
+"start": 28.08,
+"end": 28.41,
+"id": "app73",
+"file": "app"
+},
+{
+"text": "Dapat",
+"start": 28.61,
+"end": 28.69,
+"id": "app74",
+"file": "app"
+},
+{
+"text": "tak",
+"start": 28.69,
+"end": 28.85,
+"id": "app75",
+"file": "app"
+},
+{
+"text": "harga",
+"start": 28.85,
+"end": 29.06,
+"id": "app76",
+"file": "app"
+},
+{
+"text": "yang",
+"start": 29.18,
+"end": 29.32,
+"id": "app77",
+"file": "app"
+},
+{
+"text": "macam",
+"start": 29.37,
+"end": 29.62,
+"id": "app78",
+"file": "app"
+},
+{
+"text": "saya",
+"start": 29.62,
+"end": 29.84,
+"id": "app79",
+"file": "app"
+},
+{
+"text": "tunjuk",
+"start": 29.84,
+"end": 30.12,
+"id": "app80",
+"file": "app"
+},
+{
+"text": "ni",
+"start": 30.15,
+"end": 30.29,
+"id": "app81",
+"file": "app"
 }
 ]
