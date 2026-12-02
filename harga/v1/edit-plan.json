@@ -1,5 +1,5 @@
 {
- "total": 67.4,
+ "total": 90.94,
  "vo": [
   {
    "name": "h",
@@ -30,6 +30,56 @@
    "clip": "main",
    "audio": "assets/a_main.wav",
    "video": "assets/footage/main.mp4"
+  },
+  {
+   "name": "p1",
+   "src_in": 1.85,
+   "src_out": 7.75,
+   "out": 50.3,
+   "dur": 5.9,
+   "clip": "app",
+   "audio": "assets/a_app.wav",
+   "video": "assets/footage/app.mp4"
+  },
+  {
+   "name": "p2",
+   "src_in": 8.4,
+   "src_out": 17.15,
+   "out": 56.2,
+   "dur": 8.75,
+   "clip": "app",
+   "audio": "assets/a_app.wav",
+   "video": "assets/footage/app.mp4"
+  },
+  {
+   "name": "p3",
+   "src_in": 17.4,
+   "src_out": 21.45,
+   "out": 64.95,
+   "dur": 4.05,
+   "clip": "app",
+   "audio": "assets/a_app.wav",
+   "video": "assets/footage/app.mp4"
+  },
+  {
+   "name": "p4",
+   "src_in": 24.65,
+   "src_out": 26.54,
+   "out": 69.0,
+   "dur": 1.89,
+   "clip": "app",
+   "audio": "assets/a_app.wav",
+   "video": "assets/footage/app.mp4"
+  },
+  {
+   "name": "p5",
+   "src_in": 27.45,
+   "src_out": 30.4,
+   "out": 70.89,
+   "dur": 2.95,
+   "clip": "app",
+   "audio": "assets/a_app.wav",
+   "video": "assets/footage/app.mp4"
   }
  ],
  "shots": [
@@ -66,6 +116,56 @@
   {
    "id": "s4",
    "start": 50.3,
+   "dur": 5.9,
+   "src": "assets/footage/app.mp4",
+   "ms": 1.85,
+   "kind": "video",
+   "cls": "",
+   "style": ""
+  },
+  {
+   "id": "s5",
+   "start": 56.2,
+   "dur": 8.75,
+   "src": "assets/footage/app.mp4",
+   "ms": 8.4,
+   "kind": "video",
+   "cls": "",
+   "style": ""
+  },
+  {
+   "id": "s6",
+   "start": 64.95,
+   "dur": 4.05,
+   "src": "assets/footage/app.mp4",
+   "ms": 17.4,
+   "kind": "video",
+   "cls": "",
+   "style": ""
+  },
+  {
+   "id": "s7",
+   "start": 69.0,
+   "dur": 1.89,
+   "src": "assets/footage/app.mp4",
+   "ms": 24.65,
+   "kind": "video",
+   "cls": "",
+   "style": ""
+  },
+  {
+   "id": "s8",
+   "start": 70.89,
+   "dur": 2.95,
+   "src": "assets/footage/app.mp4",
+   "ms": 27.45,
+   "kind": "video",
+   "cls": "",
+   "style": ""
+  },
+  {
+   "id": "s9",
+   "start": 73.84,
    "dur": 2.2,
    "src": "assets/footage/svid_225551.mp4",
    "ms": 4.0,
@@ -74,8 +174,8 @@
    "style": ""
   },
   {
-   "id": "s5",
-   "start": 52.5,
+   "id": "s10",
+   "start": 76.04,
    "dur": 2.2,
    "src": "assets/footage/svid_225655.mp4",
    "ms": 2.0,
@@ -84,8 +184,8 @@
    "style": ""
   },
   {
-   "id": "s6",
-   "start": 54.7,
+   "id": "s11",
+   "start": 78.24,
    "dur": 2.0,
    "src": "assets/footage/svid_225655.mp4",
    "ms": 10.2,
@@ -94,8 +194,8 @@
    "style": ""
   },
   {
-   "id": "s7",
-   "start": 56.7,
+   "id": "s12",
+   "start": 80.24,
    "dur": 7.5,
    "src": "assets/footage/main.mp4",
    "ms": 22.0,
@@ -104,8 +204,8 @@
    "style": "filter:blur(30px) brightness(.6)"
   },
   {
-   "id": "s8",
-   "start": 64.2,
+   "id": "s13",
+   "start": 87.74,
    "dur": 3.2,
    "src": "assets/footage/hn.mp4",
    "ms": 1.0,
@@ -117,17 +217,17 @@
  "sfx": [
   [
    "whoosh-short",
-   50.3,
+   73.84,
    0.4
   ],
   [
    "whoosh-short",
-   52.5,
+   76.04,
    0.4
   ],
   [
    "whoosh-short",
-   54.7,
+   78.24,
    0.4
   ],
   [
@@ -217,87 +317,162 @@
   ],
   [
    "whoosh",
-   50.1,
-   0.4
-  ],
-  [
-   "pop",
-   50.58,
-   0.45
-  ],
-  [
-   "pop",
-   50.88,
-   0.45
-  ],
-  [
-   "pop",
-   50.43,
-   0.45
-  ],
-  [
-   "whoosh",
-   52.4,
-   0.4
-  ],
-  [
-   "pop",
-   52.88,
-   0.45
-  ],
-  [
-   "pop",
-   53.18,
-   0.45
-  ],
-  [
-   "pop",
-   52.68,
-   0.45
-  ],
-  [
-   "riser",
-   53.5,
-   0.22
-  ],
-  [
-   "whoosh",
-   56.6,
-   0.4
-  ],
-  [
-   "pop",
-   57.28,
-   0.45
-  ],
-  [
-   "pop",
-   57.73,
-   0.45
-  ],
-  [
-   "pop",
-   58.18,
+   50.3,
    0.45
   ],
   [
    "impact-bass-1",
-   59.13,
+   50.38,
+   0.4
+  ],
+  [
+   "pop",
+   52.83,
+   0.45
+  ],
+  [
+   "pop",
+   56.33,
+   0.45
+  ],
+  [
+   "impact-bass-1",
+   58.38,
+   0.4
+  ],
+  [
+   "impact-bass-1",
+   58.4,
+   0.4
+  ],
+  [
+   "whoosh",
+   60.1,
+   0.4
+  ],
+  [
+   "pop",
+   60.38,
+   0.45
+  ],
+  [
+   "pop",
+   60.88,
+   0.45
+  ],
+  [
+   "pop",
+   61.38,
+   0.45
+  ],
+  [
+   "impact-bass-1",
+   61.93,
+   0.4
+  ],
+  [
+   "impact-bass-1",
+   63.53,
+   0.4
+  ],
+  [
+   "impact-bass-1",
+   66.88,
+   0.4
+  ],
+  [
+   "impact-bass-1",
+   69.08,
+   0.4
+  ],
+  [
+   "pop",
+   72.12,
+   0.45
+  ],
+  [
+   "whoosh",
+   73.64,
+   0.4
+  ],
+  [
+   "pop",
+   74.12,
+   0.45
+  ],
+  [
+   "pop",
+   74.42,
+   0.45
+  ],
+  [
+   "pop",
+   73.97,
+   0.45
+  ],
+  [
+   "whoosh",
+   75.94,
+   0.4
+  ],
+  [
+   "pop",
+   76.42,
+   0.45
+  ],
+  [
+   "pop",
+   76.72,
+   0.45
+  ],
+  [
+   "pop",
+   76.22,
+   0.45
+  ],
+  [
+   "riser",
+   77.04,
+   0.22
+  ],
+  [
+   "whoosh",
+   80.14,
+   0.4
+  ],
+  [
+   "pop",
+   80.82,
+   0.45
+  ],
+  [
+   "pop",
+   81.27,
+   0.45
+  ],
+  [
+   "pop",
+   81.72,
+   0.45
+  ],
+  [
+   "impact-bass-1",
+   82.67,
    0.4
   ],
   [
    "click-soft",
-   61.5,
+   85.04,
    0.6
   ],
   [
    "whoosh",
-   64.2,
+   87.74,
    0.4
   ],
   [
    "click-soft",
-   66.05,
+   89.59,
    0.5
   ]
  ],
@@ -307,37 +482,37 @@
    0.11
   ],
   [
-   50.0,
+   73.54,
    0.11
   ],
   [
-   50.5,
+   74.04,
    0.5
   ],
   [
-   67.0,
+   90.53999999999999,
    0
   ],
   [
-   67.4,
+   90.94,
    0
   ]
  ],
  "zoom": [
   [
-   50.32,
+   73.86,
    "slow",
    1.12,
    0
   ],
   [
-   52.52,
+   76.06,
    "slow",
    1.12,
    0
   ],
   [
-   54.72,
+   78.26,
    "slow",
    1.12,
    0
@@ -367,28 +542,58 @@
    0
   ],
   [
-   52.5,
+   56.2,
    "set",
    1.06,
    10
   ],
   [
-   54.7,
+   64.95,
    "set",
    1.03,
    -8
   ],
   [
-   56.7,
+   69.0,
    "set",
    1.0,
    0
   ],
   [
-   64.2,
+   70.89,
    "set",
    1.06,
    10
+  ],
+  [
+   73.84,
+   "set",
+   1.03,
+   -8
+  ],
+  [
+   76.04,
+   "set",
+   1.0,
+   0
+  ],
+  [
+   78.24,
+   "set",
+   1.06,
+   10
+  ],
+  [
+   80.24,
+   "set",
+   1.03,
+   -8
+  ],
+  [
+   87.74,
+   "set",
+   1.0,
+   0
   ],
   [
    2.35,
@@ -404,6 +609,24 @@
   ],
   [
    31.2,
+   "ease",
+   1.1,
+   0
+  ],
+  [
+   53.25,
+   "ease",
+   1.1,
+   0
+  ],
+  [
+   60.575,
+   "ease",
+   1.1,
+   0
+  ],
+  [
+   66.975,
    "ease",
    1.1,
    0
