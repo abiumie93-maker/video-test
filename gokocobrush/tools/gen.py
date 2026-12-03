@@ -46,7 +46,6 @@ L = dict(intro=(1.50, 5.85),          # Guys, kita nak guna Gokoco electric toot
          sonic=(143.62, 150.82),      # Cuma dia menggunakan ultrasonic guys, jadi dia bukan berpusing ... dia bergegar, dia bergegar.
          gosok=(151.08, 154.45),      # So kita still kena gosok lah, kena gosok.
          bersih=(159.60, 163.88),     # Dia membantu anak-anak kita untuk cuci gigi dengan lebih bersih lah
-         sonic2=(143.62, 163.88),     # ultrasonic ... lebih bersih lah (whole)
          cta=(163.88, 173.10))        # So korang boleh dapatkan Gokoco yang ni, Kids memang cantik ... beg kuning. Approved!
 
 
@@ -126,11 +125,11 @@ if V == 2:
     e = say("e", "ipx7")
     f = say("f", "kepala")
     g = say("g", "selesa")
-    i = say("i", "sonic2")
+    i = say("i", "sonic"); i2 = say("i2", "gosok"); i3 = say("i3", "bersih")
     j = say("j", "cta")
     T_END = E.hold(1.0)
     TOTAL = round(E.t, 3)
-    for s in (h, a, b, c, d, e, f, g, i, j):
+    for s in (h, a, b, c, d, e, f, g, i, i2, i3, j):
         E.synced(s)
     E.shot(T_END, TOTAL - T_END, FT(T), 173.1)
     F.no_caption.discard("m")
@@ -159,12 +158,12 @@ if V == 2:
     F.ftag("&#10007;", "TAK KASAR", w(g, "kasar"), end(g) - .05, 60, 1180, cls="bad")
     F.chrome("ULTRASONIC", w(i, "ultrasonic"), w(i, "bukan") - .05, top=1060, size=140)
     F.ftag("&#10007;", "BUKAN BERPUSING", w(i, "bukan"), w(i, "bergegar") - .05, 60, 1180, cls="bad")
-    F.ftag("&#10003;", "BERGEGAR", w(i, "bergegar"), w(i, "still") - .05, 60, 1180, cls="good")
-    F.wbox("TETAP KENA GOSOK &#128077;", w(i, "still"), w(i, "Untuk") - .05, top=200, size=60)
-    F.chrome("LEBIH BERSIH", w(i, "bersih"), end(i) - .05, top=1080, size=130)
-    F.ftag("&#129490;", "BANTU ANAK CUCI GIGI", w(i, "membantu"), end(i) - .05, 40, 1180)
+    F.ftag("&#10003;", "BERGEGAR", w(i, "bergegar"), end(i) - .05, 60, 1180, cls="good")
+    F.wbox("TETAP KENA GOSOK &#128077;", i2["out"], end(i2) - .05, top=200, size=60)
+    F.chrome("LEBIH BERSIH", w(i3, "bersih"), end(i3) - .05, top=1080, size=130)
+    F.ftag("&#129490;", "BANTU ANAK CUCI GIGI", w(i3, "membantu"), end(i3) - .05, 40, 1180)
     cta_block(j)
-    for word in [(h, "lembut"), (a, "Gokoco"), (d, "level"), (e, "IPX7"), (f, "tiga"), (i, "ultrasonic"), (i, "bersih"), (j, "beg")]:
+    for word in [(h, "lembut"), (a, "Gokoco"), (d, "level"), (e, "IPX7"), (f, "tiga"), (i, "ultrasonic"), (i3, "bersih"), (j, "beg")]:
         F.punch(w(*word))
 
 if V == 3:

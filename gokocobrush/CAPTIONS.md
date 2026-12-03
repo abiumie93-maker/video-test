@@ -68,7 +68,7 @@ Unboxing Gokoco Kids Electric Toothbrush: 3 kepala berus ganti, kabel USB, berus
 
 ---
 
-## Video 2: TEST depan kamera (`GOKOCO_Berus_Test_1080x1920.mp4`, 1:13)
+## Video 2: TEST depan kamera (`GOKOCO_Berus_Test_1080x1920.mp4`, 1:08)
 
 ### TikTok
 ```

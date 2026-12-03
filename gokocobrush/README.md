@@ -7,7 +7,7 @@ Format: `pika/tools/fastcut.py`. Sumber (folder Drive, 3 Dis 2026):
 | Video | Fail | Tempoh | Hook |
 |---|---|---|---|
 | 1. Unboxing | `GOKOCO_Berus_Unboxing_1080x1920.mp4` | 1:04 | kotak atas meja + "Guys, kita nak guna Gokoco electric toothbrush" (c232336 0:01.5) |
-| 2. Test | `GOKOCO_Berus_Test_1080x1920.mp4` | 1:13 | sedang berus, lampu menyala: "Memang... lembut guys" (c232336 0:27.9) |
+| 2. Test | `GOKOCO_Berus_Test_1080x1920.mp4` | 1:08 | sedang berus, lampu menyala: "Memang... lembut guys" (c232336 0:27.9) |
 | 3. 5 Sebab | `GOKOCO_Berus_5Sebab_1080x1920.mp4` | 1:05 | "Dia membantu anak-anak kita untuk cuci gigi dengan lebih bersih" (c232336 2:39.6) atas shot berus |
 
 Baris suara yang dipakai (c232336): 0:01.5-0:05.9, 0:09.2-0:13.8, 0:16.0-0:19.0, 0:19.1-0:22.0, 0:27.9-0:31.6,
