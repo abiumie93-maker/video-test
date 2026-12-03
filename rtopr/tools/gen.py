@@ -114,6 +114,93 @@ if V == 2:
         F.punch(w(*word))
     F.no_caption |= set()
 
+if V == 1:
+    # ------------------------------------------------------------ voice edit (source seconds of c224226 unless noted)
+    C, R = "c224226", "c230015"
+    h = E.say("h", 38.85, 40.85, clip=R)       # Dua kali pakai, memang puas hati.                 (over strip close-up)
+    a = E.say("a", 7.20, 19.58, clip=C)        # Guys, ini adalah second test saya menggunakan RtopR blackhead remover ni... puas hati lah dengan RtopR ni
+    b = E.say("b", 26.0, 37.45, clip=C)        # so apa lagi kita cuba terus try, dan benda ni sangat simple, korang just buka, lepas tu sapu-sapu je ...
+    c = E.say("c", 42.4, 52.85, clip=C)        # Kali pertama memang cabut memang banyak, so saya nak tengok kali kedua ... tepi sini memang banyak.
+    e = E.say("e", 73.15, 77.58, clip=C)        # So kalau korang beli RtopR ni korang akan dapat sekali dengan dia punya kertas.
+    f = E.say("f", 78.22, 83.2, clip=C)        # So senang kan? Kertas ni ada seratus selai, seratus keping. Simple je macam tu.
+    g = E.say("g", 83.4, 86.0, clip=C)         # Korang letak kat tengah-tengah
+    g2 = E.say("g2", 91.62, 92.9, clip=C)      # tekan sikit
+    k = E.say("k", 105.5, 109.2, clip=C)       # Saya selalu akan pakai tiga keping lah. Sekali pakai.
+    i = E.say("i", 115.2, 119.92, clip=C)      # Korang boleh tepek lagi sekali. Sebab dia tak berapa melekat kan?
+    i2 = E.say("i2", 120.82, 123.3, clip=C)    # Kita nak bagi dia betul-betul melekat
+    j = E.say("j", 125.92, 137.34, clip=C)     # So kita ambil balik RtopR ni, kita apply sekali lagi. Lepas tu kita tunggu sepuluh minit.
+    t = E.say("t", 81.88, 84.55, clip=R)       # Nah tu. Kiri kanan penuh.                         (10 minit kemudian, strip close-up)
+    l = E.say("l", 139.55, 151.65, clip=C)      # So kalau korang nak dapatkan ... beg kuning. Memang terbaik ... tunggu saja sepuluh minit. Lepas tu cabut and done. (you are good to go: dipotong)
+    T_END = E.hold(1.2)
+    TOTAL = round(E.t, 3)
+
+    broll(h, STRIP2, 0.2)
+    for s in (a, b, c, e, f, g, g2, k, i, i2, j, l):
+        E.synced(s)
+    broll(t, STRIP1, 0.5)
+    E.shot(T_END, TOTAL - T_END, f"assets/footage/{C}.mp4", 151.65)
+    F.no_reframe |= {"h", "t"}
+
+    # ---------------------------------------------------------------- HOOK: strip full of blackheads
+    F.vignette("255,40,30", 0, end(h))
+    F.wbox("TEST KALI KE-2 &#128064;", 0, end(h) - .05, top=150, size=66, sfx=None, instant=True)
+    F.chrome("PUAS HATI!", w(h, "puas"), end(h) - .05, top=1090, size=180, tone="hot")
+    F.ftag("2x", "DUA KALI PAKAI", w(h, "Dua"), end(h) - .05, 70, 880)
+
+    # ---------------------------------------------------------------- A: second test, RtopR
+    E.fx("whoosh", a["out"], .45)
+    F.wbox("SECOND TEST", w(a, "second"), w(a, "RtopR") - .05, top=200, size=64, cls="yel")
+    F.ring(560, 1000, w(a, "RtopR") - .1, w(a, "suka"))
+    F.chrome('RTOPR<br><span style="font-size:.36em">BLACKHEAD REMOVER</span>', w(a, "RtopR"), w(a, "suka") - .05, top=1080, size=190)
+    F.ftag("1", "VIDEO PERTAMA: PUAS HATI", w(a, "pertama"), end(a) - .05, 60, 1180)
+
+    # ---------------------------------------------------------------- B: cara pakai (steps)
+    F.wbox("SANGAT SIMPLE!", w(b, "simple"), w(b, "buka") - .05, top=200, size=64)
+    F.step("1", "BUKA", "CARA PAKAI", w(b, "buka"), w(b, "sapu-sapu") - .05)
+    F.step("2", "SAPU KAT HIDUNG", "CARA PAKAI", w(b, "sapu-sapu"), end(b) - .05)
+    F.ftag("&#10003;", "ATAU MANA-MANA TEMPAT", w(b, "mana-mana"), end(b) - .05, 50, 1180, cls="good")
+
+    # ---------------------------------------------------------------- C: kali pertama vs kali kedua
+    F.wbox("KALI PERTAMA: BANYAK!", w(c, "Kali"), w(c, "kedua") - .05, top=200, size=60, cls="red")
+    F.wbox("KALI KEDUA&hellip; MASIH ADA?", w(c, "kedua"), w(c, "perasan") - .05, top=200, size=60)
+    F.chips([("BLACK", "HEAD", "#2B2B2B"), ("WHITE", "HEAD", "#8E9AA6")], w(c, "blackhead"), w(c, "perasan") - .05, top=1180, gap=.45)
+    F.ftag("&#128073;", "TEPI HIDUNG", w(c, "tepi"), end(c) - .05, 60, 1180)
+
+    # ---------------------------------------------------------------- E/F/G: kertas 100 keping, letak, tekan
+    F.ftag("&#128196;", "SIAP DENGAN KERTAS", w(e, "kertas"), end(e) - .05, 60, 1180, cls="good")
+    F.chrome('100<br><span style="font-size:.4em">KEPING KERTAS</span>', w(f, "seratus"), end(f) - .05, top=1020, size=230)
+    F.step("3", "LETAK KERTAS", "CARA PAKAI", g["out"] + .05, end(g) - .05)
+    F.wbox("TEKAN SIKIT &#128070;", g2["out"], end(g2) - .02, top=420, size=64)
+    F.chips([("3", "KEPING", "#1E9BFF"), ("1x", "PAKAI", "#22B565")], w(k, "tiga"), end(k) - .05, top=1180, gap=.5)
+
+    # ---------------------------------------------------------------- I/J: tepek lagi, apply sekali lagi, tunggu 10 minit
+    F.step("4", "TEPEK LAGI SEKALI", "CARA PAKAI", w(i, "tepek"), end(i) - .05)
+    F.wbox("BIAR BETUL-BETUL MELEKAT", i2["out"] + .05, end(i2) - .05, top=200, size=58)
+    F.step("5", "APPLY SEKALI LAGI", "CARA PAKAI", w(j, "apply"), w(j, "tunggu") - .05)
+    tt = w(j, "tunggu")
+    F.meter("Tunggu", '<span style="font-size:44px">&#9201;</span>', ["0:00", "3:00", "7:00", "10:00"],
+            [tt, tt + .35, tt + .7, w(j, "minit")], [(tt + .05, 35, "#FFB020"), (tt + .6, 70, "#FF8A20"), (w(j, "minit") - .1, 100, "#3DDC84")],
+            tt, end(j) + .2, top=1010)
+    F.chrome("10 MINIT", w(j, "sepuluh"), end(j) - .05, top=330, size=170)
+
+    # ---------------------------------------------------------------- T: 10 minit kemudian -> kiri kanan penuh
+    F.wbox("&#9201; 10 MINIT KEMUDIAN&hellip;", t["out"], end(t) - .05, top=170, size=60, sfx="whoosh")
+    F.chrome('KIRI KANAN<br>PENUH!', w(t, "Kiri"), end(t) - .05, top=1050, size=170, tone="hot")
+    E.fx("impact-bass-1", t["out"] + .05, .5)
+
+    # ---------------------------------------------------------------- L: beg kuning + 10 minit, cabut, done
+    F.pcard("assets/img/bottle.jpg", "RTOPR", "Mango Blackhead Mask", "&#10003; SIAP KERTAS 100 KEPING", w(l, "dapatkan") - .05, w(l, "sepuluh") - .1, top=1150)
+    F.cta(w(l, "beg") - .1, TOTAL - .45)
+    F.wbox("MEMANG TERBAIK &#128077;", w(l, "terbaik") - .05, w(l, "sepuluh") - .1, top=200, size=62, cls="yel")
+    tl_ = [(w(l, "sepuluh"), "10 MIN"), (w(l, "cabut"), "CABUT"), (w(l, "done"), "DONE &#10003;")]
+    F.chips([("10", "MINIT", "#1E9BFF")], tl_[0][0], TOTAL - .45, top=1150)
+    F.chips([("CABUT", "TARIK", "#F29A1F")], tl_[1][0], TOTAL - .45, top=980)
+    F.chips([("DONE", "&#10003; SIAP", "#22B565")], tl_[2][0], TOTAL - .45, top=810)
+    F.fade_out(TOTAL)
+    for word in [(h, "puas"), (a, "RtopR"), (b, "simple"), (c, "banyak"), (f, "seratus"), (i, "tepek"), (j, "apply"),
+                 (t, "penuh"), (l, "beg"), (l, "done")]:
+        F.punch(w(*word))
+
 F.captions()
 F.camera()
 F.finish(os.path.join(ROOT, f"v{V}"), TOTAL, write_project)

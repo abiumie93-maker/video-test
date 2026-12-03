@@ -273,6 +273,13 @@ class FastCut:
                 if x["file"] == s["clip"] and s["src_in"] - .05 <= x["start"] < s["src_out"] - .05:
                     words.append((round(s["out"] + x["start"] - s["src_in"], 3), x["text"], round(s["out"] + s["dur"], 3)))
         words.sort()
+        merged = []   # words < .14 s apart share one caption (else two would overlap)
+        for t0, txt, se in words:
+            if merged and t0 - merged[-1][0] < .14 and merged[-1][2] == se:
+                merged[-1] = (merged[-1][0], merged[-1][1].rstrip(".,") + " " + txt, se)
+            else:
+                merged.append((t0, txt, se))
+        words = merged
         for k, (t0, txt, seg_end) in enumerate(words):
             nxt = words[k + 1][0] if k + 1 < len(words) else seg_end
             t1 = max(min(nxt, t0 + .75, seg_end), t0 + .16)
