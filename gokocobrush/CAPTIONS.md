@@ -8,7 +8,7 @@ Elak janji kesihatan ("ubat", "rawat", "hilang karang 100%"). Guna "pengalaman s
 
 ---
 
-## Video 1: UNBOXING (`GOKOCO_Berus_Unboxing_1080x1920.mp4`, 1:04)
+## Video 1: UNBOXING (`GOKOCO_Berus_Unboxing_1080x1920.mp4`, 1:01)
 
 ### TikTok
 ```
@@ -68,7 +68,7 @@ Unboxing Gokoco Kids Electric Toothbrush: 3 kepala berus ganti, kabel USB, berus
 
 ---
 
-## Video 2: TEST depan kamera (`GOKOCO_Berus_Test_1080x1920.mp4`, 1:08)
+## Video 2: TEST depan kamera (`GOKOCO_Berus_Test_1080x1920.mp4`, 1:05)
 
 ### TikTok
 ```
@@ -126,7 +126,7 @@ Test Gokoco Kids Electric Toothbrush: level 1 lembut, sonic (bergegar), IPX7, 3 
 
 ---
 
-## Video 3: 5 SEBAB saya pilih (`GOKOCO_Berus_5Sebab_1080x1920.mp4`, 1:05)
+## Video 3: 5 SEBAB saya pilih (`GOKOCO_Berus_5Sebab_1080x1920.mp4`, 1:02)
 
 ### TikTok
 ```

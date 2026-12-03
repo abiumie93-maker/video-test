@@ -8,7 +8,7 @@ Ini produk penjagaan mulut: elak ayat "ubat", "rawat gusi", "hilangkan penyakit"
 
 ---
 
-## Video 1: UNBOXING (`GOKOCO_Irrigator_Unboxing_1080x1920.mp4`, DURASI_V1)
+## Video 1: UNBOXING (`GOKOCO_Irrigator_Unboxing_1080x1920.mp4`, 1:13)
 
 ### TikTok
 ```
@@ -66,7 +66,7 @@ Unboxing Gokoco Oral Irrigator (water flosser): 4 kepala muncung, manual/auto, m
 
 ---
 
-## Video 2: TEST depan kamera (`GOKOCO_Irrigator_Test_1080x1920.mp4`, DURASI_V2)
+## Video 2: TEST depan kamera (`GOKOCO_Irrigator_Test_1080x1920.mp4`, 1:22)
 
 ### TikTok
 ```
@@ -122,7 +122,7 @@ Test Gokoco Oral Irrigator: 4 kepala muncung, manual/auto, mod soft/normal/pulse
 
 ---
 
-## Video 3: STOP CUNGKIL GIGI (`GOKOCO_Irrigator_StopCungkil_1080x1920.mp4`, DURASI_V3)
+## Video 3: STOP CUNGKIL GIGI (`GOKOCO_Irrigator_StopCungkil_1080x1920.mp4`, 1:13)
 
 ### TikTok
 ```
