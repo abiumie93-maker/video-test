@@ -109,3 +109,13 @@ merah `#E5383B`, teks gelap `#12131A`, kanvas `#F3F3F0`.
 8. **Kad akhir:** latar footage kabur, kad kaca putih bergambar produk + nama + senarai isi, **butang pill biru** bercahaya
    "TEKAN BEG KUNING SEKARANG" (click, berdenyut), "klik beg kuning ↓", pill "komen 1 hingga 5".
 - Kamera tetap zoom in/out (re-frame pada cut, zoom lancar 1.0–1.16, punch 1.24 pada kata kunci) tapi tiada angkat-frame.
+
+---
+
+## Format "affiliate fast-cut" (klip contoh phone cooler, 2026-12-03)
+Rujukan: `pika/` (`pika/tools/gen.py`, berdiri sendiri, guna `common.py`). Untuk video beg kuning ringkas (~20-25 s):
+sari kata SATU perkataan (Montserrat 900 putih, y≈1440), re-frame keras setiap ~1.1 s + punch pada kata kunci,
+tajuk chrome (Archivo Black, gradient perak, glow biru / merah), cincin cahaya SVG berputar sekeliling produk,
+label kotak putih (lap kiri→kanan), tag ikon terapung (bulatan hitam + jalur putih condong), widget kaca (bar + nombor),
+gambar produk kedai sebagai kad bulat atas latar kabur, kad produk kaca + butang "TEKAN BEG KUNING" + anak panah.
+Tanpa muzik (NOMUSIC=1).
