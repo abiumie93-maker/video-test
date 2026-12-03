@@ -41,9 +41,9 @@ L = dict(intro=(1.50, 5.85),          # Guys, kita nak guna Gokoco electric toot
          level=(19.08, 21.95),        # So kita cuba level satu,
          wow=(27.85, 31.62),          # Memang ... lembut guys,
          ipx7=(122.75, 129.05),       # jangan risau, boleh kena air sebab dia IPX7. Boleh kena air, boleh basuh, boleh cabut dan boleh tukar.
-         kepala=(129.20, 135.22),     # Dan korang beli, korang akan dapat tiga kepala brush ini. Boleh tukar selepas beberapa bulan.
+         kepala=(130.03, 135.22),     # (Dan) korang beli, korang akan dapat tiga kepala brush ini. Boleh tukar selepas beberapa bulan.
          selesa=(135.45, 143.58),     # So yang ini memang jenis lembut, bila pakai memang rasa sedap, memang rasa selesa, tak ada rasa macam kasar ...
-         sonic=(143.62, 150.82),      # Cuma dia menggunakan ultrasonic guys, jadi dia bukan berpusing ... dia bergegar, dia bergegar.
+         sonic=(144.59, 150.82),      # (Cuma) dia menggunakan ultrasonic guys, jadi dia bukan berpusing ... dia bergegar, dia bergegar.
          gosok=(151.08, 154.45),      # So kita still kena gosok lah, kena gosok.
          bersih=(159.60, 163.88),     # Dia membantu anak-anak kita untuk cuci gigi dengan lebih bersih lah
          cta=(163.88, 173.10))        # So korang boleh dapatkan Gokoco yang ni, Kids memang cantik ... beg kuning. Approved!
