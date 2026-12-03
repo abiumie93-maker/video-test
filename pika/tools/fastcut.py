@@ -20,6 +20,7 @@ CSS = """
   .wd { position:absolute; left:0; right:0; top:1440px; text-align:center; font-family:Montserrat; font-weight:900; font-size:52px;
         letter-spacing:.02em; color:#fff; text-transform:uppercase; opacity:0; z-index:30;
         text-shadow:0 3px 12px rgba(0,0,0,.8), 0 0 3px rgba(0,0,0,.9); }
+  .chrome span { white-space:nowrap; }
   .chrome { position:absolute; left:0; right:0; text-align:center; font-family:'Archivo Black'; line-height:.92; text-transform:uppercase;
         background:linear-gradient(180deg,#ffffff 0%,#eef2f6 36%,#7f8a96 50%,#f7f9fb 64%,#aeb8c2 100%);
         -webkit-background-clip:text; background-clip:text; color:transparent; opacity:0; z-index:15;
@@ -117,8 +118,9 @@ class FastCut:
         self.HTML.append(f'      <div id="{i_}" class="chrome {tone}" style="top:{top}px; font-size:{size}px">{lines}</div>')
         self.A(f'tl.fromTo("#{i_}", {{opacity:0, scale:1.25, scaleX:1.5, filter:"blur(14px)"}}, '
                f'{{opacity:1, scale:1, scaleX:1, filter:"blur(0px)", duration:.4, ease:"expo.out", clearProps:"filter"}}, {r3(t0)});')
-        self.A(f'tl.to("#{i_}", {{opacity:.55, duration:.05, yoyo:true, repeat:3}}, {r3(t0 + .45)});')
-        self.A(f'tl.to("#{i_}", {{opacity:0, scale:.94, duration:.2}}, {r3(t1)});')
+        if t1 - t0 > .8:   # flicker only when it can finish before the exit (else it would leave the title half-visible)
+            self.A(f'tl.to("#{i_}", {{opacity:.55, duration:.05, yoyo:true, repeat:3}}, {r3(t0 + .45)});')
+        self.A(f'tl.to("#{i_}", {{opacity:0, scale:.94, duration:.2}}, {r3(max(t1, t0 + .42))});')
         if sfx: self.E.fx("impact-bass-1", t0 + .05, .45)
         return i_
 
