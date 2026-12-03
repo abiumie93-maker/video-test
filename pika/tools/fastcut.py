@@ -13,6 +13,7 @@ Extracted from pika/tools/gen.py so several videos can share one source. Usage i
 All times are OUTPUT seconds. Every element enters on its word (F.w(seg, "word")).
 Sound: voice + SFX only (TikTok mutes non-library music on beg-kuning posts) -> NOMUSIC=1 python3 tools/mix.py vN ...
 """
+import sys
 import json, os
 
 CSS = """
@@ -102,6 +103,10 @@ class FastCut:
         self.cap_fix = {}         # transcript word -> shown text (spelling fixes)
         E.css.append(CSS)
 
+    def _chk(self, kind, t0, t1):
+        if t1 - t0 < .3:
+            print(f"WARNING {kind}: t0={t0:.2f} t1={t1:.2f} (too short / reversed)", file=sys.stderr)
+
     def uid(self, p):
         self.n += 1
         return f"{p}{self.n}"
@@ -114,6 +119,7 @@ class FastCut:
 
     # ------------------------------------------------------------ titles / labels
     def chrome(self, lines, t0, t1, top, size, tone="", sfx=True):
+        self._chk("chrome", t0, t1)
         i_ = self.uid("ch")
         self.HTML.append(f'      <div id="{i_}" class="chrome {tone}" style="top:{top}px; font-size:{size}px">{lines}</div>')
         self.A(f'tl.fromTo("#{i_}", {{opacity:0, scale:1.25, scaleX:1.5, filter:"blur(14px)"}}, '
@@ -125,6 +131,7 @@ class FastCut:
         return i_
 
     def wbox(self, text, t0, t1, left=None, top=200, size=58, sfx="pop", instant=False, cls=""):
+        self._chk("wbox", t0, t1)
         i_ = self.uid("wb")
         pos = f"left:{left}px; " if left is not None else ""
         self.HTML.append(f'      <div id="{i_}" class="wbox{"" if left is not None else " c"} {cls}" style="{pos}top:{top}px; font-size:{size}px">{text}</div>')
@@ -135,6 +142,7 @@ class FastCut:
         return i_
 
     def ftag(self, icon, text, t0, t1, left, top, from_x=-90, cls="", sfx="whoosh-short"):
+        self._chk("ftag", t0, t1)
         i_ = self.uid("ft")
         self.HTML.append(f'      <div id="{i_}" class="ftag {cls}" style="left:{left}px; top:{top}px"><div class="ic">{icon}</div><div class="tx">{text}</div></div>')
         self.A(f'tl.fromTo("#{i_}", {{opacity:0, x:{from_x}, filter:"blur(8px)"}}, {{opacity:1, x:0, filter:"blur(0px)", duration:.32, ease:"expo.out"}}, {r3(t0)});')
@@ -144,6 +152,7 @@ class FastCut:
         return i_
 
     def step(self, num, label, sub, t0, t1):
+        self._chk("step", t0, t1)
         i_ = self.uid("st")
         self.HTML.append(f'      <div id="{i_}" class="step"><div class="n">{num}</div><div class="l"><small>{sub}</small>{label}</div></div>')
         self.A(f'tl.fromTo("#{i_}", {{opacity:0, x:-60}}, {{opacity:1, x:0, duration:.3, ease:"expo.out"}}, {r3(t0)});')
@@ -152,6 +161,7 @@ class FastCut:
         return i_
 
     def ring(self, cx, cy, t0, t1, color="#1E9BFF", size=620, light="#A8E2FF"):
+        self._chk("ring", t0, t1)
         i_ = self.uid("rg")
         r_ = size * .37
         self.HTML.append(f'''      <div id="{i_}" class="ring" style="left:{cx - size // 2}px; top:{cy - size // 2}px; width:{size}px; height:{size}px">
@@ -170,6 +180,7 @@ class FastCut:
         return i_
 
     def vignette(self, color, t0, t1, pulses=True):
+        self._chk("vignette", t0, t1)
         i_ = self.uid("vg")
         self.HTML.append(f'      <div id="{i_}" class="vig" style="position:absolute; inset:0; opacity:0; z-index:10; pointer-events:none; '
                          f'background:radial-gradient(ellipse at 50% 45%, rgba({color},0) 42%, rgba({color},.55) 100%)"></div>')
@@ -182,6 +193,7 @@ class FastCut:
     # ------------------------------------------------------------ glass widgets
     def meter(self, label, icon_svg, values, times, fills, t0, t1, top=990, width=720, shake=True):
         """Glass widget with a stepping number + bar. values[k] shows from times[k]; fills = [(t, width%, color)]."""
+        self._chk("meter", t0, t1)
         i_ = self.uid("mw")
         spans = "".join(f'<span id="{i_}n{k}">{v}</span>' for k, v in enumerate(values))
         self.HTML.append(f'''      <div id="{i_}" class="glassw" style="left:0; right:0; margin:0 auto; top:{top}px; width:{width}px">
@@ -202,6 +214,7 @@ class FastCut:
 
     def checklist(self, head, items, t0, t1, top=1000, left=None, width=720):
         """Glass list; items = [(text, tick_time)] - each row lights up with a green tick on its word."""
+        self._chk("checklist", t0, t1)
         i_ = self.uid("cl")
         rows = "".join(f'<div id="{i_}r{k}" class="li"><b id="{i_}b{k}">&#10003;</b><span>{t}</span></div>' for k, (t, _) in enumerate(items))
         pos = f"left:{left}px;" if left is not None else "left:0; right:0; margin:0 auto;"
@@ -217,6 +230,7 @@ class FastCut:
 
     def chips(self, items, t0, t1, top=1240, gap=.2):
         """items = [(big, small, color)] popping in one by one."""
+        self._chk("chips", t0, t1)
         i_ = self.uid("cp")
         inner = "".join(f'<div id="{i_}c{k}" class="chip" style="background:{c}">{b}<small>{s}</small></div>' for k, (b, s, c) in enumerate(items))
         self.HTML.append(f'      <div id="{i_}" class="chips" style="top:{top}px">{inner}</div>')
@@ -228,6 +242,7 @@ class FastCut:
 
     def icard(self, src, t0, t1, top=300, size=900, sfx=True):
         """Sharp rounded image card over a blurred backdrop."""
+        self._chk("icard", t0, t1)
         i_ = self.uid("ic")
         inner = f'<img src="{src}"/>'
         self.HTML.append(f'      <div id="{i_}" class="icard" style="left:{(1080 - size) // 2}px; top:{top}px; width:{size}px; height:{size}px">{inner}</div>')
@@ -239,6 +254,7 @@ class FastCut:
 
     # ------------------------------------------------------------ product card + beg kuning CTA
     def pcard(self, img, name, sub, chip, t0, t1, top=1050):
+        self._chk("pcard", t0, t1)
         i_ = self.uid("pc")
         self.HTML.append(f'''      <div id="{i_}" class="pcard" style="top:{top}px"><div class="im"><img src="{img}"/></div>
         <div><div class="nm">{name}</div><div class="sb">{sub}</div><div class="ch">{chip}</div></div></div>''')
@@ -248,6 +264,7 @@ class FastCut:
         return i_
 
     def cta(self, t0, t1):
+        self._chk("cta", t0, t1)
         self.HTML.append(f'''      <div id="cta"><div class="bag">{BAG_SVG}</div><div class="t">TEKAN BEG KUNING</div></div>
       <div id="cta-ar">&#8595;</div>''')
         reps = max(int((t1 - t0 - .7) / .32) - 1, 1)
