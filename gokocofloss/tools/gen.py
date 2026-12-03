@@ -40,7 +40,7 @@ def amb(name, a, b, clip):
 # voice lines (source seconds of c232712, cut on silences with tools/snap.py, checked by window transcription)
 L = dict(intro=(0.93, 9.72),         # Guys, tak lengkaplah kalau ada electric toothbrush daripada Gokoco tapi korang tak dapatkan oral irrigator
          intro2=(11.83, 14.32),      # (jeda 2 s dibuang) daripada Gokoco juga.
-         guna=(17.29, 24.82),        # Yang ini adalah pencuci gigi selepas korang berus gigi ataupun selepas korang makan, korang boleh cuci gigi korang menggunakan yang ini.
+         guna=(18.18, 24.82),        # (pencuci gigi -tersasul- dibuang) Yang ini adalah pencuci gigi selepas korang berus gigi ataupun selepas korang makan, korang boleh cuci gigi korang menggunakan yang ini.
          kepala=(42.93, 52.73),      # Dia bagi korang empat jenis kepala, nampak? So empat jenis kepala ini ada fungsi-fungsi yang berbeza.
          sesuai=(56.57, 62.45),      # So yang ini memang sangat sesuai, terutama lepas korang dah makan. So bila korang makan, korang rasa tak selesa kan?
          cungkil=(62.45, 67.59),     # Ramai ... suka sangat cungkil gigi. So itu adalah tindakan yang kurang bagus.
