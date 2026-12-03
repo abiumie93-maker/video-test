@@ -112,7 +112,10 @@ merah `#E5383B`, teks gelap `#12131A`, kanvas `#F3F3F0`.
 
 ---
 
-## Format "affiliate fast-cut" (klip contoh phone cooler, 2026-12-03)
+## Format "affiliate fast-cut" (klip contoh phone cooler, 2026-12-03) — **DEFAULT untuk video baru**
+Pengguna lulus 2026-12-03: "Mantap.. Teruskan konsep macam ni utk video lepas ni". Guna format ini untuk video
+seterusnya kecuali pengguna sebut Versi 1 / Versi 2 / konsep TikTok Shop, atau video kenangan (tiada CTA).
+Salin `pika/tools/gen.py` dan sesuaikan (segmen suara, hook, label, tag, gambar produk, CTA).
 Rujukan: `pika/` (`pika/tools/gen.py`, berdiri sendiri, guna `common.py`). Untuk video beg kuning ringkas (~20-25 s):
 sari kata SATU perkataan (Montserrat 900 putih, y≈1440), re-frame keras setiap ~1.1 s + punch pada kata kunci,
 tajuk chrome (Archivo Black, gradient perak, glow biru / merah), cincin cahaya SVG berputar sekeliling produk,
