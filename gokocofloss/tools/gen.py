@@ -41,7 +41,8 @@ def amb(name, a, b, clip):
 L = dict(intro=(0.93, 9.72),         # Guys, tak lengkaplah kalau ada electric toothbrush daripada Gokoco tapi korang tak dapatkan oral irrigator
          intro2=(11.83, 14.32),      # (jeda 2 s dibuang) daripada Gokoco juga.
          guna=(18.18, 24.82),        # (pencuci gigi -tersasul- dibuang) Yang ini adalah pencuci gigi selepas korang berus gigi ataupun selepas korang makan, korang boleh cuci gigi korang menggunakan yang ini.
-         kepala=(42.93, 52.73),      # Dia bagi korang empat jenis kepala, nampak? So empat jenis kepala ini ada fungsi-fungsi yang berbeza.
+         kepala=(42.93, 45.75),      # Dia bagi korang empat jenis kepala, nampak?
+         kepala2=(49.79, 52.73),     # ("So empat jenis kepala ni menggun.." tersekat, dibuang) Empat jenis kepala ini ada fungsi-fungsi yang berbeza.
          sesuai=(56.57, 62.45),      # So yang ini memang sangat sesuai, terutama lepas korang dah makan. So bila korang makan, korang rasa tak selesa kan?
          cungkil=(62.45, 67.59),     # Ramai ... suka sangat cungkil gigi. So itu adalah tindakan yang kurang bagus.
          bahaya=(75.01, 79.40),      # cungkil gigi guna pencungkil gigi, sebab dia keras dan dia boleh membuatkan pendarahan.
@@ -49,8 +50,8 @@ L = dict(intro=(0.93, 9.72),         # Guys, tak lengkaplah kalau ada electric t
          isi=(83.85, 85.90),         # So korang just isi air saja dekat sini.
          sedut=(91.67, 95.82),       # Bawah ini adalah dia punya tempat sedut air itu. Korang lock dekat sini.
          mode=(103.50, 106.26),      # dekat sini dia ada manual dengan auto.
-         auto=(106.26, 110.20),      # So kalau korang terus tekan auto, dia akan tembakan kuat tahu, macam itu kan?
-         wah=(115.20, 117.95),       # Wah, sampai ke atas tu. Memang kuat.
+         auto=(106.26, 109.68),      # So kalau korang terus tekan auto, dia akan tembakan kuat tahu, macam itu kan?
+         wah=(115.20, 117.40),       # Wah, sampai ke atas tu. Memang kuat.
          soft=(118.00, 120.65),      # So saya cadangkan korang adjust dulu kepada soft.
          manual=(120.95, 122.40),    # Korang tekan manual.
          atas=(123.09, 126.75),      # Pergi ke atas sekali, yang soft ni, yang bawah ni boleh pergi ke pulse.
@@ -94,6 +95,7 @@ if V == 1:
     a1 = amb("a1", 25.5, 30.5, UB)             # opening the box
     s1 = say("s1", "guna", sync=False)         # device out of its bag
     s2 = say("s2", "kepala", sync=False)       # nozzles in hand
+    s2b = say("s2b", "kepala2", sync=False)
     s3 = say("s3", "sesuai", sync=False)       # held in the bathroom
     a2 = amb("a2", 66.5, 71.0, UB)             # tank off
     s4 = say("s4", "isi", sync=False)          # tank on (c231335)
@@ -109,7 +111,7 @@ if V == 1:
     TOTAL = round(E.t, 3)
     broll(h, UB, 1.0); broll(h2, UB, 1.0 + h["dur"])
     broll(s1, UB, 55.0)
-    broll(s2, UB, 39.5)
+    broll(s2, UB, 39.5); broll(s2b, UB, 39.5 + s2["dur"])
     broll(s3, BATH, 0.0, s3["out"], s3["out"] + 4.0); broll(s3, UB, 49.5, s3["out"] + 4.0)
     broll(s4, TANK, 0.5)
     broll(s5, TANK, 9.0)
@@ -124,9 +126,9 @@ if V == 1:
     F.chrome("PENCUCI GIGI", w(s1, "pencuci"), w(s1, "ataupun") - .05, top=1060, size=150)
     F.ftag("&#129701;", "LEPAS BERUS GIGI", w(s1, "berus"), w(s1, "makan") - .05, 60, 1180)
     F.ftag("&#127860;", "LEPAS MAKAN", w(s1, "makan"), end(s1) - .05, 60, 1180, cls="good")
-    F.chrome("4 JENIS KEPALA", w(s2, "empat"), w(s2, "So") - .05, top=1060, size=140)
-    F.ring(540, 860, w(s2, "empat"), w(s2, "So") - .05, size=760)
-    F.wbox("FUNGSI BERBEZA &#9989;", w(s2, "fungsi"), end(s2) - .05, top=200, size=62)
+    F.chrome("4 JENIS KEPALA", w(s2, "empat"), end(s2) - .05, top=1060, size=140)
+    F.ring(540, 860, w(s2, "empat"), end(s2) - .05, size=760)
+    F.wbox("FUNGSI BERBEZA &#9989;", s2b["out"], end(s2b) - .05, top=200, size=62)
     F.ftag("&#127860;", "SESUAI LEPAS MAKAN", w(s3, "sesuai"), w(s3, "bila") - .05, 60, 1180, cls="good")
     F.ftag("&#128553;", "RASA TAK SELESA?", w(s3, "bila"), end(s3) - .05, 60, 1180, cls="bad")
     F.checklist("DALAM KOTAK", [("Oral irrigator", a2["out"] + .5), ("4 kepala muncung", a2["out"] + 1.3),
@@ -151,7 +153,7 @@ if V == 2:
     h = say("h", "wah", sync=False)            # jet at the mirror (b-roll) under the real reaction
     a = say("a", "intro"); a2 = say("a2", "intro2")
     b = say("b", "guna")
-    c = say("c", "kepala")
+    c = say("c", "kepala"); c2 = say("c2", "kepala2")
     d = say("d", "isi"); d2 = say("d2", "sedut")
     e = say("e", "mode"); e2 = say("e2", "auto")
     g = say("g", "soft"); g2 = say("g2", "manual"); g3 = say("g3", "atas"); g4 = say("g4", "normal")
@@ -174,9 +176,9 @@ if V == 2:
     F.chrome('GOKOCO<br><span style="font-size:.26em">ORAL IRRIGATOR</span>', w(a, "oral"), end(a2) - .05, top=1060, size=200)
     F.ftag("&#129701;", "LEPAS BERUS GIGI", w(b, "berus"), w(b, "makan") - .05, 60, 1180)
     F.ftag("&#127860;", "LEPAS MAKAN", w(b, "makan"), end(b) - .05, 60, 1180, cls="good")
-    F.icard("assets/img/nozzles.jpg", w(c, "empat"), w(c, "fungsi") - .05, top=330, size=760)
-    F.chrome("4 JENIS KEPALA", w(c, "empat"), w(c, "fungsi") - .05, top=1100, size=130)
-    F.wbox("FUNGSI BERBEZA &#9989;", w(c, "fungsi"), end(c) - .05, top=200, size=62)
+    F.icard("assets/img/nozzles.jpg", w(c, "empat"), end(c) - .05, top=330, size=760)
+    F.chrome("4 JENIS KEPALA", w(c, "empat"), end(c) - .05, top=1100, size=130)
+    F.wbox("FUNGSI BERBEZA &#9989;", c2["out"], end(c2) - .05, top=200, size=62)
     F.step("1", "ISI AIR", "CARA", d["out"], end(d) - .05)
     F.step("2", "LOCK TANGKI", "CARA", d2["out"], end(d2) - .05)
     F.icard("assets/img/tank.jpg", d["out"] + .1, w(d2, "lock") - .05, top=330, size=700)
