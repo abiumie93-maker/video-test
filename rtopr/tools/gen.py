@@ -40,18 +40,18 @@ def broll(seg, src, ms, a=None, b=None):
 if V == 2:
     # ------------------------------------------------------------ voice edit (source seconds of c230015)
     C = "c230015"
-    h1 = E.say("h1", 81.95, 84.55, clip=C)     # Nah tu. Kiri kanan penuh.            (over strip close-up)
-    h2 = E.say("h2", 57.95, 60.45, clip=C)     # Memang syok lah. Hidung rasa macam clean.
+    h1 = E.say("h1", 81.88, 84.55, clip=C)     # Nah tu. Kiri kanan penuh.            (over strip close-up)
+    h2 = E.say("h2", 57.95, 60.72, clip=C)     # Memang syok lah. Hidung rasa macam clean.
     s1 = E.say("s1", 0.75, 5.95, clip=C)       # Okay guys, sekarang dah lebih pada 10 minit. Saya gunakan RtopR Blackhead Remover ni.
     s2 = E.say("s2", 6.05, 9.35, clip=C)       # So apa lagi? Jom. Let's find out macam mana.
     s3 = E.say("s3", 10.05, 14.75, clip=C)     # Bismillahirrahmanirrahim. Tak sakit pun guys. Semua dia melekat-lekat je lah.
     s4 = E.say("s4", 26.0, 30.45, clip=C)      # (tarik kertas) Ooh... Wow.
     s5 = E.say("s5", 34.25, 42.95, clip=C)     # Best. Macam ni yang dia cabut. Memang syok lah. Dua kali pakai, memang puas hati. So ni, korang tengok sendiri.
     s6 = E.say("s6", 43.0, 51.15, clip=C)      # Korang mungkin tak nampak sangat. Nanti saya zoom. So korang, kalau korang tengok kat sini memang ada panjang eh.
-    s7 = E.say("s7", 51.4, 54.98, clip=C)      # Dia dapat cabut. Korang tengok dari sini. Wah, tengok tu.
+    s7 = E.say("s7", 51.36, 55.02, clip=C)      # Dia dapat cabut. Korang tengok dari sini. Wah, tengok tu.
     s8 = E.say("s8", 63.35, 71.4, clip=C)      # Yang dekat tepi-tepi ni ada tapi tak banyak sangat lah. Ha ni yang bahagian tepi ... Dekat sini pun tak ada sangat.
-    s9 = E.say("s9", 71.75, 75.85, clip=C)     # Tapi yang dekat tengah-tengah dekat bahagian hidung tu korang tengok.
-    s10 = E.say("s10", 81.95, 87.1, clip=C)    # Nah tu. Kiri kanan penuh. So, ha. Barulah rasa macam lapang sikit.
+    s9 = E.say("s9", 71.70, 75.85, clip=C)     # Tapi yang dekat tengah-tengah dekat bahagian hidung tu korang tengok.
+    s10 = E.say("s10", 81.88, 87.15, clip=C)    # Nah tu. Kiri kanan penuh. So, ha. Barulah rasa macam lapang sikit.
     s11 = E.say("s11", 87.3, 94.95, clip=C)    # So, kalau korang nak dapatkan RtopR ni ... terus dekat beg kuning. Memang terbaik. Memang approve.
     s12 = E.say("s12", 95.8, 97.0, clip=C)     # Dapatkan sekarang.
     T_END = E.hold(1.4)
