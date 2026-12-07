@@ -21,7 +21,7 @@ U, T, FAST = "c220049", "c220433", "c433fast"        # unboxing talk, brushing t
 ROT, MODES, PORT, HEAD, DUO = "c220629", "c220652", "c220658", "c220712", "c220730"   # silent b-roll
 FT = lambda c: f"assets/footage/{c}.mp4"
 SPEED = 8
-F.cap_fix.update({"Gokoco": "GOKOCO", "mode": "MOD", "mode,": "MOD"})
+F.cap_fix.update({"Gokoco": "GOKOCO", "mode": "MOD", "mode,": "MOD", "pusing": ""})   # "pusing": whisper heard "bubuk", unsure -> no caption
 
 # voice lines (source seconds, snapped to silences with tools/snap.py, checked by window transcription)
 L = dict(
