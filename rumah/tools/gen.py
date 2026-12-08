@@ -1,8 +1,8 @@
 """Barang rumah - 3 silent promo videos (30 s, no voice) in the powerbank-reference look (pika/tools/fastcut.py + tools/pbfx.py).
-  python3 tools/gen.py 1  -> v1  Cermin kaligrafi emas (wall art + lampu dinding)
+  python3 tools/gen.py 1  -> v1  Lampu dinding emas (the gold wall sconce, NOT the mirror)
   python3 tools/gen.py 2  -> v2  Bingkai Doa Masuk & Keluar Rumah + penyangkut kunci (pasang guna double tape)
   python3 tools/gen.py 3  -> v3  Sudut dekor aesthetic (vas abstrak, lilin, reed diffuser, ranting, dulang kayu)
-Sound: no voice; ORIGINAL synthesised ambient bed (tools/ambient.py -> assets/music/ambient_vN.wav) + bundled SFX.
+Sound: no voice, no music (user: "Lagu semua buang") - SFX only. tools/ambient.py kept for reference.
 End: beg kuning CTA + "follow @khalidkacak"."""
 import os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -39,16 +39,23 @@ shots = []                      # (start, dur)
 
 def build(specs):
     """specs = [(clip, ms, dur, zoom)]; the first ones are stretched to fill 0..END, the last one runs under the end card."""
-    k = END / sum(d for _, _, d, _ in specs[:-1])
-    out = [shot(c, ms, round(d * k, 3), z) for c, ms, d, z in specs[:-1]]
-    c, ms, _, z = specs[-1]
-    out.append(shot(c, ms, round(TOTAL - E.t, 3), z))
+    k = END / sum(sp[2] for sp in specs[:-1])
+    out = [shot(sp[0], sp[1], round(sp[2] * k, 3), sp[3], **(sp[4] if len(sp) > 4 else {})) for sp in specs[:-1]]
+    sp = specs[-1]
+    out.append(shot(sp[0], sp[1], round(TOTAL - E.t, 3), sp[3], **(sp[4] if len(sp) > 4 else {})))
     return out
 
 
-def shot(clip, ms, dur, zoom=(1.0, 1.1), x=0):
+def frame(s, px, py, tx=540, ty=760):
+    """Static re-frame: scale the source by s so that source point (px,py) lands at screen (tx,ty), clamped to cover."""
+    X = min(0, max(1080 - 1080 * s, tx - s * px)); Y = min(0, max(1920 - 1920 * s, ty - s * py))
+    return f"transform-origin:0 0; transform:translate({X:.0f}px,{Y:.0f}px) scale({s});"
+
+
+def shot(clip, ms, dur, zoom=(1.0, 1.1), x=0, fr=None, filt=None):
     t0 = E.t
-    E.shot(t0, dur, FT(clip), ms)
+    style = (frame(*fr) if fr else "") + (f" filter:{filt};" if filt else "")
+    E.shot(t0, dur, FT(clip), ms, style=style)
     E.zoom.append((round(t0, 3), "set", zoom[0], x))
     E.zoom.append((round(t0 + .02, 3), "slow", zoom[1], x))
     if t0 > 0:
@@ -90,41 +97,35 @@ def end_card(img, name, sub, chip, title):
 
 
 if V == 1:
-    # ------------------------------------------------------------ CERMIN KALIGRAFI EMAS
-    s = build([("1207_002238", 0.3, 2.3, (1.0, 1.12)),      # close-up, lamp on (dark teal)
-         ("0823_185837", 0.3, 2.1, (1.0, 1.1)),       # front, lamp lit
-         ("0823_190012", 1.0, 2.0, (1.05, 1.15)),     # side angle
-         ("1207_002329", 0.5, 2.0, (1.0, 1.1)),       # dark corner, lamp + decor
-         ("0909_215357", 2.5, 2.0, (1.0, 1.1)),       # mirror close
-         ("1207_002630", 0.5, 2.0, (1.0, 1.12)),      # wide, night
-         ("0909_214956", 2.0, 2.1, (1.0, 1.1)),       # side view on the wall
-         ("1207_002600", 0.5, 2.0, (1.0, 1.1)),
-         ("0909_215237", 8.0, 2.2, (1.0, 1.1)),       # pan to the round mirror
-         ("1207_002220", 1.0, 2.0, (1.0, 1.1)),       # wide with lamp
-         ("1207_002238", 5.0, 5.0, (1.05, 1.2))])      # behind the end card
+    # ------------------------------------------------------------ LAMPU DINDING EMAS (wall sconce above the mirror)
+    LAMP = dict(fr=(1.6, 420, 380))
+    s = build([("1207_002238", 0.2, 2.4, (1.0, 1.08)),                         # lamp close-up, lit (hook)
+         ("0823_185837", 0.3, 2.3, (1.0, 1.1), LAMP),                              # day: lamp framed
+         ("0823_190012", 0.4, 2.2, (1.0, 1.1), dict(fr=(1.6, 340, 420))),          # side angle
+         ("1207_002238", 2.4, 2.4, (1.0, 1.06)),                                   # lit shade, mirror glow below
+         ("0909_215357", 4.6, 2.2, (1.0, 1.08), dict(fr=(1.35, 300, 320))),
+         ("1207_002238", 5.2, 2.2, (1.0, 1.08)),                                   # night: lamp glow on the wall
+         ("0823_190012", 2.6, 2.2, (1.0, 1.08), dict(fr=(1.4, 560, 420))),
+         ("0909_214956", 2.4, 2.2, (1.0, 1.08), dict(fr=(1.45, 540, 260, 540, 520))),
+         ("0823_185837", 2.6, 2.2, (1.05, 1.15), dict(fr=(1.4, 420, 400))),
+         ("1207_002238", 8.0, 2.3, (1.0, 1.08)),                                   # night wide: lamp + wall + decor
+         ("0823_185837", 0.1, 5.0, (1.0, 1.12))])                                 # behind the end card
     P.flash(.05, "255,190,60", .7)
-    F.wbox("POV: dinding rumah lepas upgrade &#10024;", 0, s[1] - .05, top=150, size=50, sfx=None, instant=True)
-    F.chrome("MEWAH GILA", .35, s[1] - .05, top=1120, size=128)
-    kin("dinding kosong terus jadi macam hotel", s[0] + .3, s[1] - .05)
-    P.brackets(70, 520, 940, 1000, "Cermin kaligrafi", s[1] + .1, s[2] - .05)
-    kin("cermin plus kaligrafi emas", s[1] + .2, s[2] - .05)
-    F.ftag("&#10024;", "KEMASAN EMAS BERKILAT", s[2] + .1, s[3] - .05, 40, 1180)
-    kin("kilau dia lain macam", s[2] + .2, s[3] - .05)
-    F.ftag("&#128161;", "PADAN DENGAN LAMPU DINDING", s[3] + .1, s[4] - .05, 30, 1180)
-    kin("malam pun nampak cantik", s[3] + .2, s[4] - .05)
+    F.wbox("POV: lepas pasang lampu ni &#10024;", 0, s[1] - .05, top=150, size=54, sfx=None, instant=True)
+    F.chrome("LAMPU EMAS", .35, s[1] - .05, top=1120, size=128)
+    F.ring(480, 720, s[1] + .1, s[2] - .1, color="#FFB020", size=620, light="#FFE3A0")
+    F.ftag("&#128161;", "LAMPU DINDING", s[1] + .25, s[2] - .05, 40, 1240)
+    F.ftag("&#10024;", "KEMASAN EMAS / BRASS", s[2] + .1, s[3] - .05, 40, 1240)
+    P.brackets(150, 330, 780, 760, "Cahaya warm", s[3] + .1, s[4] - .05)
     F.meter("Level mewah", '<span style="font-size:44px">&#128081;</span>', ["40%", "75%", "100%"], [s[4] + .1, s[4] + .8, s[4] + 1.4],
-            [(s[4] + .15, 40, "#FFD23F"), (s[4] + .85, 75, "#FFB020"), (s[4] + 1.45, 100, "#3DDC84")], s[4] + .05, s[5] - .05, top=1050)
-    kin("tetamu mesti tanya", s[4] + .2, s[5] - .05)
-    P.dotring(540, 860, 330, "&#9733;", "Ruang tamu", s[5] + .1, s[6] - .05, lbl_dy=360)
-    kin("sesuai ruang tamu", s[5] + .2, s[6] - .05)
-    F.wbox("TAK PERLU RENOVATE &#128077;", s[6] + .1, s[7] - .05, top=200, size=60)
-    kin("tukar suasana tanpa renovate", s[6] + .2, s[7] - .05)
-    F.chips([("&#127769;", "MALAM", "#2347FF"), ("&#9728;&#65039;", "SIANG", "#FFB020")], s[7] + .1, s[8] - .05, top=1120, gap=.3)
-    kin("siang malam tetap cantik", s[7] + .2, s[8] - .05)
-    F.ftag("&#128444;", "BINGKAI BULAT ELEGAN", s[8] + .2, s[9] - .05, 40, 1180)
-    kin("elegan dari semua sudut", s[8] + .3, s[9] - .05)
-    F.chrome("JOM UPGRADE!", s[9] + .1, s[10] - .05, top=1080, size=150, tone="green")
-    end_card("assets/img/kaligrafi.jpg", "CERMIN KALIGRAFI", "Hiasan dinding &middot; kemasan emas", "&#10003; RUANG TAMU NAMPAK MEWAH",
+            [(s[4] + .15, 40, "#FFD23F"), (s[4] + .85, 75, "#FFB020"), (s[4] + 1.45, 100, "#3DDC84")], s[4] + .05, s[5] - .05, top=1200)
+    F.wbox("MALAM LAGI CANTIK &#127769;", s[5] + .1, s[6] - .05, top=200, size=60)
+    F.chips([("&#9728;&#65039;", "SIANG", "#FFB020"), ("&#127769;", "MALAM", "#2347FF")], s[6] + .1, s[7] - .05, top=1240, gap=.3)
+    F.ftag("&#128444;", "PADAN DENGAN HIASAN DINDING", s[7] + .1, s[8] - .05, 20, 1240)
+    F.checklist("LAMPU DINDING EMAS", [("Design kon klasik", s[8] + .2), ("Cahaya warm", s[8] + .6), ("Nampak mewah", s[8] + 1.0)],
+                s[8] + .05, s[9] - .05, top=1150)
+    F.chrome("JOM UPGRADE!", s[9] + .1, s[10] - .05, top=1150, size=150, tone="green")
+    end_card("assets/img/lampu.jpg", "LAMPU DINDING EMAS", "Lampu dinding &middot; kemasan emas", "&#10003; RUMAH NAMPAK MEWAH",
              "NAK RUMAH<br>MACAM NI?")
     for p in (s[1] + .1, s[4] + .1, s[9] + .1):
         F.punch(p, 1.2, 1.1)
@@ -145,66 +146,52 @@ if V == 2:
     P.flash(.05, "229,30,40", .7)
     F.wbox("SELALU LUPA LETAK KUNCI? &#128273;", 0, s[1] - .05, top=150, size=54, sfx=None, instant=True)
     F.chrome("STOP!", .35, s[1] - .6, top=1080, size=220, tone="hot")
-    kin("ni penyelesaian dia", s[1] - .9, s[1] - .05)
     P.brackets(60, 300, 960, 1180, "Doa + penyangkut kunci", s[1] + .1, s[2] - .05, lbl_y=.86)
     F.ftag("&#129330;", "DOA MASUK RUMAH", s[1] + .5, s[2] - .05, 40, 1560 - 400)
-    kin("doa masuk dan keluar rumah", s[1] + .2, s[2] - .05)
     F.step("1", "KOPEK DOUBLE TAPE", "CARA PASANG", s[2], s[3] - .05)
-    kin("kopek tape belakang", s[2] + .2, s[3] - .05)
     F.step("2", "TAMPAL KE DINDING", "CARA PASANG", s[3], s[5] - .05)
-    kin("tampal terus ke dinding", s[3] + .2, s[4] - .05)
     F.wbox("TAK PERLU DRILL &#128077;", s[4] + .1, s[5] - .05, top=330, size=60)
-    kin("tekan kuat kuat siap", s[4] + .2, s[5] - .05)
     F.step("3", "SANGKUT KUNCI", "CARA PASANG", s[5], s[6] - .05)
     P.dotring(560, 1380, 230, "&#128273;", "Penyangkut kunci", s[5] + .5, s[6] - .05, lbl_dy=-330)
-    kin("kunci tak hilang lagi", s[5] + .3, s[6] - .05)
     F.ftag("&#10024;", "BINGKAI EMAS CANTIK", s[6] + .1, s[7] - .05, 40, 1180)
-    kin("bingkai emas nampak mahal", s[6] + .2, s[7] - .05)
     F.chips([("&#128682;", "MASUK", "#22B565"), ("&#128694;", "KELUAR", "#2347FF")], s[7] + .1, s[8] - .05, top=1120, gap=.3)
-    kin("ingat baca setiap kali", s[7] + .2, s[8] - .05)
     F.checklist("SATU BINGKAI", [("Doa masuk rumah", s[8] + .2), ("Doa keluar rumah", s[8] + .7), ("Penyangkut kunci", s[8] + 1.2)],
                 s[8] + .05, s[9] + 1.0, top=330)
-    kin("sesuai tepi pintu", s[9] + .1, s[10] - .05)
     end_card("assets/img/doa.jpg", "BINGKAI DOA", "Masuk &amp; keluar rumah &middot; penyangkut kunci", "&#10003; PASANG GUNA DOUBLE TAPE",
              "WAJIB ADA<br>TEPI PINTU!")
     for p in (s[1] + .1, s[5] + .1, s[9] + .1):
         F.punch(p, 1.2, 1.1)
 
 if V == 3:
-    # ------------------------------------------------------------ SUDUT DEKOR AESTHETIC
-    s = build([("1207_002712", 0.5, 2.4, (1.0, 1.12)),      # vase + candle + diffuser, warm
-         ("1207_002643", 0.5, 2.0, (1.0, 1.1)),       # dark, candle glow
-         ("1207_002703", 1.0, 2.1, (1.0, 1.1)),       # set on the wooden tray
-         ("1207_002311", 0.3, 2.0, (1.0, 1.08)),      # candle close-up
-         ("1207_002511", 2.5, 2.0, (1.0, 1.1)),       # tray on the console
-         ("1207_002254", 1.0, 2.0, (1.0, 1.1)),
-         ("1207_002620", 1.0, 2.0, (1.0, 1.12)),
-         ("1207_002600", 1.5, 2.0, (1.0, 1.1)),
-         ("1207_002343", 3.0, 2.1, (1.0, 1.1)),
-         ("1207_002220", 2.0, 2.0, (1.0, 1.12)),      # wide corner with orchid + wall art
-         ("1207_002703", 1.5, 5.0, (1.05, 1.2))])      # behind the end card
+    # ------------------------------------------------------------ SUDUT DEKOR AESTHETIC (only the bright, sharp, same-tone shots)
+    LIFT = dict(filt="brightness(1.22) contrast(1.06) saturate(1.05)")
+    BR = dict(filt="brightness(1.08) contrast(1.05)")
+    s = build([("1207_002712", 0.3, 2.4, (1.0, 1.1), BR),                       # vase + candle + diffuser (hook)
+         ("1207_002703", 0.4, 2.3, (1.0, 1.1), dict(fr=(1.35, 470, 1060, 540, 900), **BR)),   # candle
+         ("1207_002311", 0.1, 2.2, (1.0, 1.08), LIFT),                           # candle close-up
+         ("1207_002712", 1.4, 2.3, (1.0, 1.1), dict(fr=(1.3, 400, 800), **BR)),  # vase
+         ("1207_002511", 4.7, 2.3, (1.0, 1.1), LIFT),                            # tray on the console (no hand after 4.6 s)
+         ("1207_002703", 2.8, 2.3, (1.0, 1.1), dict(fr=(1.35, 700, 1000, 540, 900), **BR)),   # reed diffuser
+         ("1207_002254", 1.0, 2.2, (1.0, 1.1), LIFT),
+         ("1207_002311", 4.6, 2.2, (1.0, 1.08), LIFT),                           # wider, with flowers
+         ("1207_002712", 0.8, 2.2, (1.05, 1.15), dict(fr=(1.25, 540, 1000), **BR)),
+         ("1207_002703", 4.3, 2.2, (1.0, 1.1), BR),
+         ("1207_002703", 1.0, 5.0, (1.05, 1.18), BR)])                           # behind the end card
     P.flash(.05, "255,170,60", .7)
     F.wbox("SUDUT KOSONG JADI MACAM NI &#128525;", 0, s[1] - .05, top=150, size=52, sfx=None, instant=True)
-    F.chrome("AESTHETIC", .35, s[1] - .05, top=1080, size=150)
-    kin("vibe cafe dalam rumah sendiri", s[0] + .3, s[1] - .05)
-    P.dotring(560, 1030, 210, "&#128367;", "Lilin", s[1] + .1, s[2] - .05, lbl_dy=-320)
-    kin("cahaya lilin buat tenang", s[1] + .2, s[2] - .05)
+    F.chrome("AESTHETIC", .35, s[1] - .05, top=1150, size=150)
+    F.ring(300, 720, s[1] + .1, s[2] - .1, color="#FFB020", size=460, light="#FFE3A0")
+    F.ftag("&#128367;", "LILIN LED", s[1] + .25, s[2] - .05, 40, 1300)
     F.checklist("SUDUT DEKOR", [("Vas abstrak", s[2] + .2), ("Lilin", s[2] + .6), ("Reed diffuser", s[2] + 1.0),
                                 ("Ranting hiasan", s[2] + 1.4), ("Dulang kayu", s[2] + 1.8)], s[2] + .05, s[3] + .9, top=300)
-    kin("semua dalam satu sudut", s[2] + .2, s[3] - .05)
-    F.ftag("&#127807;", "WANGI DENGAN REED DIFFUSER", s[3] + .9, s[4] - .05, 20, 1180)
+    P.brackets(170, 380, 740, 900, "Vas abstrak", s[3] + 1.15, s[4] - .05)
     F.meter("Level cozy", '<span style="font-size:44px">&#128150;</span>', ["30%", "70%", "100%"], [s[4] + .1, s[4] + .8, s[4] + 1.4],
-            [(s[4] + .15, 30, "#FFD23F"), (s[4] + .85, 70, "#FF8A3D"), (s[4] + 1.45, 100, "#3DDC84")], s[4] + .05, s[5] - .05, top=1050)
-    kin("cozy level maksimum", s[4] + .2, s[5] - .05)
-    P.brackets(120, 560, 840, 900, "Vas abstrak", s[5] + .1, s[6] - .05)
-    kin("vas bentuk unik", s[5] + .2, s[6] - .05)
+            [(s[4] + .15, 30, "#FFD23F"), (s[4] + .85, 70, "#FF8A3D"), (s[4] + 1.45, 100, "#3DDC84")], s[4] + .05, s[5] - .05, top=1250)
+    F.ftag("&#127807;", "WANGI: REED DIFFUSER", s[5] + .1, s[6] - .05, 40, 1300)
     F.wbox("SESUAI MEJA KONSOL &#10024;", s[6] + .1, s[7] - .05, top=200, size=60)
-    kin("letak tepi tangga pun cantik", s[6] + .2, s[7] - .05)
-    F.chips([("&#127769;", "MALAM", "#2347FF"), ("&#128367;", "LILIN", "#FF8A3D")], s[7] + .1, s[8] - .05, top=1120, gap=.3)
-    kin("malam malam lagi feeling", s[7] + .2, s[8] - .05)
-    F.ftag("&#127800;", "PADAN DENGAN BUNGA", s[8] + .1, s[9] - .05, 40, 1180)
-    kin("tambah bunga lagi lawa", s[8] + .2, s[9] - .05)
-    F.chrome("SIAP!", s[9] + .1, s[10] - .05, top=1080, size=220, tone="green")
+    F.ftag("&#127800;", "PADAN DENGAN BUNGA", s[7] + .1, s[8] - .05, 40, 1300)
+    F.chips([("&#127769;", "MALAM", "#2347FF"), ("&#128367;", "LILIN", "#FF8A3D")], s[8] + .1, s[9] - .05, top=1300, gap=.3)
+    F.chrome("SIAP!", s[9] + .1, s[10] - .05, top=1150, size=220, tone="green")
     end_card("assets/img/dekor.jpg", "SUDUT DEKOR", "Vas &middot; lilin &middot; reed diffuser", "&#10003; RUMAH NAMPAK AESTHETIC",
              "NAK SUDUT<br>MACAM NI?")
     for p in (s[1] + .1, s[4] + .1, s[9] + .1):
@@ -214,6 +201,6 @@ assert abs(E.t - TOTAL) < .05, E.t
 F.finish(os.path.join(ROOT, f"v{V}"), TOTAL, write_project)
 p = os.path.join(ROOT, f"v{V}", "edit-plan.json")
 plan = json.load(open(p))
-plan["music_file"] = f"assets/music/ambient_v{V}.wav"
-plan["music"] = [(0, .9), (TOTAL - 1.0, .9), (TOTAL, 0)]
+plan.pop("music_file", None)
+plan["music"] = []
 json.dump(plan, open(p, "w"), indent=1)

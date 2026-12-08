@@ -1,13 +1,13 @@
 # Caption siap salin: barang rumah (3 video)
 Tag produk **beg kuning** masa upload. Sebut follow @khalidkacak.
 
-## Video 1: Cermin kaligrafi (`RUMAH_Kaligrafi_1080x1920.mp4`)
+## Video 1: Lampu dinding emas (`RUMAH_LampuEmas_1080x1920.mp4`)
 ```
-POV: dinding kosong terus jadi macam hotel ✨
-Cermin kaligrafi emas + lampu dinding, siang malam nampak mewah 👑
-Tak perlu renovate pun!
+POV: lepas pasang lampu ni ✨ dinding terus nampak mewah
+💡 Lampu dinding kemasan emas, design kon klasik
+🌙 Cahaya warm, malam lagi cantik
 Tekan BEG KUNING 🛒 | Follow @khalidkacak untuk idea rumah 🏠
-#dekorasirumah #hiasandinding #kaligrafi #homedecor #rumahaesthetic #tiktokshopmalaysia #racuntiktok #fyp
+#lampudinding #walllamp #dekorasirumah #homedecor #rumahaesthetic #tiktokshopmalaysia #racuntiktok #fyp
 ```
 
 ## Video 2: Bingkai doa + penyangkut kunci (`RUMAH_DoaKunci_1080x1920.mp4`)
