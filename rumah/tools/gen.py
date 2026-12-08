@@ -201,6 +201,6 @@ assert abs(E.t - TOTAL) < .05, E.t
 F.finish(os.path.join(ROOT, f"v{V}"), TOTAL, write_project)
 p = os.path.join(ROOT, f"v{V}", "edit-plan.json")
 plan = json.load(open(p))
-plan.pop("music_file", None)
+plan["music_file"] = f"assets/music/ambient_v{V}.wav"   # input only; level 0 + NOMUSIC=1 -> no music in the mix
 plan["music"] = []
 json.dump(plan, open(p, "w"), indent=1)
