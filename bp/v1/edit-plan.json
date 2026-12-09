@@ -57,9 +57,9 @@
    "src_out": 20.0,
    "out": 38.15,
    "dur": 2.625,
-   "clip": "c111546",
-   "audio": "assets/a_c111546.wav",
-   "video": "assets/footage/c111546.mp4",
+   "clip": "c546fast",
+   "audio": "assets/a_c546fast.wav",
+   "video": "assets/footage/c546fast.mp4",
    "gain": 0.35
   }
  ],
@@ -158,7 +158,7 @@
    "id": "s10",
    "start": 38.15,
    "dur": 2.625,
-   "src": "assets/footage/c111546.mp4",
+   "src": "assets/footage/c546fast.mp4",
    "ms": 17.375,
    "kind": "video",
    "cls": "",

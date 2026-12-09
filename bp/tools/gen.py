@@ -81,7 +81,7 @@ def seg(name, clip, a, b, sync=True, cap=True, gain=None):
 
 def fast(name, clip, a, b, gain=.3):
     """Sped-up stretch (a, b = ORIGINAL source seconds), footage + footsteps at x8; no captions, slow push."""
-    s = seg(name, clip, round(a / X, 3), round(b / X, 3), cap=False, gain=gain)
+    s = seg(name, {A: AF, S: SF}[clip], round(a / X, 3), round(b / X, 3), cap=False, gain=gain)
     F.no_reframe.add(name)
     return s
 
