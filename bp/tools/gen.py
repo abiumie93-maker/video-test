@@ -23,7 +23,7 @@ A, S, B, AF, SF = "c111125", "c111546", "c111834", "c125fast", "c546fast"
 X = 8
 HANDLE = "@khalidkacak"
 FT = lambda c: f"assets/footage/{c}.mp4"
-F.cap_fix.update({"relax": "RELAX", "MA": "MA", "135/84": "135/84", "164/92": "164/92", "Dr.Beat": "DR.BEAT"})
+F.cap_fix.update({"tes": "test", "relax": "RELAX", "MA": "MA", "135/84": "135/84", "164/92": "164/92", "Dr.Beat": "DR.BEAT"})
 PROD = ("assets/img/drbeat.jpg", "DR.BEAT", "Blood Pressure Monitor", "&#10003; COMBO + SINOCARE GA-3")
 
 E.css.append("""
@@ -158,9 +158,9 @@ if V == 1:
     q = seg("q", A, 5.25, 12.98)        # Korang perasan tak, kenapa setiap kali korang datang klinik ataupun hospital ... cek tekanan darah
     n = seg("n", A, 13.09, 20.24)       # Nurse ataupun MA akan pesan, "Cik duduk dulu ya, lagi 5 minit atau 10 minit kita cek"
     k = seg("k", A, 24.75, 25.45)       # Kenapa?
-    j = seg("j", A, 25.52, 31.14)       # Jom, hari ni saya nak tes terus, depan korang sendiri, saya nak tes.
-    t = seg("t", A, 31.40, 48.35, sync=False)   # ... bacaan masa duduk, naik turun tangga 10 kali, terus cek, tengok perbezaan. Let's go!
-    cover(t, [(34.6, 37.25, A, 150.0), (38.7, 41.4, SF, 15.25)])
+    j = seg("j", A, 25.52, 27.97)       # Jom, hari ni saya nak test terus.  (repeats "depan korang sendiri, saya nak test. Hari ni saya sendiri nak test tekanan, tekanan," 28.0-35.0 cut)
+    t = seg("t", A, 35.04, 48.35, sync=False)   # bacaan tekanan darah saya ketika saya duduk, naik turun tangga 10 kali, terus cek, tengok perbezaan. Let's go!
+    cover(t, [(35.04, 37.25, A, 150.0), (38.7, 41.4, SF, 15.25)])
     z = fast("z", S, 139.0, 160.0, gain=.35)    # teaser: one lap of the stairs at x8
     TOTAL = tail("NAK CEK SENDIRI<br>DI RUMAH?", "FOLLOW UNTUK PART 2 &amp; 3")
 
@@ -174,10 +174,10 @@ if V == 1:
     P.bigc("5-10", "MINIT REHAT DULU", w(n, "lima"), end(n) - .05, top=330, size=250)
     P.flash(k["out"] - .02, "229,30,40", .5)
     F.chrome("KENAPA?", k["out"], end(k) + .9, top=1040, size=220, tone="hot")
-    F.wbox("JOM TES DEPAN KORANG &#129514;", w(j, "Jom"), end(j) - .05, top=200, size=58)
-    F.ftag("&#128064;", "DEPAN KORANG SENDIRI", w(j, "depan", 28.5), end(j) - .05, 40, 1180)
+    F.wbox("JOM TEST TERUS! &#129514;", w(j, "Jom"), end(j) - .05, top=200, size=60)
+    F.ftag("&#129657;", "TEST TEKANAN DARAH", w(j, "hari"), end(j) - .05, 40, 1180)
     F.checklist("EKSPERIMEN HARI NI", [("1. Cek masa duduk (relax)", w(t, "duduk")), ("2. Naik turun tangga 10x", w(t, "naik")),
-                                       ("3. Terus cek semula", w(t, "datang"))], w(t, "Hari") , w(t, "perbezaan") - .1, top=300)
+                                       ("3. Terus cek semula", w(t, "datang"))], t["out"] + .1, w(t, "perbezaan") - .1, top=300)
     F.ftag("&#129681;", "BACAAN MASA DUDUK", w(t, "bacaan"), w(t, "dan", 37.4) - .05, 40, 1180)
     F.chrome("10 KALI", w(t, "sebanyak"), w(t, "lepas", 41.4) - .05, top=1040, size=200)
     F.chips([("RELAX", "duduk", "#22B565"), ("VS", "", "#111"), ("BERJALAN", "lepas tangga", "#E5383B")], w(t, "sewaktu"), w(t, "Let's") - .05, top=1150, gap=.45)
