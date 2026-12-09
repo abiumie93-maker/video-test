@@ -27,3 +27,7 @@ Baris suara (detik sumber) - lihat `tools/gen.py`. Ringkas:
 - Part 3: c111834 1:10.3-1:20.9, c111125 2:55.9-3:00.8 (135/84), kad VS, c111834 1:21.1-1:42.4, 1:49.2-1:56.7, 1:57.2-2:11.1, 2:11.1-2:16.2, 2:20.0-2:25.6.
 
 `tools/words.tsv` = masa perkataan (whisper medium per segmen); `tools/mktranscript.py` -> `transcript.json` dengan pembetulan.
+
+## Caption & cover
+- `CAPTIONS.md`: caption TikTok / IG / Facebook / YouTube untuk setiap part.
+- `covers/BP_PartN_Cover.jpg` (1080x1920): jana semula dengan `bash tools/covers.sh` (frame sumber + `tools/covers.cjs`).
