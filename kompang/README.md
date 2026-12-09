@@ -23,7 +23,7 @@ Kedua-dua majlis guna **set lagu yang sama** (pembukaan "Don't You Want Me", law
 | 3 | Persembahan Khas Pengantin | 2:16-4:18 | 2:45-4:46 |
 | 4 | Meriahkan Majlis | 4:21-5:51 | 4:52-6:28 |
 | 5 | Marry You Versi Kompang | 6:36.5-7:25 | 7:05-7:58 |
-| 6 | Lagu Untuk Pengantin (Perempuan) | 7:54.5-8:49 | 8:30-9:26 |
+| 6 | Lagu Untuk Pengantin | 7:54.5-8:49 | 8:30-9:26 |
 | 7 | Lagu Cinta Versi Kompang | 8:50-10:10 | 9:27-10:58 |
 | 8 | Lagu Khas Untuk Pengantin Lelaki | 11:10-12:33 | 12:00-13:24 |
 | 9 | Meriah Sampai Habis | 12:38-14:02 | 13:28-14:53 |
