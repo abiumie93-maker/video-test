@@ -23,7 +23,7 @@ A, S, B, AF, SF = "c111125", "c111546", "c111834", "c125fast", "c546fast"
 X = 8
 HANDLE = "@khalidkacak"
 FT = lambda c: f"assets/footage/{c}.mp4"
-F.cap_fix.update({"tes": "test", "relax": "RELAX", "MA": "MA", "135/84": "135/84", "164/92": "164/92", "Dr.Beat": "DR.BEAT"})
+F.cap_fix.update({"tes": "test", "cek": "check", "relax": "RELAX", "MA": "MA", "135/84": "135/84", "164/92": "164/92", "Dr.Beat": "DR.BEAT"})
 PROD = ("assets/img/drbeat.jpg", "DR.BEAT", "Blood Pressure Monitor", "&#10003; COMBO + SINOCARE GA-3")
 
 E.css.append("""
@@ -162,13 +162,13 @@ if V == 1:
     t = seg("t", A, 35.04, 48.35, sync=False)   # bacaan tekanan darah saya ketika saya duduk, naik turun tangga 10 kali, terus cek, tengok perbezaan. Let's go!
     cover(t, [(35.04, 37.25, A, 150.0), (38.7, 41.4, SF, 15.25)])
     z = fast("z", S, 139.0, 160.0, gain=.35)    # teaser: one lap of the stairs at x8
-    TOTAL = tail("NAK CEK SENDIRI<br>DI RUMAH?", "FOLLOW UNTUK PART 2 &amp; 3")
+    TOTAL = tail("NAK CHECK SENDIRI<br>DI RUMAH?", "FOLLOW UNTUK PART 2 &amp; 3")
 
     part_badge(1, w(n, "Nurse") - .05)
     F.wbox("Kenapa kena <b>REHAT 5-10 MINIT</b>", 0, end(q) - .05, top=190, size=52, sfx=None, instant=True)
-    F.wbox("sebelum cek tekanan darah? &#129300;", 0, end(q) - .05, top=280, size=52, sfx=None, instant=True)
+    F.wbox("sebelum check tekanan darah? &#129300;", 0, end(q) - .05, top=280, size=52, sfx=None, instant=True)
     F.ftag("&#127973;", "KLINIK / HOSPITAL", w(q, "klinik"), w(q, "cek") - .05, 40, 1180)
-    F.ftag("&#129657;", "CEK TEKANAN DARAH", w(q, "cek"), end(q) - .05, 40, 1180, cls="good")
+    F.ftag("&#129657;", "CHECK TEKANAN DARAH", w(q, "cek"), end(q) - .05, 40, 1180, cls="good")
     F.wbox("&#8220;Cik, duduk dulu ya&#8230;&#8221;", w(n, "Cik"), end(n) - .05, top=200, size=60, cls="yel")
     F.ftag("&#129489;&#8205;&#9877;&#65039;", "NURSE / MA PESAN", w(n, "Nurse"), w(n, "Cik") - .05, 40, 1180)
     P.bigc("5-10", "MINIT REHAT DULU", w(n, "lima"), end(n) - .05, top=330, size=250)
@@ -176,8 +176,8 @@ if V == 1:
     F.chrome("KENAPA?", k["out"], end(k) + .9, top=1040, size=220, tone="hot")
     F.wbox("JOM TEST TERUS! &#129514;", w(j, "Jom"), end(j) - .05, top=200, size=60)
     F.ftag("&#129657;", "TEST TEKANAN DARAH", w(j, "hari"), end(j) - .05, 40, 1180)
-    F.checklist("EKSPERIMEN HARI NI", [("1. Cek masa duduk (relax)", w(t, "duduk")), ("2. Naik turun tangga 10x", w(t, "naik")),
-                                       ("3. Terus cek semula", w(t, "datang"))], t["out"] + .1, w(t, "perbezaan") - .1, top=300)
+    F.checklist("EKSPERIMEN HARI NI", [("1. Check masa duduk (relax)", w(t, "duduk")), ("2. Naik turun tangga 10x", w(t, "naik")),
+                                       ("3. Terus check semula", w(t, "datang"))], t["out"] + .1, w(t, "perbezaan") - .1, top=300)
     F.ftag("&#129681;", "BACAAN MASA DUDUK", w(t, "bacaan"), w(t, "dan", 37.4) - .05, 40, 1180)
     F.chrome("10 KALI", w(t, "sebanyak"), w(t, "lepas", 41.4) - .05, top=1040, size=200)
     F.chips([("RELAX", "duduk", "#22B565"), ("VS", "", "#111"), ("BERJALAN", "lepas tangga", "#E5383B")], w(t, "sewaktu"), w(t, "Let's") - .05, top=1150, gap=.45)
@@ -199,17 +199,20 @@ if V == 2:
     F.no_reframe.add("h")
     c = fast("c", A, 48.8, 100.0, gain=.25)        # sits down, cuff on, measuring (x8)
     r = seg("r", A, 175.90, 184.25)                # Okay, bacaan saya sekarang ini 135/84. Jom kita jalan-jalan, lepas itu kita cek semula.
-    counts = [(28.48, 29.36), (47.40, 48.26), (67.38, 68.19), (87.46, 88.29), (108.24, 109.24), (128.50, 129.13),
-              (152.21, 152.94), (175.13, 175.86), (199.55, 201.34), (228.39, 238.95)]
+    # (src in, src out, src second of the spoken count). After 6, 7 and 9 the talk is kept (user: don't cut the "tekan like" bits):
+    # 6 "korang tak like video ni, siap korang!"  7 "dah like dulu? like sekarang!"  9 "guys satu lagi. Tolong like ... khas untuk korang. Tolong like."
+    counts = [(28.48, 29.36, 28.57), (47.40, 48.26, 47.66), (67.38, 68.19, 67.50), (87.46, 88.29, 87.51), (108.24, 109.24, 108.35),
+              (128.40, 132.79, 128.47), (152.15, 155.44, 152.25), (175.13, 175.86, 175.17), (199.55, 207.03, 199.65), (228.39, 238.95, 228.64)]
+    TALK = {5, 6, 8, 9}
     st, prev, fs, cs = E.t, 3.0, [], []
-    for i, (a, b) in enumerate(counts):
+    for i, (a, b, _) in enumerate(counts):
         fs.append(fast(f"f{i}", S, prev, a, gain=.3))
-        cs.append(seg(f"n{i}", S, a, b, cap=i >= 8))
+        cs.append(seg(f"n{i}", S, a, b, cap=i in TALK))
         F.no_reframe.add(f"n{i}")
         prev = b
     ten = cs[9]
     g = seg("g", B, 14.93, 17.19)                  # Korang rasa berapa tekanan darah saya?
-    TOTAL = tail("NAK CEK SENDIRI<br>DI RUMAH?", "FOLLOW UNTUK PART 3")
+    TOTAL = tail("NAK CHECK SENDIRI<br>DI RUMAH?", "FOLLOW UNTUK PART 3")
 
     part_badge(2, end(h) - .05)
     F.chrome("NAIK TURUN<br>TANGGA 10X", .1, end(h) - .05, top=900, size=148, tone="hot")
@@ -258,15 +261,17 @@ if V == 2:
             F.wbox(NOTE[0], f_["out"] + .3, end(f_) - .05, top=1560, size=54, sfx=None)
         else:
             F.wbox(NOTE[i], f_["out"] + .25, end(f_) - .05, top=1560, size=54, sfx=None, cls="yel" if i in (4, 7, 8) else "")
-        cw = c_["out"] if i < 8 else w(c_, WORD[i].capitalize())
-        ce = end(c_) - .03 if i < 9 else w(c_, "ibarat") + .9
+        cw = E.o(counts[i][2], c_["name"])
+        ce = end(c_) - .03 if i not in TALK else (w(c_, "ibarat") + .9 if i == 9 else min(cw + 1.1, end(c_) - .03))
+        if i in (5, 6, 8):
+            F.ftag("&#10084;&#65039;", "TEKAN LIKE", w(c_, "like"), end(c_) - .05, 40, 1180, cls="bad")
         P.bigc(f"{i + 1}", WORD[i], cw - .03, ce, top=650, size=330)
         E.add(f'tl.to("#d{i}", {{backgroundColor:"#3DDC84", borderColor:"#3DDC84", scale:1.25, duration:.15}}, {r3(cw)});'
               f' tl.to("#d{i}", {{scale:1, duration:.2}}, {r3(cw + .2)});')
         E.zoom.append((r3(c_["out"]), "set", 1.0, 0))
         F.punch(cw + .02, 1.2, 1.06)
     F.chrome("10 TINGKAT!", w(ten, "naik"), w(ten, "Jom") - .05, top=1040, size=170, tone="hot")
-    F.wbox("TERUS CEK &#10140; TAK REHAT", w(ten, "Jom"), end(ten) - .05, top=200, size=56, cls="red")
+    F.wbox("TERUS CHECK &#10140; TAK REHAT", w(ten, "Jom"), end(ten) - .05, top=200, size=56, cls="red")
     F.ftag("&#9201;", "0 MINIT REHAT", w(ten, "terus"), end(ten) - .05, 40, 1180, cls="bad")
     F.wbox("PART 3: KEPUTUSAN &#128064;", g["out"], end(g) - .05, top=200, size=60, cls="yel")
     F.chrome("1??/??", g["out"] + .1, end(g) + .6, top=900, size=200, tone="hot")
@@ -291,14 +296,14 @@ if V == 3:
     km = seg("km", B, 140.00, 144.23)   # ada soalan, tanya dekat bahagian komen
     ap = seg("ap", B, 144.23, 145.58)   # Approved!
     t0 = E.t
-    E.hold(3.4)
+    E.hold(3.8)
     TOTAL = round(E.t, 3)
-    E.shot(t0, 3.4, FT(B), 124.4)
+    E.shot(t0, 3.8, FT(B), 124.4)
     F.cap_fix.update({"dia": "dia"})
 
     part_badge(3, w(rv, "nampak") - .05)
     F.wbox("LEPAS NAIK TURUN TANGGA 10X &#127939;", 0, w(rv, "164") - .05, top=190, size=48, sfx=None, instant=True)
-    F.wbox("terus cek tekanan darah&#8230;", 0, w(rv, "164") - .05, top=275, size=48, sfx=None, instant=True)
+    F.wbox("terus check tekanan darah&#8230;", 0, w(rv, "164") - .05, top=275, size=48, sfx=None, instant=True)
     P.flash(w(rv, "164") - .04)
     F.icard("assets/img/bp_164.jpg", w(rv, "164"), w(rv, "selepas") + .4, top=300, size=620)
     F.chrome("164/92", w(rv, "164") + .1, end(rv) - .05, top=1000, size=200, tone="hot")
@@ -311,8 +316,8 @@ if V == 3:
     F.wbox("JADI, LEPAS NI INGAT &#9757;&#65039;", w(x1, "Jadi"), w(x1, "sampai") - .05, top=200, size=56, cls="yel")
     F.ftag("&#127973;", "SAMPAI KLINIK / HOSPITAL", w(x1, "sampai"), w(x1, "relax") - .05, 30, 1180)
     P.bigc("5-10", "MINIT RELAX DULU", w(x1, "relax"), w(x1, "barulah") - .05, top=330, size=250)
-    F.ftag("&#10003;", "BARULAH CEK", w(x1, "barulah"), end(x1) - .05, 40, 1180, cls="good")
-    F.ftag("&#10007;", "TERUS CEK LEPAS BERJALAN", w(x2, "kalau"), w(x2, "dapat") - .05, 20, 1180, cls="bad")
+    F.ftag("&#10003;", "BARULAH CHECK", w(x1, "barulah"), end(x1) - .05, 40, 1180, cls="good")
+    F.ftag("&#10007;", "TERUS CHECK LEPAS BERJALAN", w(x2, "kalau"), w(x2, "dapat") - .05, 20, 1180, cls="bad")
     F.icard("assets/img/bp_164.jpg", w(x2, "macam"), w(x2, "risau") - .05, top=300, size=560)
     F.wbox("&#8220;Aku ada darah tinggi ke?&#8221; &#128560;", w(x2, "risau"), w(x2, "sedangkan") - .05, top=200, size=56, cls="red")
     F.chrome("BARU JE<br>BERJALAN!", w(x2, "sedangkan"), end(x2) - .05, top=1020, size=140)
@@ -324,10 +329,13 @@ if V == 3:
     F.ftag("&#129656;", "GLUCOMETER (GULA)", w(pr, "glucometer"), w(pr, "BP") - .05, 30, 1180)
     F.ftag("&#129657;", "BP SET (TEKANAN DARAH)", w(pr, "BP"), w(pr, "dapatkan") - .05, 30, 1180)
     F.chrome("LAGI JIMAT", w(pr, "jimat") - .3, end(pr) - .05, top=1000, size=170, tone="green")
-    F.pcard(*PROD, w(sp, "percayakan"), TOTAL - .45, top=700)
+    # ending kept tidy: talk = one top label + the beg kuning button (stays on to the end); end card from "Approved" (no caption under it)
+    F.wbox("NAK SUPPORT? &#128591;", w(sp, "percayakan"), end(sp) - .05, top=200, size=58, cls="yel")
     F.cta(w(sp, "daripada"), TOTAL - .45)
     F.wbox("ADA SOALAN? KOMEN &#128071;", w(km, "soalan"), end(km) - .05, top=200, size=58, cls="yel")
+    F.no_caption.add("ap")
     end_card(ap["out"], TOTAL, "APPROVED &#128077;", "FOLLOW UNTUK TIPS KESIHATAN", prod=False)
+    F.pcard(*PROD, ap["out"] + .45, TOTAL - .45, top=700)
     for word in [(rv, "164"), (bf, "135"), (x1, "relax"), (x2, "risau"), (fm, "send"), (pr, "jimat"), (sp, "daripada")]:
         F.punch(w(*word))
 
