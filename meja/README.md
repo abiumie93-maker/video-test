@@ -18,3 +18,4 @@ Format: `pika/tools/fastcut.py` + `tools/pbfx.py` (sama macam `rumah/`). `python
 
 Tak guna: 152834, 153009, 153031 (sama dengan shot lain). Teks tidak diletak atas kulit Al-Quran.
 Ciri disimpulkan dari footage sahaja (tiada kotak/spec): laras sudut, penahan buku (jalur hitam), lubang cawan, kaki lipat, corak kayu.
+- Cover: `covers/MEJA_Cover.jpg` (1080x1920), jana semula dengan `bash tools/covers.sh` (`tools/covers.cjs`).
