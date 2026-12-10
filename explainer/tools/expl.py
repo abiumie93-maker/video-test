@@ -57,14 +57,34 @@ CSS = """
              align-items:center; justify-content:center; font-family:Montserrat; font-weight:800; font-size:56px; line-height:1; }
   .fpill b { font-family:Montserrat; font-weight:800; font-size:44px; color:#fff; letter-spacing:-.01em; }
   #dim { position:absolute; inset:0; background:rgba(0,0,0,.42); opacity:0; z-index:25; }
+  .shop { position:absolute; left:0; right:0; margin:0 auto; width:900px; top:880px; z-index:33; opacity:0; display:flex; align-items:center;
+          gap:30px; padding:24px; border-radius:40px; background:rgba(255,255,255,.9); box-shadow:0 30px 70px rgba(0,0,0,.45); }
+  .shop .im { width:250px; height:250px; border-radius:28px; overflow:hidden; flex:none; background:#fff; }
+  .shop .im img { width:100%; height:100%; object-fit:cover; }
+  .shop .nm { font-family:Montserrat; font-weight:800; font-size:66px; letter-spacing:-.02em; color:#15161c; line-height:1; }
+  .shop .nm i { font-family:'Playfair Display'; font-style:italic; font-weight:500; color:#9b2fae; }
+  .shop .sb { font-family:Montserrat; font-weight:600; font-size:32px; color:#4a4d57; margin-top:10px; line-height:1.2; }
+  .shop .ch { display:inline-block; margin-top:16px; padding:8px 20px; border-radius:999px; background:#F7C948; color:#1a1406;
+              font-family:Montserrat; font-weight:800; font-size:28px; }
+  .bagb { position:absolute; left:0; right:0; margin:0 auto; width:fit-content; top:1250px; z-index:33; opacity:0; display:flex; align-items:center;
+          gap:22px; padding:16px 44px 18px 18px; border-radius:999px; background:#FFC928; box-shadow:0 0 40px rgba(255,201,40,.6), 0 16px 36px rgba(0,0,0,.45); }
+  .bagb .bag { width:96px; height:96px; border-radius:50%; background:#fff; display:flex; align-items:center; justify-content:center; }
+  .bagb .t { font-family:Montserrat; font-weight:900; font-size:56px; color:#111; letter-spacing:-.01em; }
+  .bagar { position:absolute; left:0; right:0; top:1400px; text-align:center; font-family:Montserrat; font-weight:900; font-size:100px;
+           color:#FFC928; opacity:0; z-index:33; text-shadow:0 4px 14px rgba(0,0,0,.6); }
 """
 
 
+BAG_SVG = ('<svg width="58" height="56" viewBox="0 0 74 70"><path d="M6 22 H68 L60 64 H14 Z" fill="#1a1406"/>'
+           '<path d="M22 24 C 22 2, 52 2, 52 24" fill="none" stroke="#1a1406" stroke-width="7"/></svg>')
+
+
 class Expl:
-    def __init__(self, E, words, talk, text_top=1000):
+    def __init__(self, E, words, talk, text_top=1000, root=None):
         """text_top: top of key lines/sections (chest, below the chin); captions sit 130px lower."""
         self.E, self.WORDS, self.talk = E, words, talk
         self.top = text_top
+        self.root = root or ROOT
         self.HTML, self.A = E.html, E.js.append
         self.quiet = []         # windows without captions (titles / sections / end)
         self.cap_fix = {}
@@ -189,10 +209,10 @@ class Expl:
 
     def make_cutouts(self):
         for clip, a, b in self.cut_req:
-            out = os.path.join(ROOT, "assets", "footage", f"{clip}_cut_{a:g}.webm")
+            out = os.path.join(self.root, "assets", "footage", f"{clip}_cut_{a:g}.webm")
             if not os.path.exists(out):
                 subprocess.run([sys.executable, os.path.join(HERE, "cutout.py"), f"assets/footage/{clip}.mp4", str(a), str(b)],
-                               cwd=ROOT, check=True, stderr=subprocess.DEVNULL)
+                               cwd=self.root, check=True, stderr=subprocess.DEVNULL)
 
     # ------------------------------------------------------------ end: comment + follow
     def follow(self, t0, t1, handle="@khalidkacak", lines=None, bg=None):
@@ -215,6 +235,26 @@ class Expl:
         self.quiet.append((r3(t0 - .05), r3(t1)))
         self.E.fx("pop", tp, .4)
         self.E.fx("click-soft", tp + .5, .5)
+
+    def shop(self, img, name_html, sub, chip, t0, t1):
+        """Beg kuning promo: product card (white) + pulsing TEKAN BEG KUNING + bouncing arrow, over a dimmed frame."""
+        i = self.uid("sh")
+        self.HTML.append(f'''      <div id="{i}" class="shop"><div class="im"><img src="{img}"/></div>
+        <div><div class="nm">{name_html}</div><div class="sb">{sub}</div><div class="ch">{chip}</div></div></div>
+      <div id="{i}b" class="bagb"><div class="bag">{BAG_SVG}</div><div class="t">TEKAN BEG KUNING</div></div>
+      <div id="{i}a" class="bagar">&#8595;</div>''')
+        self.A(f'tl.to("#dim", {{opacity:1, duration:.3}}, {r3(t0 - .1)});')
+        self.A(f'tl.fromTo("#{i}", {{opacity:0, y:70, scale:.9}}, {{opacity:1, y:0, scale:1, duration:.45, ease:"expo.out"}}, {r3(t0)});')
+        tb = t0 + .45
+        reps = max(int((t1 - tb - .5) / .32) - 1, 1)
+        self.A(f'tl.fromTo("#{i}b", {{opacity:0, scale:.6}}, {{opacity:1, scale:1, duration:.35, ease:"back.out(2)"}}, {r3(tb)});')
+        self.A(f'tl.to("#{i}b", {{scale:1.06, duration:.32, yoyo:true, repeat:{reps}, ease:"sine.inOut"}}, {r3(tb + .45)});')
+        self.A(f'tl.set("#{i}a", {{opacity:1}}, {r3(tb + .3)}); tl.fromTo("#{i}a", {{y:-18}}, {{y:18, duration:.3, yoyo:true, repeat:{reps}, ease:"sine.inOut"}}, {r3(tb + .3)});')
+        self.A(f'tl.to("#{i}, #{i}b, #{i}a", {{opacity:0, duration:.25}}, {r3(t1 - .25)});')
+        self.quiet.append((r3(t0 - .05), r3(t1)))
+        self.E.fx("notification", t0 + .1, .35)
+        self.E.fx("impact-bass-1", tb + .05, .35)
+        self.E.fx("click-soft", tb + .5, .55)
 
     def fade_out(self, total):
         self.HTML.append('      <div id="fade" style="position:absolute;inset:0;background:#000;opacity:0;z-index:60"></div>')
