@@ -120,9 +120,26 @@ merah `#E5383B`, teks gelap `#12131A`, kanvas `#F3F3F0`.
 
 ---
 
-## Format "affiliate fast-cut" (klip contoh phone cooler, 2026-12-03) — **DEFAULT untuk video baru**
-Pengguna lulus 2026-12-03: "Mantap.. Teruskan konsep macam ni utk video lepas ni". Guna format ini untuk video
-seterusnya kecuali pengguna sebut Versi 1 / Versi 2 / konsep TikTok Shop, atau video kenangan (tiada CTA).
+## Format "EXPLAINER" (klip rujukan rupiah/IHSG, 2026-12-10) — **DEFAULT untuk SEMUA video baru**
+Pengguna: "Lepas ni follow step up dan konsep video ni.. Tapi kekalkan follow @khalidkacak utk akhir video".
+Rujukan: `explainer/` (README, demo `explainer/tools/gen.py` atas footage EPFR). Salin `explainer/tools/` (gen.py, expl.py,
+cutout.py, common.py, mix.py) untuk video baru. Setup setiap sesi: `pip install mediapipe && apt-get install -y libegl1 libgles2`.
+- **Struktur:** hook = ayat paling kuat/mengejutkan dulu (tajuk campur serif+sans) → light leak → isi, dipecah jadi seksyen
+  bernombor **1) 2) 3)** (skrin blur + nombor serif + baris italic merah/emas) → rumusan → "komen kat bawah" →
+  **penutup FOLLOW @khalidkacak** (wajib, setiap video).
+- **Talking head sepanjang video**, semua jeda/gagap/ulang dibuang (jump cut rapat), re-frame 1.0/1.07/1.03/1.1 pada setiap cut,
+  punch kecil 1.13 pada ayat penting.
+- **B-roll DI BELAKANG orang** (bukan penuh skrin): gambar/video di bahagian atas frame, pudar ke bawah, orang dipotong
+  (cutout) dan berdiri di depan; screenshot/gambar bukti = kad putih bergaris hijau di atas kepala. Tukar b-roll ikut topik.
+- **Sari kata kecil** 1–3 perkataan (Montserrat 700, 54px, putih) di paras dada, bukan atas muka. **Ayat penting** = tipografi
+  campur Playfair Display italic + Montserrat 800, kata kunci emas `#F7C948` / merah `#E5484D`, masuk perkataan demi perkataan.
+- Bunyi: muzik CC0 perlahan (~0.10) bawah suara + whoosh lembut pada seksyen/leak, pop+click pada follow.
+  **Beg kuning/TikTok Shop:** masih NOMUSIC, dan tambah kad produk + "TEKAN BEG KUNING" SEBELUM penutup follow.
+- Cover photo tetap wajib (lihat aliran kerja langkah 6).
+
+## Format "affiliate fast-cut" (klip contoh phone cooler, 2026-12-03) — format lama, guna bila pengguna minta
+Pengguna lulus 2026-12-03 ("Mantap.. Teruskan konsep macam ni"), tapi sejak 2026-12-10 default = format EXPLAINER di atas.
+Guna fast-cut hanya bila pengguna minta "fast-cut" / konsep phone cooler.
 Salin `pika/tools/gen.py` dan sesuaikan (segmen suara, hook, label, tag, gambar produk, CTA).
 Rujukan: `pika/` (`pika/tools/gen.py`, berdiri sendiri, guna `common.py`). Untuk video beg kuning ringkas (~20-25 s):
 sari kata SATU perkataan (Montserrat 900 putih, y≈1440), re-frame keras setiap ~1.1 s + punch pada kata kunci,
