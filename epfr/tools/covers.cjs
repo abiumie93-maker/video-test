@@ -1,6 +1,6 @@
 // Cover photo (1080x1920 JPG) for the EPFR operation video, rendered in Chromium with the house fonts.
 //   bash tools/covers.sh   (or: node tools/covers.cjs <frames_dir> <out_dir>)
-// Key text sits in y 300..1600 so the profile grid (3:4 centre crop) still shows it; the face (y 600..1320) stays clear.
+// Key text sits in y 300..1600 (title block in the middle, y 800..1170; the selfie is lifted 500px so the face sits above it).
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -14,9 +14,9 @@ const css = `
 @font-face{font-family:Archivo;src:url(${font('archivo-black.woff2')})}
 @font-face{font-family:Montserrat;src:url(${font('montserrat.woff2')});font-weight:100 900}
 html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
-.bg{position:absolute;inset:0;background:url(${fr('bg.jpg')}) center/cover;filter:saturate(1.1) contrast(1.05) brightness(1.04)}
-.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.7) 0%,rgba(0,0,0,.35) 26%,rgba(0,0,0,0) 34%),
-       linear-gradient(0deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.5) 26%,rgba(0,0,0,0) 42%)}
+.bgb{position:absolute;inset:-40px;background:url(${fr('bg.jpg')}) center/cover;filter:blur(30px) brightness(.55)}
+.bg{position:absolute;left:0;top:-500px;width:1080px;height:1920px;background:url(${fr('bg.jpg')}) center/cover;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 98%);mask-image:linear-gradient(180deg,#000 80%,transparent 98%);filter:saturate(1.1) contrast(1.05) brightness(1.04)}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 36%,rgba(0,0,0,.55) 44%,rgba(0,0,0,.7) 60%,rgba(0,0,0,.8) 100%)}
 .c{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;text-align:center}
 .pill{font-family:Archivo;font-size:44px;color:#12131A;background:#FFC928;padding:10px 32px 12px;border-radius:999px;
       letter-spacing:.05em;box-shadow:0 8px 30px rgba(0,0,0,.45)}
@@ -39,18 +39,18 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
 .handle{font-family:Montserrat;font-weight:800;font-size:32px;color:#fff;background:rgba(0,0,0,.5);padding:10px 26px;border-radius:999px;
         border:2px solid rgba(255,255,255,.35)}`;
 
-const body = `<div class="bg"></div><div class="shade"></div>
-  <div class="c pill" style="top:130px">PENGALAMAN OPERASI KAKI</div>
-  <div class="c chrome" style="top:236px;font-size:104px;white-space:nowrap">CUCUK EPIDURAL</div>
-  <div class="c y" style="top:358px;font-size:136px;white-space:nowrap">RASA APA?!</div>
-  <div class="pol" style="left:46px;top:1262px;transform:rotate(-7deg)"><img src="${fr('ot.jpg')}"><span>OT DAY</span></div>
-  <div class="pol" style="left:415px;top:1290px;transform:rotate(2deg)"><img src="${fr('epi.jpg')}"><span>EPIDURAL</span></div>
-  <div class="pol" style="right:46px;top:1262px;transform:rotate(7deg)"><img src="${fr('bed.jpg')}"><span>LEPAS OPERATE</span></div>
-  <div class="c box" style="top:1630px;font-size:40px">EPFR + <b>CALCANEAL SPUR EXCISION</b></div>
-  <div class="c chips" style="top:1730px">
+const body = `<div class="bgb"></div><div class="bg"></div><div class="shade"></div>
+  <div class="c pill" style="top:800px">PENGALAMAN OPERASI KAKI</div>
+  <div class="c chrome" style="top:900px;font-size:104px;white-space:nowrap">CUCUK EPIDURAL</div>
+  <div class="c y" style="top:1018px;font-size:136px;white-space:nowrap">RASA APA?!</div>
+  <div class="pol" style="left:46px;top:1215px;transform:rotate(-7deg)"><img src="${fr('ot.jpg')}"><span>OT DAY</span></div>
+  <div class="pol" style="left:415px;top:1240px;transform:rotate(2deg)"><img src="${fr('epi.jpg')}"><span>EPIDURAL</span></div>
+  <div class="pol" style="right:46px;top:1215px;transform:rotate(7deg)"><img src="${fr('bed.jpg')}"><span>LEPAS OPERATE</span></div>
+  <div class="c box" style="top:1580px;font-size:40px">EPFR + <b>CALCANEAL SPUR EXCISION</b></div>
+  <div class="c chips" style="top:1680px">
     <div class="chip"><i>&#127973;</i>KPJ SEREMBAN</div><div class="chip"><i>&#127857;</i>TERUS BOLEH MAKAN</div>
   </div>
-  <div class="c handle" style="top:1838px;font-size:28px;padding:6px 22px">@khalidkacak</div>`;
+  <div class="c handle" style="top:1790px;font-size:28px;padding:6px 22px">@khalidkacak</div>`;
 
 (async () => {
   fs.mkdirSync(OUT, { recursive: true });
