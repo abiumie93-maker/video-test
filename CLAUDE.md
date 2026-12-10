@@ -30,6 +30,12 @@ Cakap dengan pengguna dalam Bahasa Melayu santai ("awak/korang"). Dalam teks skr
 5. Jana, `hyperframes lint` (0 ralat), `snapshot --at ...` momen penting dan **tengok** hasilnya.
 6. Render `--quality delivery`, kemudian `python3 tools/mix.py vN render.mp4 akhir.mp4`.
    Hantar fail (SendUserFile) dan PushNotification bila siap kalau pengguna minta.
+   **Cover photo WAJIB untuk setiap video siap** (pengguna minta 2026-12-10: "Lepas ni buat siap siap cover photo untuk
+   setiap video yang dah siap"), tak payah tunggu diminta. 1080×1920 JPG di `covers/<NAMA>_Cover.jpg`, dibina dengan
+   `tools/covers.sh` + `tools/covers.cjs` (salin dari `epfr/tools/` atau `meja/tools/`). Latar = frame terbaik dari footage
+   (muka jelas/ekspresi kuat), pill kuning + tajuk chrome Archivo Black + kata kuning (hook video), 2–3 polaroid inset,
+   kotak putih + chip + @khalidkacak. Teks penting dalam y 300–1600 (crop grid profil), jangan tutup muka, tiada emoji
+   dalam tajuk chrome. Tengok hasilnya sebelum hantar; hantar cover sekali dengan video.
 7. Commit projek (bukan footage/render). Beritahu pengguna: apa dipotong (dengan masa), dari mana hook,
    perkataan audio yang tak pasti, dan sama ada push berjaya.
 
