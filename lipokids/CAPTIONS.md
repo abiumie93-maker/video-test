@@ -75,3 +75,39 @@ Sebelum beli, tengok ni dulu 👀 Ini tekstur sebenar Lipo-Kids.
 Anak memilih makanan? Rasa dia sedap, ada honey 🍯
 👉 Tekan beg kuning sekarang!
 #lipokids #unboxing #reviewjujur #tekstur #parentsmalaysia #fyp
+
+---
+
+# Batch 2: angle ciri / isi kandungan (tiada rasa, tiada cara makan)
+Fakta diambil terus dari label kotak: 250mg vitamin C (liposomal), 24 vitamin/mineral/nutrien, bahan, fakta pemakanan
+per sachet 15 ml (gula 0.30 g, lemak 0 g, 42 kcal), logo MeSTI pada sachet.
+
+## 11 · Baca Label Dengan Aku (`LIPOKIDS_11_BacaLabel.mp4`)
+Parents, korang pernah baca belakang kotak supplement anak? 🔍
+Aku baca label Lipo-Kids satu-satu: 250mg vitamin C, 24 vitamin & mineral, ada DHA, probiotik, fiber...
+Bahan dia pun aku boleh sebut: mix berries, honey, turmeric, purple carrot, brokoli, elderberry 🥦🫐
+Save video ni untuk rujukan 📌
+👉 Detail penuh kat beg kuning.
+#lipokids #bacalabel #parentsbijak #rosswell #supplementanak #fyp
+
+## 12 · Gula? Cuma 0.3 g (`LIPOKIDS_12_Gula03g.mp4`)
+"Supplement anak ni mesti penuh gula kan?" 🤔 Jom tengok label sebenar.
+Gula 0.3 g je satu sachet. Lemak 0 g. 42 kcal.
+Manis dia dari stevia + honey 🍯, bahan dari buah & sayur.
+Parents yang selalu check gula, video ni untuk korang 👇
+👉 Lipo-Kids ada kat beg kuning.
+#lipokids #gula #labelmakanan #momlife #parentsmalaysia #fyp
+
+## 13 · 5 Benda Check Sebelum Beli (`LIPOKIDS_13_5BendaCheck.mp4`)
+JANGAN beli supplement anak sebelum check 5 benda ni ✋
+1) logo MeSTI 2) label & bahan jelas 3) berapa gula 4) senang bawa 5) kos sehari
+Lipo-Kids lepas semua 5 ✅ Korang selalu check yang mana? Komen nombor dia 👇
+👉 Tekan beg kuning.
+#lipokids #tipsparents #checklist #mesti #supplementanak #fyp
+
+## 14 · Kenapa Aku Pilih Lipo-Kids (`LIPOKIDS_14_KenapaAkuPilih.mp4`)
+Anak susah makan sayur & buah... jadi aku cari supplement yang ada 3 benda ni 👨‍👧
+✔ anak nak makan sendiri ✔ bahan aku boleh baca ✔ harga masuk akal (RM3 sehari)
+Akhirnya aku jumpa Lipo-Kids. Pada aku, ini investment untuk anak-anak 💯
+👉 Lipo-Kids ada kat beg kuning bawah.
+#lipokids #ceritaayah #dadlife #pickyeater #familymalaysia #fyp

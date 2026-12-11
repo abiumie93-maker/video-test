@@ -156,10 +156,11 @@ class Expl:
             self.E.fx(sfx, t0, .25)
 
     # ------------------------------------------------------------ numbered section ("1) Faktor Amerika")
-    def section(self, num, lines, t0, t1, color="gd", blur=True):
+    def section(self, num, lines, t0, t1, color="gd", blur=True, top=None):
         i = self.uid("sc")
+        st = f' style="top:{top}px"' if top is not None else ""
         ls = "".join(f'<span id="{i}_{k}" class="t {color}">{txt}</span>' for k, (txt, _) in enumerate(lines))
-        self.HTML.append(f'      <div id="{i}" class="sec"><span id="{i}_n" class="n">{num if isinstance(num, str) else f"{num})"}</span>{ls}</div>')
+        self.HTML.append(f'      <div id="{i}" class="sec"{st}><span id="{i}_n" class="n">{num if isinstance(num, str) else f"{num})"}</span>{ls}</div>')
         if blur:
             self.A(f'tl.to("#cam", {{filter:"blur(18px) brightness(.85)", duration:.16, ease:"power2.out"}}, {r3(t0 - .1)});')
             self.A(f'tl.to("#cam", {{filter:"blur(0px) brightness(1)", duration:.55, ease:"power2.inOut"}}, {r3(t0 + .45)});')

@@ -62,6 +62,14 @@ const C = [
     [['bahan5', 'BAHAN'], ['kotak', 'KOTAK'], ['sachet', 'SACHET']], '<b>Multivitamin</b> &amp; multimineral', [['&#127855;', 'HONEY'], ['&#127827;', 'MIX BERRIES']]],
   ['10_Tekstur', 'unbox', 150, 'REVIEW JUJUR', 'TEKSTUR & RASA', 92, 'MACAM NI!', 150,
     [['tek', 'SEDAP KE?'], ['spoon', 'TEKSTUR'], ['sofia', 'RASA']], 'Sebelum beli, <b>tengok ni dulu</b>', [['&#129348;', '1 SACHET 2 SUDU'], ['&#127855;', 'ADA HONEY']]],
+  ['11_BacaLabel', 't14d', 150, 'PARENTS, PERNAH BACA?', 'LABEL BELAKANG', 100, 'LIPO-KIDS', 150,
+    [['label_nutri', 'NUTRISI', '0% 50%'], ['label_ingr', 'BAHAN', '0% 50%'], ['mesti', 'MeSTI', '22% 0%']], '<b>24 nutrien</b> dalam Lipo-Kids', [['&#127818;', '250MG VITAMIN C'], ['&#128230;', '30 SACHET']]],
+  ['12_Gula03g', 'k8b', 60, 'SUPPLEMENT ANAK', 'PENUH GULA?', 120, 'CUMA 0.3 G!', 150,
+    [['label_nutri', 'LABEL', '0% 50%'], ['label_ingr', 'BAHAN', '0% 50%'], ['sachet', '1 SACHET']], 'Manis dari <b>stevia + honey</b>', [['&#129472;', '0 G LEMAK'], ['&#9889;', '42 KCAL']]],
+  ['13_5BendaCheck', 't13', 120, 'SEBELUM BELI', 'CHECK 5 BENDA', 104, 'NI DULU!', 150,
+    [['mesti', 'MeSTI', '22% 0%'], ['label_nutri', 'GULA', '0% 100%'], ['sachet', 'SENANG BAWA']], 'Supplement anak: <b>jangan main beli</b>', [['&#9989;', 'CHECKLIST PARENTS'], ['&#128176;', 'RM3 SEHARI']]],
+  ['14_KenapaAkuPilih', 't12z', 520, 'CERITA AYAH', 'KENAPA AKU PILIH', 92, 'LIPO-KIDS?', 150,
+    [['k3', 'MAKAN SENDIRI'], ['label_ingr', 'BAHAN JELAS', '0% 50%'], ['sachet', 'RM3 SEHARI']], 'Anak <b>picky eater</b>? Ini cerita aku', [['&#128106;', 'PARENTS'], ['&#128176;', 'INVESTMENT']]],
 ];
 
 const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips]) => `
@@ -70,7 +78,7 @@ const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips]) => `
   <div class="c pill" style="top:${895 - cpx}px">${pill}</div>
   <div class="c chrome" style="top:${1000 - cpx}px;font-size:${cpx}px;white-space:nowrap">${chrome}</div>
   <div class="c y" style="top:1018px;font-size:${ypx}px;white-space:nowrap">${yel}</div>
-  ${pols.map(([im, lb], k) => `<div class="pol" style="${['left:46px;top:1235px;transform:rotate(-7deg)', 'left:415px;top:1260px;transform:rotate(2deg)', 'right:46px;top:1235px;transform:rotate(7deg)'][k]}"><img src="${fr(im + '.jpg')}"><span>${lb}</span></div>`).join('')}
+  ${pols.map(([im, lb, pos], k) => `<div class="pol" style="${['left:46px;top:1235px;transform:rotate(-7deg)', 'left:415px;top:1260px;transform:rotate(2deg)', 'right:46px;top:1235px;transform:rotate(7deg)'][k]}"><img src="${fr(im + '.jpg')}" style="object-position:${pos || 'center'}"><span>${lb}</span></div>`).join('')}
   <div class="c box" style="top:1600px;font-size:46px">${box}</div>
   <div class="c chips" style="top:1700px">${chips.map(([i, t]) => `<div class="chip"><i>${i}</i>${t}</div>`).join('')}</div>
   <div class="c handle" style="top:1806px;font-size:28px;padding:6px 22px">@khalidkacak</div>`;
