@@ -9,7 +9,7 @@ if os.path.exists(CA):
 import edge_tts
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VOICE = "ms-MY-YasminNeural"
+VOICE = "ms-MY-OsmanNeural"   # male Malay source; converted to his own voice (tools/myvoice.py) when that file exists
 RATE = "+12%"
 
 
@@ -38,6 +38,9 @@ def say_tts(text, voice=VOICE, rate=RATE):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-nostdin", "-i", mp3, "-af", af, "-ar", "48000", "-ac", "2", out], check=True)
         os.remove(mp3)
         open(out[:-4] + ".txt", "w").write(text)
+    mine = os.path.join(ROOT, "assets", "tts", "mine", f"{h}.wav")   # same line in his voice (tools/myvoice.py)
+    if os.path.exists(mine):
+        rel, out = f"assets/tts/mine/{h}.wav", mine
     return rel, round(dur_of(out), 3)
 
 
