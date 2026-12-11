@@ -30,7 +30,7 @@ for (t0, l0), (t1, l1) in reversed(list(zip(kf, kf[1:]))):
     expr = f"if(between(t,{t0},{t1}),{seg},{expr})"
 fc.append(f"[0:a]atrim=0:{total},asetpts=PTS-STARTPTS,aformat=channel_layouts=stereo:sample_rates=48000,"
           f"volume='{expr}':eval=frame[mus]")
-labels.append("[mus]")
+labels.insert(0, "[mus]")   # first amix input sets the start: keep it the full-length bed (t=0)
 
 n = 1 + len(afiles)
 for j, (name, hit, gain) in enumerate(plan["sfx"]):
