@@ -89,7 +89,7 @@ class V:
 L = {
     # t14 — car, holding the box
     "A2": ("t14", 1.92, 5.95),    # Berapa yang korang sanggup spend untuk kesihatan anak korang sehari?
-    "A3": ("t14", 6.10, 9.35),    # 10 ringgit, 20 ringgit, 30 ringgit.
+    "A3": ("t14", 6.10, 9.62, False),    # 10 ringgit, 20 ringgit, 30 ringgit.
     "A4": ("t14", 9.62, 11.38),   # Tak perlu, parents, sebenarnya.
     "A5": ("t14", 11.50, 17.42),  # Kita hanya perlukan 3 ringgit sahaja sehari untuk kesihatan anak-anak kita yang tersayang.
     "A6": ("t14", 17.45, 20.66),  # Dengan memberikan mereka Lipo Kids, guys.
@@ -110,8 +110,8 @@ L = {
     "B10": ("t11", 38.30, 41.95),  # Okay, bye. Bye bye.
     # t2 — POV + Sofia tasting
     "C1": ("t2", 0.22, 1.95),     # Sedap ke Lipo-Kids ni?
-    "C2": ("t2", 1.98, 8.50),     # Okey, jom aku tunjukkan korang macam mana tekstur dia dan ... macam mana rasa dia.
-    "C3": ("t2", 9.95, 15.95),    # Lipo-Kids ni korang boleh makan terus, ataupun campur dengan air masak, ataupun ... peti ais.
+    "C2": ("t2", 1.94, 8.50, False),     # Okey, jom aku tunjukkan korang macam mana tekstur dia dan ... macam mana rasa dia.
+    "C3": ("t2", 9.40, 15.95, False),    # Lipo-Kids ni korang boleh makan terus, ataupun campur dengan air masak, ataupun ... peti ais.
     "C4": ("t2", 15.98, 18.30),   # So ini tekstur dia lah.
     "C5": ("t2", 21.10, 23.00),   # so kita bagi dulu Sofia makan
     "C6": ("t2", 32.55, 35.62),   # Rasa macam mana, Pia? Manis! Manis kan? Ada honey.
@@ -121,12 +121,14 @@ L = {
     "C10": ("t2", 57.48, 59.98),  # dan dalam masa yang sama rasanya sedap sebab dia ada honey
     "C11": ("t2", 61.50, 64.95),  # jadi, jangan lupa guys, dapatkan terus Lipo-Kids ini dekat beg kuning
     # k3 — daughter eating a sachet at the table
-    "K1": ("k3", 1.95, 3.98),     # Makan apa tu?
+    "K1": ("k3", 0.25, 1.70),     # Makan apa tu?
 }
 
 
 def say(v, key, **kw):
-    c, a, b = L[key]
+    c, a, b, *ns = L[key]
+    if ns:   # hand-checked edges (whisper re-listen), no snapping
+        kw.setdefault("snap_a", False); kw.setdefault("snap_b", False)
     return v.say(key, c, a, b, **kw)
 
 
