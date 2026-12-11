@@ -196,7 +196,7 @@ def v12():
     t0, t1 = v.beat(3.4, "assets/footage/k8.mp4", 0.2, n=[(0.1, 'Supplement anak ni penuh gula ke?')])
     X.title([[("supplement anak", "sr", 96, .05)], [("penuh", "sn", 124, .4), ("GULA?", "sn rd", 124, .75)]], 0, t1, sfx="error")
     X.leak(t1)
-    t0, t1 = v.beat(13.0, "assets/footage/b6.mp4", 0.6, push=1.04, n=[(0.25, 'Jom check label belakang.'), (3.7, 'Gula, kosong perpuluhan tiga gram satu sa-shey.'), (7.9, 'Lemak, kosong.'), (10.7, 'Tenaga, empat puluh dua kilokalori.')])
+    t0, t1 = v.beat(13.0, "assets/footage/b6.mp4", 0.6, push=1.04, n=[(0.25, 'Jom check label belakang.'), (3.7, 'Gula, kosong perpuluhan tiga gram satu sa-shey.'), (7.9, 'Lemak pula, kosong gram.'), (10.7, 'Tenaga, empat puluh dua kilokalori.')])
     top = 300
     v.card("assets/img/label_nutri.jpg", t0 + .2, t1, top=top)
     X.title(T1("jom check", "label belakang", t0 + .3), t0 + .2, t0 + 3.4, top=1000, punch=False)
@@ -265,7 +265,7 @@ def v13():
     a5 = say(v, "A5")
     X.title([[("cuma", "sr", 92, v.w(a5, "3") - .3), ("RM3", "sn gd", 140, v.w(a5, "3"))], [("sehari", "sr", 92, v.w(a5, "sehari"))]],
             v.w(a5, "3") - .35, v.w(a5, "untuk", near=14.5))
-    t0, t1 = v.beat(5.6, "assets/footage/t13.mp4", 4.0, n=[(0.2, 'Kelima-lima, Lipo Kids lepas.')])
+    t0, t1 = v.beat(5.6, "assets/footage/t13.mp4", 4.0, n=[(0.2, 'Lipo Kids lepas kelima-lima benda ni.')])
     X.title([[("5 benda tadi", "sr gd", 96, t0 + .15)]], t0 + .1, t1, top=330, punch=False)
     v.checklist(["logo MeSTI", "label &amp; bahan jelas", "gula <em>0.3 g</em>", "senang bawa", "<em>RM3</em> sehari"],
                 t0 + .6, t1, top=520, step=.5)

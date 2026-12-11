@@ -1,5 +1,5 @@
 {
- "total": 47.3,
+ "total": 47.29,
  "vo": [
   {
    "name": "OP",
@@ -15,33 +15,33 @@
   {
    "name": "n1",
    "src_in": 0.0,
-   "src_out": 2.352,
+   "src_out": 2.345,
    "out": 1.45,
-   "dur": 2.352,
+   "dur": 2.345,
    "clip": "tts",
-   "audio": "assets/tts/b3a8f848d3c1.wav",
+   "audio": "assets/tts/mine/b3a8f848d3c1.wav",
    "video": "",
    "gain": 1.0
   },
   {
    "name": "n2",
    "src_in": 0.0,
-   "src_out": 3.755,
+   "src_out": 3.75,
    "out": 4.5,
-   "dur": 3.755,
+   "dur": 3.75,
    "clip": "tts",
-   "audio": "assets/tts/671a5a5e9ab1.wav",
+   "audio": "assets/tts/mine/671a5a5e9ab1.wav",
    "video": "",
    "gain": 1.0
   },
   {
    "name": "n3",
    "src_in": 0.0,
-   "src_out": 3.794,
+   "src_out": 3.785,
    "out": 9.1,
-   "dur": 3.794,
+   "dur": 3.785,
    "clip": "tts",
-   "audio": "assets/tts/b888b23ce92d.wav",
+   "audio": "assets/tts/mine/b888b23ce92d.wav",
    "video": "",
    "gain": 1.0
   },
@@ -59,11 +59,11 @@
   {
    "name": "n5",
    "src_in": 0.0,
-   "src_out": 6.383,
+   "src_out": 6.374,
    "out": 17.31,
-   "dur": 6.383,
+   "dur": 6.374,
    "clip": "tts",
-   "audio": "assets/tts/70beef84f38b.wav",
+   "audio": "assets/tts/mine/70beef84f38b.wav",
    "video": "",
    "gain": 1.0
   },
@@ -71,7 +71,7 @@
    "name": "BR2",
    "src_in": 2.85,
    "src_out": 7.25,
-   "out": 24.04,
+   "out": 24.03,
    "dur": 4.4,
    "clip": "t11",
    "audio": "assets/a_t11.wav",
@@ -82,21 +82,21 @@
    "name": "n7",
    "src_in": 0.0,
    "src_out": 3.634,
-   "out": 28.64,
+   "out": 28.63,
    "dur": 3.634,
    "clip": "tts",
-   "audio": "assets/tts/80613e50a5e2.wav",
+   "audio": "assets/tts/mine/80613e50a5e2.wav",
    "video": "",
    "gain": 1.0
   },
   {
    "name": "n8",
    "src_in": 0.0,
-   "src_out": 2.163,
-   "out": 33.24,
-   "dur": 2.163,
+   "src_out": 2.159,
+   "out": 33.23,
+   "dur": 2.159,
    "clip": "tts",
-   "audio": "assets/tts/f753da949277.wav",
+   "audio": "assets/tts/mine/f753da949277.wav",
    "video": "",
    "gain": 1.0
   },
@@ -104,7 +104,7 @@
    "name": "B8",
    "src_in": 25.4,
    "src_out": 30.96,
-   "out": 37.84,
+   "out": 37.83,
    "dur": 5.56,
    "clip": "t11",
    "audio": "assets/a_t11.wav",
@@ -171,7 +171,7 @@
   {
    "id": "s6",
    "start": 17.11,
-   "dur": 6.93,
+   "dur": 6.92,
    "src": "assets/footage/b6.mp4",
    "ms": 2.4,
    "kind": "video",
@@ -181,7 +181,7 @@
   },
   {
    "id": "s7",
-   "start": 24.04,
+   "start": 24.03,
    "dur": 4.4,
    "src": "assets/footage/t11.mp4",
    "ms": 2.85,
@@ -192,7 +192,7 @@
   },
   {
    "id": "s8",
-   "start": 24.04,
+   "start": 24.03,
    "dur": 4.4,
    "src": "assets/img/sachet_bahan.png",
    "ms": 0.0,
@@ -203,7 +203,7 @@
   },
   {
    "id": "s9",
-   "start": 24.04,
+   "start": 24.03,
    "dur": 4.4,
    "src": "assets/footage/t11_cut_2.6.webm",
    "ms": 0.25,
@@ -214,7 +214,7 @@
   },
   {
    "id": "s10",
-   "start": 28.44,
+   "start": 28.43,
    "dur": 4.6,
    "src": "assets/footage/b18.mp4",
    "ms": 3.0,
@@ -225,7 +225,7 @@
   },
   {
    "id": "s11",
-   "start": 33.04,
+   "start": 33.03,
    "dur": 4.8,
    "src": "assets/footage/s7.mp4",
    "ms": 12.0,
@@ -236,7 +236,7 @@
   },
   {
    "id": "s12",
-   "start": 37.84,
+   "start": 37.83,
    "dur": 5.56,
    "src": "assets/footage/t11.mp4",
    "ms": 25.4,
@@ -247,7 +247,7 @@
   },
   {
    "id": "s13",
-   "start": 43.4,
+   "start": 43.39,
    "dur": 3.9,
    "src": "assets/footage/b17.mp4",
    "ms": 1.2,
@@ -325,42 +325,42 @@
   ],
   [
    "whoosh",
-   28.54,
+   28.53,
    0.35
   ],
   [
    "notification",
-   33.69,
+   33.68,
    0.3
   ],
   [
    "whoosh",
-   33.14,
+   33.13,
    0.35
   ],
   [
    "notification",
-   38.09,
+   38.08,
    0.35
   ],
   [
    "impact-bass-1",
-   38.49,
+   38.48,
    0.35
   ],
   [
    "click-soft",
-   38.94,
+   38.93,
    0.55
   ],
   [
    "pop",
-   45.35,
+   45.34,
    0.4
   ],
   [
    "click-soft",
-   45.85,
+   45.84,
    0.5
   ]
  ],
@@ -370,7 +370,7 @@
    0
   ],
   [
-   47.3,
+   47.29,
    0
   ]
  ],
@@ -388,7 +388,7 @@
    0
   ],
   [
-   24.34,
+   24.33,
    "punch",
    1.13,
    0
@@ -430,31 +430,31 @@
    0
   ],
   [
-   24.04,
+   24.03,
    "set",
    1.03,
    0
   ],
   [
-   28.44,
+   28.43,
    "set",
    1.1,
    0
   ],
   [
-   33.04,
+   33.03,
    "set",
    1.0,
    0
   ],
   [
-   37.84,
+   37.83,
    "set",
    1.07,
    0
   ],
   [
-   43.4,
+   43.39,
    "set",
    1.03,
    0
