@@ -11,6 +11,7 @@ sys.path.insert(0, HERE)
 import gen
 from gen import V, L, say
 from expl import r3
+from tts import say_tts
 
 L.update({
     "OP": ("t14", 0.25, 1.55, False),      # Okay, parents.
@@ -58,9 +59,26 @@ class F(V):
         self.E.css.append(CSS)
 
     # ---------------------------------------------------------------- picture
-    def beat(self, d, src, ms=0.0, style="", push=1.1, shade=True, s0=1.0):
-        """d seconds without voice: full-frame B-roll (text tells the story)."""
+    def narrate(self, n, t0):
+        """n = [(offset, text)]: AI narrator lines (tools/tts.py) from t0+offset, never overlapping. Returns end offset."""
+        end = 0.0
+        for off, text in n:
+            rel, d = say_tts(text)
+            off = max(off, end + .15)
+            self.E.vo.append(dict(name=f"n{len(self.E.vo)}", src_in=0.0, src_out=d, out=r3(t0 + off), dur=d, clip="tts",
+                                  audio=rel, video="", gain=1.0))
+            end = off + d
+        return end
+
+    def beat(self, d, src, ms=0.0, style="", push=1.1, shade=True, s0=1.0, n=None):
+        """d seconds without his voice: full-frame B-roll, text (and the AI narrator n) tells the story."""
         E, A = self.E, self.X.A
+        if n:
+            need = 0.0
+            for off, text in n:
+                need = max(off, need + .15) + say_tts(text)[1]
+            d = max(d, round(need + .35, 2))
+            self.narrate(n, E.t)
         t0 = E.hold(d)
         sid = E.shot(t0, d, src, ms, style=style)
         A(f'tl.fromTo("#{sid}", {{scale:{s0}}}, {{scale:{push}, duration:{d}, ease:"none"}}, {r3(t0)});')
@@ -141,19 +159,19 @@ def T1(a, b, t, ca="sr", cb="sn gd", za=92, zb=116, dt=.35):
 def v11():
     v = F("v11"); X = v.X
     op = say(v, "OP")
-    t0, t1 = v.beat(3.0, "assets/footage/b6.mp4", 0.2)
+    t0, t1 = v.beat(3.0, "assets/footage/b6.mp4", 0.2, n=[(0.15, 'Jom baca label belakang kotak Lipo Kids.')])
     X.title([[("parents,", "sr", 92, .05)], [("pernah baca", "sn", 110, .45)], [("belakang kotak ni?", "sr gd", 100, t0 + .1)]],
             0, t1)
     X.leak(t1)
-    t0, t1 = v.beat(4.6, "assets/footage/s7.mp4", 2.0)
+    t0, t1 = v.beat(4.6, "assets/footage/s7.mp4", 2.0, n=[(0.2, 'Satu, dua ratus lima puluh miligram vitamin C, liposomal.')])
     X.section(1, [("250mg Vitamin C", t0 + .5), ("liposomal", t0 + 1.4)], t0 + .1, t1)
-    t0, t1 = v.beat(6.4, "assets/footage/b18.mp4", 0.3)
+    t0, t1 = v.beat(6.4, "assets/footage/b18.mp4", 0.3, n=[(0.2, 'Dua, dua puluh empat vitamin, mineral dan nutrien lain.')])
     X.section(2, [("24 nutrien", t0 + .4)], t0 + .1, t0 + 1.8, blur=False)
     v.chips(NUT, t0 + 1.2, t1, top=300)
     X.title(T1("vitamin, mineral", "&amp; nutrien lain", t0 + 2.4), t0 + 2.3, t1, top=1180, punch=False)
     a11 = say(v, "A11")
     X.title(T1("dalam ni ada", "multivitamin &amp; multimineral", v.w(a11, "ada"), zb=84), a11["out"], v.end(a11))
-    t0, t1 = v.beat(6.6, "assets/footage/b6.mp4", 2.4)
+    t0, t1 = v.beat(6.6, "assets/footage/b6.mp4", 2.4, n=[(0.2, 'Tiga, bahan dia. Mix berries, madu, kunyit, lobak ungu, brokoli, elderberry.')])
     v.card("assets/img/label_ingr.jpg", t0 + .1, t1, top=330)
     X.section(3, [("bahan dia", t0 + .3)], t0 + .1, t0 + 1.6, blur=False)
     v.pills(["mix berries", "honey", "turmeric", "purple carrot", "brokoli", "elderberry", "minyak kelapa dara", "minyak zaitun"],
@@ -161,13 +179,9 @@ def v11():
     br = say(v, "BR2")
     X.behind("assets/img/sachet_bahan.png", br["out"], v.end(br), kind="img", card=True)
     X.title(T1("ada", "brokoli, oren", v.w(br, "brokoli") - .3), br["out"] + .3, v.end(br))
-    b2 = say(v, "B2a")
-    X.behind("assets/footage/s7.mp4", b2["out"], v.end(b2), ms=4.0)
-    X.title([[("dalam bentuk", "sr", 86, v.w(b2, "bentuk") - .3)], [("sachet", "sn gd", 120, v.w(b2, "sachet"))]],
-            v.w(b2, "bentuk") - .3, v.end(b2))
-    t0, t1 = v.beat(4.6, "assets/footage/b18.mp4", 3.0)
+    t0, t1 = v.beat(4.6, "assets/footage/b18.mp4", 3.0, n=[(0.2, 'Empat, tiga puluh sa-shey, lima belas mililiter setiap satu.')])
     X.section(4, [("30 sachet", t0 + .4), ("15 ml setiap satu", t0 + 1.3)], t0 + .1, t1)
-    t0, t1 = v.beat(4.8, "assets/footage/s7.mp4", 12.0)
+    t0, t1 = v.beat(4.8, "assets/footage/s7.mp4", 12.0, n=[(0.2, 'Lima, ada logo MeSTI pada sa-shey.')])
     v.card("assets/img/mesti.jpg", t0 + .6, t1, top=330, width=860)
     X.section(5, [("ada logo MeSTI", t0 + .4)], t0 + .1, t1, blur=False)
     X.title([[("Makanan Selamat", "sn", 64, t0 + 1.5)], [("Tanggungjawab Industri", "sr gd", 64, t0 + 1.8)]], t0 + 1.4, t1, top=1430,
@@ -179,10 +193,10 @@ def v11():
 # ============================================================== v12 Gula? Cuma 0.3 g
 def v12():
     v = F("v12"); X = v.X
-    t0, t1 = v.beat(3.4, "assets/footage/k8.mp4", 0.2)
+    t0, t1 = v.beat(3.4, "assets/footage/k8.mp4", 0.2, n=[(0.1, 'Supplement anak ni penuh gula ke?')])
     X.title([[("supplement anak", "sr", 96, .05)], [("penuh", "sn", 124, .4), ("GULA?", "sn rd", 124, .75)]], 0, t1, sfx="error")
     X.leak(t1)
-    t0, t1 = v.beat(13.0, "assets/footage/b6.mp4", 0.6, push=1.04)
+    t0, t1 = v.beat(13.0, "assets/footage/b6.mp4", 0.6, push=1.04, n=[(0.25, 'Jom check label belakang.'), (3.7, 'Gula, kosong perpuluhan tiga gram satu sa-shey.'), (7.9, 'Lemak, kosong.'), (10.7, 'Tenaga, empat puluh dua kilokalori.')])
     top = 300
     v.card("assets/img/label_nutri.jpg", t0 + .2, t1, top=top)
     X.title(T1("jom check", "label belakang", t0 + .3), t0 + .2, t0 + 3.4, top=1000, punch=False)
@@ -193,22 +207,22 @@ def v12():
     X.title([[("lemak", "sr", 96, t0 + 8.0), ("0 g", "sn gd", 150, t0 + 8.3)]], t0 + 7.9, t0 + 10.4, top=1000)
     v.hl("energy", t0 + 10.6, t1, top)
     X.title([[("tenaga", "sr", 96, t0 + 10.8), ("42 kcal", "sn gd", 130, t0 + 11.1)]], t0 + 10.7, t1, top=1000)
-    t0, t1 = v.beat(5.0, "assets/footage/s7.mp4", 18.0)
+    t0, t1 = v.beat(5.0, "assets/footage/s7.mp4", 18.0, n=[(0.2, 'Manis dia dari mana? Stevia dan madu.')])
     X.section("?", [("manis dia dari mana", t0 + .4)], t0 + .1, t0 + 2.2)
     v.pills(["<b>stevia</b>", "+", "<b>honey</b>"], t0 + 2.2, t1, top=1220, step=.45, size=72)
     br = say(v, "BR")
     X.title(T1("dia ada", "brokoli", v.w(br, "ada")), br["out"], v.end(br))
-    t0, t1 = v.beat(6.0, "assets/footage/b6.mp4", 2.6, push=1.04)
+    t0, t1 = v.beat(6.0, "assets/footage/b6.mp4", 2.6, push=1.04, n=[(0.2, 'Bahan dari buah dan sayur. Mix berries, lobak ungu, brokoli, elderberry, kunyit.')])
     v.card("assets/img/label_ingr.jpg", t0 + .1, t1, top=330)
     X.title(T1("bahan dari", "buah &amp; sayur", t0 + .3), t0 + .2, t0 + 2.2, top=760, punch=False)
     v.pills(["mix berries", "purple carrot", "brokoli", "elderberry", "turmeric"], t0 + 2.2, t1, top=820, step=.45)
-    t0, t1 = v.beat(4.6, "assets/footage/s7.mp4", 9.0)
+    t0, t1 = v.beat(4.6, "assets/footage/s7.mp4", 9.0, n=[(0.2, 'Minyak pun pilihan. Minyak kelapa dara, minyak zaitun, M C T oil.')])
     X.title([[("minyak dia pun", "sr", 90, t0 + .2)]], t0 + .1, t1, top=760, punch=False)
     v.pills(["minyak kelapa dara", "minyak zaitun", "MCT oil"], t0 + .9, t1, top=920, step=.45)
     bg = say(v, "BG")
     X.behind("assets/footage/k8.mp4", bg["out"], v.end(bg), ms=.3)
     X.title(T1("Lipo-Kids ni", "untuk anak-anak", v.w(bg, "Lipo")), bg["out"], v.end(bg))
-    t0, t1 = v.beat(5.2, "assets/footage/t13.mp4", 3.0)
+    t0, t1 = v.beat(5.2, "assets/footage/t13.mp4", 3.0, n=[(0.2, 'Rumusannya. Gula kosong perpuluhan tiga gram, lemak kosong, manis dari stevia dan madu.')])
     X.title([[("rumusan", "sr gd", 100, t0 + .15)]], t0 + .1, t1, top=420, punch=False)
     v.checklist(["gula <em>0.3 g</em> satu sachet", "lemak <em>0 g</em>", "manis dari <em>stevia + honey</em>"], t0 + .7, t1, top=640)
     c11 = say(v, "C11")
@@ -219,39 +233,39 @@ def v12():
 def v13():
     v = F("v13"); X = v.X
     op = say(v, "OP")
-    t0, t1 = v.beat(2.8, "assets/footage/t13.mp4", 0.6, style="transform-origin:50% 40%;")
+    t0, t1 = v.beat(2.8, "assets/footage/t13.mp4", 0.6, style="transform-origin:50% 40%;", n=[(0.1, 'Sebelum beli supplement anak, check lima benda ni.')])
     X.title([[("sebelum beli", "sr", 92, .05)], [("supplement anak,", "sn", 100, .45)], [("check 5 benda ni", "sr gd", 104, t0 + .1)]],
             0, t1)
     X.leak(t1)
-    t0, t1 = v.beat(5.0, "assets/footage/s7.mp4", 12.0)
+    t0, t1 = v.beat(5.0, "assets/footage/s7.mp4", 12.0, n=[(0.2, 'Satu, logo MeSTI. Makanan Selamat Tanggungjawab Industri.')])
     v.card("assets/img/mesti.jpg", t0 + .6, t1, top=330, width=860)
     X.section(1, [("logo MeSTI", t0 + .4)], t0 + .1, t1, blur=False)
     X.title([[("Makanan Selamat", "sn", 64, t0 + 1.5)], [("Tanggungjawab Industri", "sr gd", 64, t0 + 1.8)]], t0 + 1.4, t1, top=1430,
             punch=False)
-    t0, t1 = v.beat(5.4, "assets/footage/b6.mp4", 2.0, push=1.04)
+    t0, t1 = v.beat(5.4, "assets/footage/b6.mp4", 2.0, push=1.04, n=[(0.2, 'Dua, label dan bahan yang jelas.')])
     v.card("assets/img/label_ingr.jpg", t0 + .8, t1, top=380)
     X.section(2, [("label &amp; bahan jelas", t0 + .4)], t0 + .1, t1, blur=False)
     a11 = say(v, "A11")
     X.title(T1("dalam ni ada", "multivitamin &amp; multimineral", v.w(a11, "ada"), zb=84), a11["out"], v.end(a11))
-    t0, t1 = v.beat(5.2, "assets/footage/b6.mp4", 0.6, push=1.04)
+    t0, t1 = v.beat(5.2, "assets/footage/b6.mp4", 0.6, push=1.04, n=[(0.2, 'Tiga, berapa gula? Cuma kosong perpuluhan tiga gram satu sa-shey.')])
     top = 300
     v.card("assets/img/label_nutri.jpg", t0 + .2, t1, top=top, sfx=None)
     v.hl("sugar", t0 + 1.4, t1, top)
     X.section(3, [("berapa gula?", t0 + .4)], t0 + .1, t0 + 1.9, blur=False)
     X.title([[("0.3 g", "sn gd", 150, t0 + 2.0)], [("satu sachet", "sr", 80, t0 + 2.4)]], t0 + 1.95, t1, top=1000, punch=False)
-    t0, t1 = v.beat(5.0, "assets/footage/t12.mp4", 1.0, **T12)
+    t0, t1 = v.beat(5.0, "assets/footage/t12.mp4", 1.0, **T12, n=[(0.2, 'Empat, senang bawa. Sa-shey, tiga puluh satu kotak, masuk beg.')])
     X.section(4, [("senang bawa", t0 + .4)], t0 + .1, t0 + 2.2, blur=False, top=420)
     v.pills(["sachet", "30 dalam kotak", "masuk beg"], t0 + 2.2, t1, top=520, step=.4)
     b2 = say(v, "B2a")
     X.behind("assets/footage/s7.mp4", b2["out"], v.end(b2), ms=4.0)
     X.title([[("dalam bentuk", "sr", 86, v.w(b2, "bentuk") - .3)], [("sachet", "sn gd", 120, v.w(b2, "sachet"))]],
             v.w(b2, "bentuk") - .3, v.end(b2))
-    t0, t1 = v.beat(2.0, "assets/footage/b17.mp4", 0.5)
+    t0, t1 = v.beat(2.0, "assets/footage/b17.mp4", 0.5, n=[(0.2, 'Lima, kos sehari.')])
     X.section(5, [("kos sehari", t0 + .4)], t0 + .1, t1)
     a5 = say(v, "A5")
     X.title([[("cuma", "sr", 92, v.w(a5, "3") - .3), ("RM3", "sn gd", 140, v.w(a5, "3"))], [("sehari", "sr", 92, v.w(a5, "sehari"))]],
             v.w(a5, "3") - .35, v.w(a5, "untuk", near=14.5))
-    t0, t1 = v.beat(5.6, "assets/footage/t13.mp4", 4.0)
+    t0, t1 = v.beat(5.6, "assets/footage/t13.mp4", 4.0, n=[(0.2, 'Kelima-lima, Lipo Kids lepas.')])
     X.title([[("5 benda tadi", "sr gd", 96, t0 + .15)]], t0 + .1, t1, top=330, punch=False)
     v.checklist(["logo MeSTI", "label &amp; bahan jelas", "gula <em>0.3 g</em>", "senang bawa", "<em>RM3</em> sehari"],
                 t0 + .6, t1, top=520, step=.5)
@@ -262,7 +276,7 @@ def v13():
 # ============================================================== v14 Kenapa aku pilih (cerita bapak)
 def v14():
     v = F("v14"); X = v.X
-    t0, t1 = v.beat(3.2, "assets/footage/t12.mp4", 1.0, **T12)
+    t0, t1 = v.beat(3.2, "assets/footage/t12.mp4", 1.0, **T12, n=[(0.1, 'Kenapa ayah ni pilih Lipo Kids?')])
     X.title([[("kenapa aku", "sr", 100, .05)], [("pilih", "sn", 120, .45), ("Lipo-Kids?", "sn gd", 120, .8)]], 0, t1, top=520)
     X.leak(t1)
     a9 = say(v, "A9")
@@ -270,21 +284,21 @@ def v14():
     X.section("?", [("masalah parents", a9["out"] + .3)], a9["out"], a9["out"] + 1.6, color="rd", blur=False)
     X.title([[("susah makan", "sr", 88, v.w(a9, "susah", near=35.8))], [("sayur", "sn", 104, v.w(a9, "sayur")),
              ("buah", "sn", 104, v.w(a9, "buah"))]], a9["out"] + 1.65, v.end(a9))
-    t0, t1 = v.beat(3.4, "assets/footage/k8.mp4", 0.4)
+    t0, t1 = v.beat(3.4, "assets/footage/k8.mp4", 0.4, n=[(0.15, 'Jadi dia cari tiga benda.')])
     X.title([[("jadi aku cari", "sr", 92, t0 + .15)], [("yang ada", "sn", 104, t0 + .6), ("3 benda", "sn gd", 120, t0 + .95)]], t0 + .1, t1)
-    t0, t1 = v.beat(4.4, "assets/footage/k3.mp4", 0.6)
+    t0, t1 = v.beat(4.4, "assets/footage/k3.mp4", 0.6, n=[(0.2, 'Satu, anak nak makan sendiri.')])
     X.section(1, [("anak nak makan sendiri", t0 + .4)], t0 + .1, t1, blur=False)
-    t0, t1 = v.beat(5.2, "assets/footage/b6.mp4", 2.0, push=1.04)
+    t0, t1 = v.beat(5.2, "assets/footage/b6.mp4", 2.0, push=1.04, n=[(0.2, 'Dua, bahan yang boleh dibaca.')])
     v.card("assets/img/label_ingr.jpg", t0 + .8, t1, top=380)
     X.section(2, [("bahan aku boleh baca", t0 + .4)], t0 + .1, t1, blur=False)
     a11 = say(v, "A11")
     X.title(T1("dalam ni ada", "multivitamin &amp; multimineral", v.w(a11, "ada"), zb=84), a11["out"], v.end(a11))
-    t0, t1 = v.beat(1.8, "assets/footage/b17.mp4", 0.3)
+    t0, t1 = v.beat(1.8, "assets/footage/b17.mp4", 0.3, n=[(0.15, 'Tiga, harga masuk akal.')])
     X.section(3, [("harga masuk akal", t0 + .4)], t0 + .1, t1)
     a5 = say(v, "A5")
     X.title([[("cuma", "sr", 92, v.w(a5, "3") - .3), ("RM3", "sn gd", 140, v.w(a5, "3"))], [("sehari", "sr", 92, v.w(a5, "sehari"))]],
             v.w(a5, "3") - .35, v.w(a5, "untuk", near=14.5))
-    t0, t1 = v.beat(2.6, "assets/footage/b18.mp4", 2.0)
+    t0, t1 = v.beat(2.6, "assets/footage/b18.mp4", 2.0, n=[(0.15, 'Dan dia jumpa Lipo Kids.')])
     X.title(T1("dan aku jumpa", "Lipo-Kids", t0 + .15, zb=130), t0 + .1, t1, sfx="impact-bass-1")
     b1 = say(v, "B1")
     X.title([[("it's time for", "sr", 88, b1["out"] + .05)], [("Lipo-Kids", "sn gd", 124, v.w(b1, "Lipo"))]], b1["out"], v.end(b1))
