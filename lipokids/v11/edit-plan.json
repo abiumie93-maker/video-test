@@ -1,5 +1,5 @@
 {
- "total": 49.35,
+ "total": 47.3,
  "vo": [
   {
    "name": "OP",
@@ -15,33 +15,33 @@
   {
    "name": "n1",
    "src_in": 0.0,
-   "src_out": 2.492,
+   "src_out": 2.352,
    "out": 1.45,
-   "dur": 2.492,
+   "dur": 2.352,
    "clip": "tts",
-   "audio": "assets/tts/7424deb584d0.wav",
+   "audio": "assets/tts/b3a8f848d3c1.wav",
    "video": "",
    "gain": 1.0
   },
   {
    "name": "n2",
    "src_in": 0.0,
-   "src_out": 4.39,
+   "src_out": 3.755,
    "out": 4.5,
-   "dur": 4.39,
+   "dur": 3.755,
    "clip": "tts",
-   "audio": "assets/tts/b088c4c5aac3.wav",
+   "audio": "assets/tts/671a5a5e9ab1.wav",
    "video": "",
    "gain": 1.0
   },
   {
    "name": "n3",
    "src_in": 0.0,
-   "src_out": 3.937,
-   "out": 9.44,
-   "dur": 3.937,
+   "src_out": 3.794,
+   "out": 9.1,
+   "dur": 3.794,
    "clip": "tts",
-   "audio": "assets/tts/d892475766a7.wav",
+   "audio": "assets/tts/b888b23ce92d.wav",
    "video": "",
    "gain": 1.0
   },
@@ -49,7 +49,7 @@
    "name": "A11",
    "src_in": 57.08,
    "src_out": 58.89,
-   "out": 15.64,
+   "out": 15.3,
    "dur": 1.81,
    "clip": "t14",
    "audio": "assets/a_t14.wav",
@@ -59,11 +59,11 @@
   {
    "name": "n5",
    "src_in": 0.0,
-   "src_out": 7.934,
-   "out": 17.65,
-   "dur": 7.934,
+   "src_out": 6.383,
+   "out": 17.31,
+   "dur": 6.383,
    "clip": "tts",
-   "audio": "assets/tts/c9f683ecf1c3.wav",
+   "audio": "assets/tts/70beef84f38b.wav",
    "video": "",
    "gain": 1.0
   },
@@ -71,7 +71,7 @@
    "name": "BR2",
    "src_in": 2.85,
    "src_out": 7.25,
-   "out": 25.93,
+   "out": 24.04,
    "dur": 4.4,
    "clip": "t11",
    "audio": "assets/a_t11.wav",
@@ -81,22 +81,22 @@
   {
    "name": "n7",
    "src_in": 0.0,
-   "src_out": 4.206,
-   "out": 30.53,
-   "dur": 4.206,
+   "src_out": 3.634,
+   "out": 28.64,
+   "dur": 3.634,
    "clip": "tts",
-   "audio": "assets/tts/1c5785efb237.wav",
+   "audio": "assets/tts/80613e50a5e2.wav",
    "video": "",
    "gain": 1.0
   },
   {
    "name": "n8",
    "src_in": 0.0,
-   "src_out": 2.599,
-   "out": 35.29,
-   "dur": 2.599,
+   "src_out": 2.163,
+   "out": 33.24,
+   "dur": 2.163,
    "clip": "tts",
-   "audio": "assets/tts/e42ef157482e.wav",
+   "audio": "assets/tts/f753da949277.wav",
    "video": "",
    "gain": 1.0
   },
@@ -104,7 +104,7 @@
    "name": "B8",
    "src_in": 25.4,
    "src_out": 30.96,
-   "out": 39.89,
+   "out": 37.84,
    "dur": 5.56,
    "clip": "t11",
    "audio": "assets/a_t11.wav",
@@ -138,7 +138,7 @@
   {
    "id": "s3",
    "start": 4.3,
-   "dur": 4.94,
+   "dur": 4.6,
    "src": "assets/footage/s7.mp4",
    "ms": 2.0,
    "kind": "video",
@@ -148,7 +148,7 @@
   },
   {
    "id": "s4",
-   "start": 9.24,
+   "start": 8.9,
    "dur": 6.4,
    "src": "assets/footage/b18.mp4",
    "ms": 0.3,
@@ -159,7 +159,7 @@
   },
   {
    "id": "s5",
-   "start": 15.64,
+   "start": 15.3,
    "dur": 1.81,
    "src": "assets/footage/t14.mp4",
    "ms": 57.08,
@@ -170,8 +170,8 @@
   },
   {
    "id": "s6",
-   "start": 17.45,
-   "dur": 8.48,
+   "start": 17.11,
+   "dur": 6.93,
    "src": "assets/footage/b6.mp4",
    "ms": 2.4,
    "kind": "video",
@@ -181,7 +181,7 @@
   },
   {
    "id": "s7",
-   "start": 25.93,
+   "start": 24.04,
    "dur": 4.4,
    "src": "assets/footage/t11.mp4",
    "ms": 2.85,
@@ -192,7 +192,7 @@
   },
   {
    "id": "s8",
-   "start": 25.93,
+   "start": 24.04,
    "dur": 4.4,
    "src": "assets/img/sachet_bahan.png",
    "ms": 0.0,
@@ -203,7 +203,7 @@
   },
   {
    "id": "s9",
-   "start": 25.93,
+   "start": 24.04,
    "dur": 4.4,
    "src": "assets/footage/t11_cut_2.6.webm",
    "ms": 0.25,
@@ -214,8 +214,8 @@
   },
   {
    "id": "s10",
-   "start": 30.33,
-   "dur": 4.76,
+   "start": 28.44,
+   "dur": 4.6,
    "src": "assets/footage/b18.mp4",
    "ms": 3.0,
    "kind": "video",
@@ -225,7 +225,7 @@
   },
   {
    "id": "s11",
-   "start": 35.09,
+   "start": 33.04,
    "dur": 4.8,
    "src": "assets/footage/s7.mp4",
    "ms": 12.0,
@@ -236,7 +236,7 @@
   },
   {
    "id": "s12",
-   "start": 39.89,
+   "start": 37.84,
    "dur": 5.56,
    "src": "assets/footage/t11.mp4",
    "ms": 25.4,
@@ -247,7 +247,7 @@
   },
   {
    "id": "s13",
-   "start": 45.45,
+   "start": 43.4,
    "dur": 3.9,
    "src": "assets/footage/b17.mp4",
    "ms": 1.2,
@@ -270,97 +270,97 @@
   ],
   [
    "whoosh",
-   9.34,
+   9.0,
    0.35
   ],
   [
    "pop",
-   10.44,
+   10.1,
    0.35
   ],
   [
    "pop",
-   11.1,
+   10.76,
    0.35
   ],
   [
    "pop",
-   11.76,
+   11.42,
    0.35
   ],
   [
    "pop",
-   12.42,
-   0.35
-  ],
-  [
-   "notification",
-   17.6,
-   0.3
-  ],
-  [
-   "whoosh",
-   17.55,
-   0.35
-  ],
-  [
-   "pop",
-   19.05,
-   0.3
-  ],
-  [
-   "pop",
-   19.85,
-   0.3
-  ],
-  [
-   "pop",
-   20.65,
-   0.3
-  ],
-  [
-   "pop",
-   21.45,
-   0.3
-  ],
-  [
-   "whoosh",
-   30.43,
+   12.08,
    0.35
   ],
   [
    "notification",
-   35.74,
+   17.26,
    0.3
   ],
   [
    "whoosh",
-   35.19,
+   17.21,
+   0.35
+  ],
+  [
+   "pop",
+   18.71,
+   0.3
+  ],
+  [
+   "pop",
+   19.51,
+   0.3
+  ],
+  [
+   "pop",
+   20.31,
+   0.3
+  ],
+  [
+   "pop",
+   21.11,
+   0.3
+  ],
+  [
+   "whoosh",
+   28.54,
    0.35
   ],
   [
    "notification",
-   40.14,
+   33.69,
+   0.3
+  ],
+  [
+   "whoosh",
+   33.14,
+   0.35
+  ],
+  [
+   "notification",
+   38.09,
    0.35
   ],
   [
    "impact-bass-1",
-   40.54,
+   38.49,
    0.35
   ],
   [
    "click-soft",
-   40.99,
+   38.94,
    0.55
   ],
   [
    "pop",
-   47.4,
+   45.35,
    0.4
   ],
   [
    "click-soft",
-   47.9,
+   45.85,
    0.5
   ]
  ],
@@ -370,7 +370,7 @@
    0
   ],
   [
-   49.35,
+   47.3,
    0
   ]
  ],
@@ -382,13 +382,13 @@
    0
   ],
   [
-   15.64,
+   15.3,
    "punch",
    1.13,
    0
   ],
   [
-   26.23,
+   24.34,
    "punch",
    1.13,
    0
@@ -412,49 +412,49 @@
    0
   ],
   [
-   9.24,
+   8.9,
    "set",
    1.1,
    0
   ],
   [
-   15.64,
+   15.3,
    "set",
    1.0,
    0
   ],
   [
-   17.45,
+   17.11,
    "set",
    1.07,
    0
   ],
   [
-   25.93,
+   24.04,
    "set",
    1.03,
    0
   ],
   [
-   30.33,
+   28.44,
    "set",
    1.1,
    0
   ],
   [
-   35.09,
+   33.04,
    "set",
    1.0,
    0
   ],
   [
-   39.89,
+   37.84,
    "set",
    1.07,
    0
   ],
   [
-   45.45,
+   43.4,
    "set",
    1.03,
    0
