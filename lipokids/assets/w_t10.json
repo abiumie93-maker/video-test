@@ -1,0 +1,450 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | AMX_INT8 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "medium",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/root/.cache/hyperframes/whisper/models/ggml-medium.bin",
+		"language": "ms",
+		"translate": false
+	},
+	"result": {
+		"language": "ms"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,410"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 410
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,410",
+				"to": "00:00:01,830"
+			},
+			"offsets": {
+				"from": 410,
+				"to": 1830
+			},
+			"text": " So"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,830",
+				"to": "00:00:02,550"
+			},
+			"offsets": {
+				"from": 1830,
+				"to": 2550
+			},
+			"text": " it's"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,550",
+				"to": "00:00:03,040"
+			},
+			"offsets": {
+				"from": 2550,
+				"to": 3040
+			},
+			"text": " time"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,040",
+				"to": "00:00:03,420"
+			},
+			"offsets": {
+				"from": 3040,
+				"to": 3420
+			},
+			"text": " for"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,420",
+				"to": "00:00:03,950"
+			},
+			"offsets": {
+				"from": 3420,
+				"to": 3950
+			},
+			"text": " LiPo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,950",
+				"to": "00:00:04,730"
+			},
+			"offsets": {
+				"from": 3950,
+				"to": 4730
+			},
+			"text": " Kids."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,730",
+				"to": "00:00:05,050"
+			},
+			"offsets": {
+				"from": 4730,
+				"to": 5050
+			},
+			"text": " LiPo"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,050",
+				"to": "00:00:05,420"
+			},
+			"offsets": {
+				"from": 5050,
+				"to": 5420
+			},
+			"text": " Kids"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,420",
+				"to": "00:00:05,540"
+			},
+			"offsets": {
+				"from": 5420,
+				"to": 5540
+			},
+			"text": " ni"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,540",
+				"to": "00:00:05,960"
+			},
+			"offsets": {
+				"from": 5540,
+				"to": 5960
+			},
+			"text": " untuk"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,960",
+				"to": "00:00:06,800"
+			},
+			"offsets": {
+				"from": 5960,
+				"to": 6800
+			},
+			"text": " anak-anak."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,800",
+				"to": "00:00:07,100"
+			},
+			"offsets": {
+				"from": 6800,
+				"to": 7100
+			},
+			"text": " So"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,100",
+				"to": "00:00:07,560"
+			},
+			"offsets": {
+				"from": 7100,
+				"to": 7560
+			},
+			"text": " dia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,560",
+				"to": "00:00:07,680"
+			},
+			"offsets": {
+				"from": 7560,
+				"to": 7680
+			},
+			"text": " pun"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,680",
+				"to": "00:00:08,220"
+			},
+			"offsets": {
+				"from": 7680,
+				"to": 8220
+			},
+			"text": " dalam"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,220",
+				"to": "00:00:08,880"
+			},
+			"offsets": {
+				"from": 8220,
+				"to": 8880
+			},
+			"text": " bentuk"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,880",
+				"to": "00:00:09,350"
+			},
+			"offsets": {
+				"from": 8880,
+				"to": 9350
+			},
+			"text": " sici"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,350",
+				"to": "00:00:09,800"
+			},
+			"offsets": {
+				"from": 9350,
+				"to": 9800
+			},
+			"text": " juga."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,800",
+				"to": "00:00:10,100"
+			},
+			"offsets": {
+				"from": 9800,
+				"to": 10100
+			},
+			"text": " Dan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,100",
+				"to": "00:00:10,520"
+			},
+			"offsets": {
+				"from": 10100,
+				"to": 10520
+			},
+			"text": " dia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,520",
+				"to": "00:00:10,970"
+			},
+			"offsets": {
+				"from": 10520,
+				"to": 10970
+			},
+			"text": " sedap."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,970",
+				"to": "00:00:11,190"
+			},
+			"offsets": {
+				"from": 10970,
+				"to": 11190
+			},
+			"text": " Dia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,190",
+				"to": "00:00:12,000"
+			},
+			"offsets": {
+				"from": 11190,
+				"to": 12000
+			},
+			"text": " rasa..."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,000",
+				"to": "00:00:12,320"
+			},
+			"offsets": {
+				"from": 12000,
+				"to": 12320
+			},
+			"text": " Rasa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,320",
+				"to": "00:00:12,450"
+			},
+			"offsets": {
+				"from": 12320,
+				"to": 12450
+			},
+			"text": " apa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,450",
+				"to": "00:00:12,800"
+			},
+			"offsets": {
+				"from": 12450,
+				"to": 12800
+			},
+			"text": " ya?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,800",
+				"to": "00:00:13,100"
+			},
+			"offsets": {
+				"from": 12800,
+				"to": 13100
+			},
+			"text": " Rasa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,100",
+				"to": "00:00:13,630"
+			},
+			"offsets": {
+				"from": 13100,
+				"to": 13630
+			},
+			"text": " buah-buah"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,630",
+				"to": "00:00:13,970"
+			},
+			"offsets": {
+				"from": 13630,
+				"to": 13970
+			},
+			"text": " ya?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,970",
+				"to": "00:00:14,350"
+			},
+			"offsets": {
+				"from": 13970,
+				"to": 14350
+			},
+			"text": " Yang"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,350",
+				"to": "00:00:14,800"
+			},
+			"offsets": {
+				"from": 14350,
+				"to": 14800
+			},
+			"text": " ni."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,800",
+				"to": "00:00:15,040"
+			},
+			"offsets": {
+				"from": 14800,
+				"to": 15040
+			},
+			"text": " Rasa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,040",
+				"to": "00:00:15,800"
+			},
+			"offsets": {
+				"from": 15040,
+				"to": 15800
+			},
+			"text": " buah-buah."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,800",
+				"to": "00:00:16,560"
+			},
+			"offsets": {
+				"from": 15800,
+				"to": 16560
+			},
+			"text": " Dia"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,560",
+				"to": "00:00:17,030"
+			},
+			"offsets": {
+				"from": 16560,
+				"to": 17030
+			},
+			"text": " ada"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,030",
+				"to": "00:00:18,350"
+			},
+			"offsets": {
+				"from": 17030,
+				"to": 18350
+			},
+			"text": " buah"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,350",
+				"to": "00:00:19,800"
+			},
+			"offsets": {
+				"from": 18350,
+				"to": 19800
+			},
+			"text": " broccoli."
+		}
+	]
+}

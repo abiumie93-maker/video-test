@@ -1,0 +1,769 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | AMX_INT8 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "medium",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/root/.cache/hyperframes/whisper/models/ggml-medium.bin",
+		"language": "ms",
+		"translate": false
+	},
+	"result": {
+		"language": "ms"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,250"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 250
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,250",
+				"to": "00:00:00,720"
+			},
+			"offsets": {
+				"from": 250,
+				"to": 720
+			},
+			"text": " It's"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,720",
+				"to": "00:00:01,440"
+			},
+			"offsets": {
+				"from": 720,
+				"to": 1440
+			},
+			"text": " time"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,440",
+				"to": "00:00:01,990"
+			},
+			"offsets": {
+				"from": 1440,
+				"to": 1990
+			},
+			"text": " for"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,990",
+				"to": "00:00:02,470"
+			},
+			"offsets": {
+				"from": 1990,
+				"to": 2470
+			},
+			"text": " Life"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,470",
+				"to": "00:00:02,830"
+			},
+			"offsets": {
+				"from": 2470,
+				"to": 2830
+			},
+			"text": " for"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,830",
+				"to": "00:00:03,300"
+			},
+			"offsets": {
+				"from": 2830,
+				"to": 3300
+			},
+			"text": " Kids"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,300",
+				"to": "00:00:03,660"
+			},
+			"offsets": {
+				"from": 3300,
+				"to": 3660
+			},
+			"text": " and"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,660",
+				"to": "00:00:04,130"
+			},
+			"offsets": {
+				"from": 3660,
+				"to": 4130
+			},
+			"text": " Life"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,130",
+				"to": "00:00:04,500"
+			},
+			"offsets": {
+				"from": 4130,
+				"to": 4500
+			},
+			"text": " for"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,500",
+				"to": "00:00:05,150"
+			},
+			"offsets": {
+				"from": 4500,
+				"to": 5150
+			},
+			"text": " City."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,150",
+				"to": "00:00:05,300"
+			},
+			"offsets": {
+				"from": 5150,
+				"to": 5300
+			},
+			"text": " Jom"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,300",
+				"to": "00:00:05,510"
+			},
+			"offsets": {
+				"from": 5300,
+				"to": 5510
+			},
+			"text": " kita"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,510",
+				"to": "00:00:05,960"
+			},
+			"offsets": {
+				"from": 5510,
+				"to": 5960
+			},
+			"text": " makan."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,960",
+				"to": "00:00:06,210"
+			},
+			"offsets": {
+				"from": 5960,
+				"to": 6210
+			},
+			"text": " Hai"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,210",
+				"to": "00:00:06,930"
+			},
+			"offsets": {
+				"from": 6210,
+				"to": 6930
+			},
+			"text": " parents,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,930",
+				"to": "00:00:07,590"
+			},
+			"offsets": {
+				"from": 6930,
+				"to": 7590
+			},
+			"text": " sekarang"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,590",
+				"to": "00:00:07,820"
+			},
+			"offsets": {
+				"from": 7590,
+				"to": 7820
+			},
+			"text": " dah"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,820",
+				"to": "00:00:08,440"
+			},
+			"offsets": {
+				"from": 7820,
+				"to": 8440
+			},
+			"text": " gajikan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,440",
+				"to": "00:00:08,830"
+			},
+			"offsets": {
+				"from": 8440,
+				"to": 8830
+			},
+			"text": " apa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,830",
+				"to": "00:00:09,530"
+			},
+			"offsets": {
+				"from": 8830,
+				"to": 9530
+			},
+			"text": " lagi."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,530",
+				"to": "00:00:09,870"
+			},
+			"offsets": {
+				"from": 9530,
+				"to": 9870
+			},
+			"text": " Jomlah"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,870",
+				"to": "00:00:10,560"
+			},
+			"offsets": {
+				"from": 9870,
+				"to": 10560
+			},
+			"text": " cepat-cepat"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,560",
+				"to": "00:00:11,040"
+			},
+			"offsets": {
+				"from": 10560,
+				"to": 11040
+			},
+			"text": " grab"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,040",
+				"to": "00:00:11,440"
+			},
+			"offsets": {
+				"from": 11040,
+				"to": 11440
+			},
+			"text": " blaposoma"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,440",
+				"to": "00:00:12,190"
+			},
+			"offsets": {
+				"from": 11440,
+				"to": 12190
+			},
+			"text": " vitamin"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,190",
+				"to": "00:00:12,640"
+			},
+			"offsets": {
+				"from": 12190,
+				"to": 12640
+			},
+			"text": " C."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,640",
+				"to": "00:00:13,080"
+			},
+			"offsets": {
+				"from": 12640,
+				"to": 13080
+			},
+			"text": " Untuk"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,080",
+				"to": "00:00:13,410"
+			},
+			"offsets": {
+				"from": 13080,
+				"to": 13410
+			},
+			"text": " mami"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,410",
+				"to": "00:00:13,840"
+			},
+			"offsets": {
+				"from": 13410,
+				"to": 13840
+			},
+			"text": " sebab"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,840",
+				"to": "00:00:14,270"
+			},
+			"offsets": {
+				"from": 13840,
+				"to": 14270
+			},
+			"text": " ada,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,270",
+				"to": "00:00:14,710"
+			},
+			"offsets": {
+				"from": 14270,
+				"to": 14710
+			},
+			"text": " untuk"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,710",
+				"to": "00:00:15,140"
+			},
+			"offsets": {
+				"from": 14710,
+				"to": 15140
+			},
+			"text": " dadis"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,140",
+				"to": "00:00:15,400"
+			},
+			"offsets": {
+				"from": 15140,
+				"to": 15400
+			},
+			"text": " pun"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,400",
+				"to": "00:00:15,840"
+			},
+			"offsets": {
+				"from": 15400,
+				"to": 15840
+			},
+			"text": " ada,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,840",
+				"to": "00:00:16,270"
+			},
+			"offsets": {
+				"from": 15840,
+				"to": 16270
+			},
+			"text": " untuk"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,270",
+				"to": "00:00:16,640"
+			},
+			"offsets": {
+				"from": 16270,
+				"to": 16640
+			},
+			"text": " anak"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,640",
+				"to": "00:00:16,880"
+			},
+			"offsets": {
+				"from": 16640,
+				"to": 16880
+			},
+			"text": " pun"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,880",
+				"to": "00:00:17,570"
+			},
+			"offsets": {
+				"from": 16880,
+				"to": 17570
+			},
+			"text": " ada."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,570",
+				"to": "00:00:17,790"
+			},
+			"offsets": {
+				"from": 17570,
+				"to": 17790
+			},
+			"text": " So"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,790",
+				"to": "00:00:18,130"
+			},
+			"offsets": {
+				"from": 17790,
+				"to": 18130
+			},
+			"text": " apa"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,130",
+				"to": "00:00:18,640"
+			},
+			"offsets": {
+				"from": 18130,
+				"to": 18640
+			},
+			"text": " lagi?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,640",
+				"to": "00:00:18,970"
+			},
+			"offsets": {
+				"from": 18640,
+				"to": 18970
+			},
+			"text": " Tahu"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,970",
+				"to": "00:00:19,210"
+			},
+			"offsets": {
+				"from": 18970,
+				"to": 19210
+			},
+			"text": " tak"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,210",
+				"to": "00:00:19,980"
+			},
+			"offsets": {
+				"from": 19210,
+				"to": 19980
+			},
+			"text": " kesihatan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,980",
+				"to": "00:00:20,150"
+			},
+			"offsets": {
+				"from": 19980,
+				"to": 20150
+			},
+			"text": " ni"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,150",
+				"to": "00:00:20,650"
+			},
+			"offsets": {
+				"from": 20150,
+				"to": 20650
+			},
+			"text": " memang"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,650",
+				"to": "00:00:21,800"
+			},
+			"offsets": {
+				"from": 20650,
+				"to": 21800
+			},
+			"text": " investment."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,800",
+				"to": "00:00:22,070"
+			},
+			"offsets": {
+				"from": 21800,
+				"to": 22070
+			},
+			"text": " Tak"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,070",
+				"to": "00:00:22,430"
+			},
+			"offsets": {
+				"from": 22070,
+				"to": 22430
+			},
+			"text": " rugi"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,430",
+				"to": "00:00:23,160"
+			},
+			"offsets": {
+				"from": 22430,
+				"to": 23160
+			},
+			"text": " langsung"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,160",
+				"to": "00:00:23,390"
+			},
+			"offsets": {
+				"from": 23160,
+				"to": 23390
+			},
+			"text": " kalau"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,390",
+				"to": "00:00:23,680"
+			},
+			"offsets": {
+				"from": 23390,
+				"to": 23680
+			},
+			"text": " korang"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,680",
+				"to": "00:00:24,380"
+			},
+			"offsets": {
+				"from": 23680,
+				"to": 24380
+			},
+			"text": " invest"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,380",
+				"to": "00:00:24,870"
+			},
+			"offsets": {
+				"from": 24380,
+				"to": 24870
+			},
+			"text": " duit"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,870",
+				"to": "00:00:25,100"
+			},
+			"offsets": {
+				"from": 24870,
+				"to": 25100
+			},
+			"text": " korang"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,100",
+				"to": "00:00:25,360"
+			},
+			"offsets": {
+				"from": 25100,
+				"to": 25360
+			},
+			"text": " tu"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,360",
+				"to": "00:00:25,780"
+			},
+			"offsets": {
+				"from": 25360,
+				"to": 25780
+			},
+			"text": " untuk"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,780",
+				"to": "00:00:26,840"
+			},
+			"offsets": {
+				"from": 25780,
+				"to": 26840
+			},
+			"text": " kesihatan."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,840",
+				"to": "00:00:27,090"
+			},
+			"offsets": {
+				"from": 26840,
+				"to": 27090
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,090",
+				"to": "00:00:27,540"
+			},
+			"offsets": {
+				"from": 27090,
+				"to": 27540
+			},
+			"text": " Keluar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,540",
+				"to": "00:00:28,360"
+			},
+			"offsets": {
+				"from": 27540,
+				"to": 28360
+			},
+			"text": " glitter"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,360",
+				"to": "00:00:28,840"
+			},
+			"offsets": {
+				"from": 28360,
+				"to": 28840
+			},
+			"text": " saya"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,840",
+				"to": "00:00:29,150"
+			},
+			"offsets": {
+				"from": 28840,
+				"to": 29150
+			},
+			"text": " Sila"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,150",
+				"to": "00:00:29,780"
+			},
+			"offsets": {
+				"from": 29150,
+				"to": 29780
+			},
+			"text": " dapatkan"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,780",
+				"to": "00:00:30,310"
+			},
+			"offsets": {
+				"from": 29780,
+				"to": 30310
+			},
+			"text": " dikabar"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,310",
+				"to": "00:00:30,840"
+			},
+			"offsets": {
+				"from": 30310,
+				"to": 30840
+			},
+			"text": " kuning"
+		}
+	]
+}

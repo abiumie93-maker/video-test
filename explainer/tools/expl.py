@@ -159,7 +159,7 @@ class Expl:
     def section(self, num, lines, t0, t1, color="gd", blur=True):
         i = self.uid("sc")
         ls = "".join(f'<span id="{i}_{k}" class="t {color}">{txt}</span>' for k, (txt, _) in enumerate(lines))
-        self.HTML.append(f'      <div id="{i}" class="sec"><span id="{i}_n" class="n">{num})</span>{ls}</div>')
+        self.HTML.append(f'      <div id="{i}" class="sec"><span id="{i}_n" class="n">{num if isinstance(num, str) else f"{num})"}</span>{ls}</div>')
         if blur:
             self.A(f'tl.to("#cam", {{filter:"blur(18px) brightness(.85)", duration:.16, ease:"power2.out"}}, {r3(t0 - .1)});')
             self.A(f'tl.to("#cam", {{filter:"blur(0px) brightness(1)", duration:.55, ease:"power2.inOut"}}, {r3(t0 + .45)});')
@@ -193,9 +193,10 @@ class Expl:
         self.A(f'tl.fromTo("#{sid}", {{scale:1}}, {{scale:{push}, duration:{r3(t1 - t0)}, ease:"none"}}, {r3(t0)});')
         self.A(f'tl.to("#{sid}", {{opacity:0, duration:.25}}, {r3(t1 - .25)});')
         # the speaker cutout, piece by piece over the talk shots under this window
-        talk = f"assets/footage/{self.talk}.mp4"
+        talks = [self.talk] if isinstance(self.talk, str) else list(self.talk)
         for s in E.shots:
-            if s.get("layer", 0) != 0 or s["src"] != talk:
+            clip = os.path.basename(s["src"])[:-4]
+            if s.get("layer", 0) != 0 or clip not in talks or not s["src"].endswith(".mp4"):
                 continue
             a, b = max(t0, s["start"]), min(t1, s["start"] + s["dur"])
             if b - a < .04:
@@ -203,8 +204,8 @@ class Expl:
             sa = s["ms"] + (a - s["start"])
             ca = round(max(0, sa - .3), 1)
             cb = round(sa + (b - a) + .3, 1)
-            self.cut_req.append((self.talk, ca, cb))
-            E.shot(a, b - a, f"assets/footage/{self.talk}_cut_{ca:g}.webm", sa - ca, kind="video", layer=2)
+            self.cut_req.append((clip, ca, cb))
+            E.shot(a, b - a, f"assets/footage/{clip}_cut_{ca:g}.webm", sa - ca, kind="video", layer=2, style=s["style"])
         return sid
 
     def make_cutouts(self):

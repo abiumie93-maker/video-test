@@ -15,3 +15,6 @@ tools/models/
 snap/
 assets/footage/
 assets/a16_*.wav
+renders_all.log
+v*/mix_raw.wav
+v*/mix.wav
