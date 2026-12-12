@@ -1,0 +1,9 @@
+raw/
+renders/
+assets/footage/
+assets/a_*.wav
+assets/a16_*.wav
+v*/mix_raw.wav
+v*/mix.wav
+__pycache__/
+ids.txt
