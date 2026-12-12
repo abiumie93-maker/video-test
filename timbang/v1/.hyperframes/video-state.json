@@ -709,5 +709,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "436fefe8-a688-4632-a07f-daae749e3b34",
+      "completedAt": 1797055264653,
+      "output": "/home/user/video-test/timbang/renders/work_v1.mp4",
+      "status": "completed",
+      "revision": "f5840252-08f1-479b-9da0-81e7823cfab0"
+    },
+    "retainedRevisions": [
+      "f5840252-08f1-479b-9da0-81e7823cfab0"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }

@@ -767,5 +767,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "eeaa0211-ebf3-4955-a395-ebe88049d971",
+      "completedAt": 1797055815729,
+      "output": "/home/user/video-test/timbang/renders/work_v3.mp4",
+      "status": "completed",
+      "revision": "38a0bee3-a4b5-4b1c-9025-20e6c7a945f5"
+    },
+    "retainedRevisions": [
+      "38a0bee3-a4b5-4b1c-9025-20e6c7a945f5"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
