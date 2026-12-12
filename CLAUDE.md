@@ -53,6 +53,9 @@ Cakap dengan pengguna dalam Bahasa Melayu santai ("awak/korang"). Dalam teks skr
   TikTok hanya benarkan bunyi dari **Commercial Music Library** dia untuk post affiliate. Jadi untuk video beg kuning,
   hantar **SATU fail sahaja: TANPA MUZIK** (`NOMUSIC=1 python3 tools/mix.py vN render.mp4 out.mp4`: suara + SFX sahaja;
   pengguna: "Tak nak yang ada music.. Hantar 1 je"). Kalau perlu muzik, pengguna tambah sendiri dalam app dari "Commercial sounds".
+- **DEFAULT SEMUA VIDEO = TANPA MUZIK** (2026-12-12, video Timbang: "Tak payah letak sound music.. Susah aku nak letak video
+  beg kuning"). Walaupun pengguna minta "letak lagu", dia post semua video dengan beg kuning, jadi TikTok mute muzik CC0.
+  Sentiasa `NOMUSIC=1` (suara + SFX). Kalau pengguna minta muzik, ingatkan dia dulu yang TikTok akan mute post beg kuning.
 
 ---
 
