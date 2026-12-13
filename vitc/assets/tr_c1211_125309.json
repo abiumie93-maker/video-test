@@ -1,0 +1,50 @@
+[
+  {
+    "text": "Sari",
+    "start": 0.12,
+    "end": 0.94,
+    "id": "w0"
+  },
+  {
+    "text": "kata",
+    "start": 0.94,
+    "end": 1.88,
+    "id": "w1"
+  },
+  {
+    "text": "by",
+    "start": 1.88,
+    "end": 2.35,
+    "id": "w2"
+  },
+  {
+    "text": "Anwar",
+    "start": 2.35,
+    "end": 3.53,
+    "id": "w3"
+  },
+  {
+    "text": "Hashim",
+    "start": 3.53,
+    "end": 5,
+    "id": "w4"
+  },
+  {
+    "text": "Mediacorp",
+    "start": 5,
+    "end": 15.18,
+    "id": "w5"
+  },
+  {
+    "text": "Pte",
+    "start": 15.18,
+    "end": 18.58,
+    "id": "w6"
+  },
+  {
+    "text": "Ltd",
+    "start": 18.58,
+    "end": 21.99,
+    "id": "w7"
+  }
+]
