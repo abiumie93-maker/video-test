@@ -56,6 +56,9 @@ Cakap dengan pengguna dalam Bahasa Melayu santai ("awak/korang"). Dalam teks skr
 - **DEFAULT SEMUA VIDEO = TANPA MUZIK** (2026-12-12, video Timbang: "Tak payah letak sound music.. Susah aku nak letak video
   beg kuning"). Walaupun pengguna minta "letak lagu", dia post semua video dengan beg kuning, jadi TikTok mute muzik CC0.
   Sentiasa `NOMUSIC=1` (suara + SFX). Kalau pengguna minta muzik, ingatkan dia dulu yang TikTok akan mute post beg kuning.
+- **Kalau pengguna minta "muzik original (tak kena mute)"** (2026-12-13, video sikat GOKOCO): jangan guna trek luar langsung.
+  Jana muzik sendiri dengan `sikat/tools/music.py` (sintesis numpy: keys, bass, dram, pluck; tiada sampel). Tiada rakaman
+  pihak ketiga, jadi TikTok tak jumpa padanan bunyi. Mix dengan `NOMUSIC= bash tools/fin.sh ...` (~0.13 bawah suara).
 
 ---
 
