@@ -1,0 +1,842 @@
+[
+  {
+    "text": "korang",
+    "start": 0.12,
+    "end": 0.36,
+    "id": "w0"
+  },
+  {
+    "text": "mesti",
+    "start": 0.36,
+    "end": 0.67,
+    "id": "w1"
+  },
+  {
+    "text": "geram",
+    "start": 0.67,
+    "end": 0.97,
+    "id": "w2"
+  },
+  {
+    "text": "kan,",
+    "start": 0.97,
+    "end": 1.27,
+    "id": "w3"
+  },
+  {
+    "text": "bila",
+    "start": 1.27,
+    "end": 1.34,
+    "id": "w4"
+  },
+  {
+    "text": "korang",
+    "start": 1.41,
+    "end": 1.63,
+    "id": "w5"
+  },
+  {
+    "text": "dah",
+    "start": 1.63,
+    "end": 1.74,
+    "id": "w6"
+  },
+  {
+    "text": "pasang",
+    "start": 1.74,
+    "end": 1.99,
+    "id": "w7"
+  },
+  {
+    "text": "outdoor",
+    "start": 2.01,
+    "end": 2.31,
+    "id": "w8"
+  },
+  {
+    "text": "floor",
+    "start": 2.41,
+    "end": 2.65,
+    "id": "w9"
+  },
+  {
+    "text": "deck",
+    "start": 2.65,
+    "end": 2.82,
+    "id": "w10"
+  },
+  {
+    "text": "hujung",
+    "start": 3.02,
+    "end": 3.35,
+    "id": "w11"
+  },
+  {
+    "text": "tu",
+    "start": 3.35,
+    "end": 3.48,
+    "id": "w12"
+  },
+  {
+    "text": "nampak",
+    "start": 3.54,
+    "end": 3.94,
+    "id": "w13"
+  },
+  {
+    "text": "tak",
+    "start": 3.94,
+    "end": 4.16,
+    "id": "w14"
+  },
+  {
+    "text": "cantik",
+    "start": 4.16,
+    "end": 4.64,
+    "id": "w15"
+  },
+  {
+    "text": "sebab",
+    "start": 4.64,
+    "end": 4.99,
+    "id": "w16"
+  },
+  {
+    "text": "ada",
+    "start": 4.99,
+    "end": 5.2,
+    "id": "w17"
+  },
+  {
+    "text": "gigi-gigi",
+    "start": 5.2,
+    "end": 5.72,
+    "id": "w18"
+  },
+  {
+    "text": "ni",
+    "start": 5.91,
+    "end": 6.02,
+    "id": "w19"
+  },
+  {
+    "text": "so",
+    "start": 6.14,
+    "end": 6.18,
+    "id": "w20"
+  },
+  {
+    "text": "sebab",
+    "start": 6.33,
+    "end": 6.58,
+    "id": "w21"
+  },
+  {
+    "text": "tu",
+    "start": 6.58,
+    "end": 6.73,
+    "id": "w22"
+  },
+  {
+    "text": "jugalah,",
+    "start": 6.76,
+    "end": 7.36,
+    "id": "w23"
+  },
+  {
+    "text": "korang",
+    "start": 7.43,
+    "end": 7.69,
+    "id": "w24"
+  },
+  {
+    "text": "kena",
+    "start": 7.74,
+    "end": 7.95,
+    "id": "w25"
+  },
+  {
+    "text": "dapatkan",
+    "start": 7.95,
+    "end": 8.32,
+    "id": "w26"
+  },
+  {
+    "text": "penutup",
+    "start": 8.43,
+    "end": 8.84,
+    "id": "w27"
+  },
+  {
+    "text": "gigi-gigi",
+    "start": 9.03,
+    "end": 9.65,
+    "id": "w28"
+  },
+  {
+    "text": "ni",
+    "start": 9.74,
+    "end": 9.86,
+    "id": "w29"
+  },
+  {
+    "text": "yang",
+    "start": 9.86,
+    "end": 10.24,
+    "id": "w30"
+  },
+  {
+    "text": "dekat",
+    "start": 10.24,
+    "end": 10.51,
+    "id": "w31"
+  },
+  {
+    "text": "hujung",
+    "start": 10.56,
+    "end": 10.92,
+    "id": "w32"
+  },
+  {
+    "text": "sini,",
+    "start": 10.92,
+    "end": 11.4,
+    "id": "w33"
+  },
+  {
+    "text": "edges",
+    "start": 11.4,
+    "end": 11.81,
+    "id": "w34"
+  },
+  {
+    "text": "dia",
+    "start": 11.81,
+    "end": 12.06,
+    "id": "w35"
+  },
+  {
+    "text": "bila",
+    "start": 12.12,
+    "end": 12.3,
+    "id": "w36"
+  },
+  {
+    "text": "korang",
+    "start": 12.38,
+    "end": 12.64,
+    "id": "w37"
+  },
+  {
+    "text": "tutup",
+    "start": 12.7,
+    "end": 12.96,
+    "id": "w38"
+  },
+  {
+    "text": "nanti,",
+    "start": 12.96,
+    "end": 13.41,
+    "id": "w39"
+  },
+  {
+    "text": "bila",
+    "start": 13.47,
+    "end": 13.62,
+    "id": "w40"
+  },
+  {
+    "text": "korang",
+    "start": 13.62,
+    "end": 13.91,
+    "id": "w41"
+  },
+  {
+    "text": "pasang,",
+    "start": 13.94,
+    "end": 14.37,
+    "id": "w42"
+  },
+  {
+    "text": "korang",
+    "start": 14.47,
+    "end": 14.74,
+    "id": "w43"
+  },
+  {
+    "text": "tutup",
+    "start": 14.74,
+    "end": 15.06,
+    "id": "w44"
+  },
+  {
+    "text": "dia",
+    "start": 15.18,
+    "end": 15.26,
+    "id": "w45"
+  },
+  {
+    "text": "akan",
+    "start": 15.38,
+    "end": 15.53,
+    "id": "w46"
+  },
+  {
+    "text": "jadi",
+    "start": 15.53,
+    "end": 15.78,
+    "id": "w47"
+  },
+  {
+    "text": "kemas",
+    "start": 15.8,
+    "end": 16.13,
+    "id": "w48"
+  },
+  {
+    "text": "macam",
+    "start": 16.13,
+    "end": 16.4,
+    "id": "w49"
+  },
+  {
+    "text": "ni",
+    "start": 16.47,
+    "end": 16.6,
+    "id": "w50"
+  },
+  {
+    "text": "ye",
+    "start": 16.6,
+    "end": 16.73,
+    "id": "w51"
+  },
+  {
+    "text": "guys",
+    "start": 16.73,
+    "end": 17.05,
+    "id": "w52"
+  },
+  {
+    "text": "haa",
+    "start": 17.22,
+    "end": 17.41,
+    "id": "w53"
+  },
+  {
+    "text": "macam",
+    "start": 17.41,
+    "end": 18,
+    "id": "w54"
+  },
+  {
+    "text": "tu,",
+    "start": 18,
+    "end": 18.35,
+    "id": "w55"
+  },
+  {
+    "text": "so",
+    "start": 18.35,
+    "end": 18.41,
+    "id": "w56"
+  },
+  {
+    "text": "ye",
+    "start": 18.47,
+    "end": 18.53,
+    "id": "w57"
+  },
+  {
+    "text": "ni",
+    "start": 18.53,
+    "end": 18.62,
+    "id": "w58"
+  },
+  {
+    "text": "korang",
+    "start": 18.62,
+    "end": 18.88,
+    "id": "w59"
+  },
+  {
+    "text": "hanya",
+    "start": 18.88,
+    "end": 19.11,
+    "id": "w60"
+  },
+  {
+    "text": "pasang",
+    "start": 19.11,
+    "end": 19.37,
+    "id": "w61"
+  },
+  {
+    "text": "dekat",
+    "start": 19.46,
+    "end": 19.59,
+    "id": "w62"
+  },
+  {
+    "text": "hujung",
+    "start": 19.59,
+    "end": 19.88,
+    "id": "w63"
+  },
+  {
+    "text": "dengan",
+    "start": 20.07,
+    "end": 20.33,
+    "id": "w64"
+  },
+  {
+    "text": "hujung",
+    "start": 20.33,
+    "end": 20.69,
+    "id": "w65"
+  },
+  {
+    "text": "sekali",
+    "start": 20.78,
+    "end": 21.13,
+    "id": "w66"
+  },
+  {
+    "text": "hujung",
+    "start": 21.28,
+    "end": 21.55,
+    "id": "w67"
+  },
+  {
+    "text": "dengan",
+    "start": 21.55,
+    "end": 21.95,
+    "id": "w68"
+  },
+  {
+    "text": "hujung",
+    "start": 21.95,
+    "end": 22.33,
+    "id": "w69"
+  },
+  {
+    "text": "sekali",
+    "start": 22.33,
+    "end": 22.74,
+    "id": "w70"
+  },
+  {
+    "text": "je",
+    "start": 22.74,
+    "end": 22.9,
+    "id": "w71"
+  },
+  {
+    "text": "so",
+    "start": 22.9,
+    "end": 23.02,
+    "id": "w72"
+  },
+  {
+    "text": "bila",
+    "start": 23.02,
+    "end": 23.25,
+    "id": "w73"
+  },
+  {
+    "text": "korang",
+    "start": 23.25,
+    "end": 23.6,
+    "id": "w74"
+  },
+  {
+    "text": "dah",
+    "start": 23.6,
+    "end": 23.78,
+    "id": "w75"
+  },
+  {
+    "text": "pasang",
+    "start": 23.78,
+    "end": 24.13,
+    "id": "w76"
+  },
+  {
+    "text": "nanti,",
+    "start": 24.13,
+    "end": 24.57,
+    "id": "w77"
+  },
+  {
+    "text": "dia",
+    "start": 24.57,
+    "end": 24.74,
+    "id": "w78"
+  },
+  {
+    "text": "akan",
+    "start": 24.74,
+    "end": 24.97,
+    "id": "w79"
+  },
+  {
+    "text": "nampak",
+    "start": 24.97,
+    "end": 25.2,
+    "id": "w80"
+  },
+  {
+    "text": "sangat",
+    "start": 25.31,
+    "end": 25.65,
+    "id": "w81"
+  },
+  {
+    "text": "kemas,",
+    "start": 25.65,
+    "end": 26.01,
+    "id": "w82"
+  },
+  {
+    "text": "dia",
+    "start": 26.05,
+    "end": 26.2,
+    "id": "w83"
+  },
+  {
+    "text": "akan",
+    "start": 26.2,
+    "end": 26.42,
+    "id": "w84"
+  },
+  {
+    "text": "nampak",
+    "start": 26.42,
+    "end": 26.73,
+    "id": "w85"
+  },
+  {
+    "text": "sangat",
+    "start": 26.74,
+    "end": 27.06,
+    "id": "w86"
+  },
+  {
+    "text": "cantik",
+    "start": 27.07,
+    "end": 27.44,
+    "id": "w87"
+  },
+  {
+    "text": "dan",
+    "start": 27.56,
+    "end": 27.65,
+    "id": "w88"
+  },
+  {
+    "text": "dia",
+    "start": 27.76,
+    "end": 27.86,
+    "id": "w89"
+  },
+  {
+    "text": "akan",
+    "start": 27.86,
+    "end": 28.14,
+    "id": "w90"
+  },
+  {
+    "text": "nampak",
+    "start": 28.14,
+    "end": 28.56,
+    "id": "w91"
+  },
+  {
+    "text": "sangat",
+    "start": 28.56,
+    "end": 28.99,
+    "id": "w92"
+  },
+  {
+    "text": "premium",
+    "start": 28.99,
+    "end": 29.49,
+    "id": "w93"
+  },
+  {
+    "text": "rumah",
+    "start": 29.49,
+    "end": 29.84,
+    "id": "w94"
+  },
+  {
+    "text": "korang",
+    "start": 29.85,
+    "end": 30.26,
+    "id": "w95"
+  },
+  {
+    "text": "haa",
+    "start": 30.48,
+    "end": 30.67,
+    "id": "w96"
+  },
+  {
+    "text": "macam",
+    "start": 30.67,
+    "end": 31.26,
+    "id": "w97"
+  },
+  {
+    "text": "ni,",
+    "start": 31.26,
+    "end": 31.6,
+    "id": "w98"
+  },
+  {
+    "text": "korang",
+    "start": 31.6,
+    "end": 31.84,
+    "id": "w99"
+  },
+  {
+    "text": "nampak",
+    "start": 31.84,
+    "end": 32.08,
+    "id": "w100"
+  },
+  {
+    "text": "ni,",
+    "start": 32.08,
+    "end": 32.35,
+    "id": "w101"
+  },
+  {
+    "text": "macam",
+    "start": 32.36,
+    "end": 32.78,
+    "id": "w102"
+  },
+  {
+    "text": "ni,",
+    "start": 32.78,
+    "end": 33.14,
+    "id": "w103"
+  },
+  {
+    "text": "macam",
+    "start": 33.34,
+    "end": 33.67,
+    "id": "w104"
+  },
+  {
+    "text": "ni",
+    "start": 33.67,
+    "end": 33.88,
+    "id": "w105"
+  },
+  {
+    "text": "dan",
+    "start": 34.2,
+    "end": 34.27,
+    "id": "w106"
+  },
+  {
+    "text": "macam",
+    "start": 34.27,
+    "end": 34.91,
+    "id": "w107"
+  },
+  {
+    "text": "ni",
+    "start": 34.91,
+    "end": 35.18,
+    "id": "w108"
+  },
+  {
+    "text": "haa",
+    "start": 35.3,
+    "end": 35.35,
+    "id": "w109"
+  },
+  {
+    "text": "nanti",
+    "start": 35.35,
+    "end": 35.64,
+    "id": "w110"
+  },
+  {
+    "text": "saya",
+    "start": 35.64,
+    "end": 35.88,
+    "id": "w111"
+  },
+  {
+    "text": "akan",
+    "start": 35.88,
+    "end": 36.12,
+    "id": "w112"
+  },
+  {
+    "text": "minta",
+    "start": 36.12,
+    "end": 36.41,
+    "id": "w113"
+  },
+  {
+    "text": "tolong",
+    "start": 36.41,
+    "end": 36.76,
+    "id": "w114"
+  },
+  {
+    "text": "wife",
+    "start": 36.76,
+    "end": 36.99,
+    "id": "w115"
+  },
+  {
+    "text": "saya",
+    "start": 36.99,
+    "end": 37.24,
+    "id": "w116"
+  },
+  {
+    "text": "pasang",
+    "start": 37.24,
+    "end": 37.48,
+    "id": "w117"
+  },
+  {
+    "text": "dekat",
+    "start": 37.59,
+    "end": 37.88,
+    "id": "w118"
+  },
+  {
+    "text": "luar",
+    "start": 37.88,
+    "end": 38.01,
+    "id": "w119"
+  },
+  {
+    "text": "rumah",
+    "start": 38.19,
+    "end": 38.48,
+    "id": "w120"
+  },
+  {
+    "text": "dan",
+    "start": 38.6,
+    "end": 38.63,
+    "id": "w121"
+  },
+  {
+    "text": "korang",
+    "start": 38.78,
+    "end": 38.93,
+    "id": "w122"
+  },
+  {
+    "text": "tengok",
+    "start": 38.93,
+    "end": 39.22,
+    "id": "w123"
+  },
+  {
+    "text": "kejadian",
+    "start": 39.23,
+    "end": 39.63,
+    "id": "w124"
+  },
+  {
+    "text": "dia,",
+    "start": 39.63,
+    "end": 39.98,
+    "id": "w125"
+  },
+  {
+    "text": "memang",
+    "start": 39.98,
+    "end": 40.45,
+    "id": "w126"
+  },
+  {
+    "text": "cantik",
+    "start": 40.47,
+    "end": 40.98,
+    "id": "w127"
+  },
+  {
+    "text": "so",
+    "start": 41.1,
+    "end": 41.11,
+    "id": "w128"
+  },
+  {
+    "text": "korang",
+    "start": 41.29,
+    "end": 41.51,
+    "id": "w129"
+  },
+  {
+    "text": "dah",
+    "start": 41.51,
+    "end": 41.7,
+    "id": "w130"
+  },
+  {
+    "text": "dapatkan,",
+    "start": 41.72,
+    "end": 42.43,
+    "id": "w131"
+  },
+  {
+    "text": "terus",
+    "start": 42.43,
+    "end": 42.81,
+    "id": "w132"
+  },
+  {
+    "text": "dekat",
+    "start": 42.81,
+    "end": 43.22,
+    "id": "w133"
+  },
+  {
+    "text": "bag",
+    "start": 43.22,
+    "end": 43.39,
+    "id": "w134"
+  },
+  {
+    "text": "kuning",
+    "start": 43.4,
+    "end": 43.76,
+    "id": "w135"
+  },
+  {
+    "text": "sementara",
+    "start": 43.76,
+    "end": 44.35,
+    "id": "w136"
+  },
+  {
+    "text": "tengah",
+    "start": 44.41,
+    "end": 44.76,
+    "id": "w137"
+  },
+  {
+    "text": "ada",
+    "start": 44.76,
+    "end": 44.96,
+    "id": "w138"
+  },
+  {
+    "text": "stok",
+    "start": 44.96,
+    "end": 45.28,
+    "id": "w139"
+  }
+]
