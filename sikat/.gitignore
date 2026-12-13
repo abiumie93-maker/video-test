@@ -8,3 +8,6 @@ v*/mix.wav
 __pycache__/
 ids.txt
 v*/mix_filter.txt
+sheets/
+snap/
+assets/music/*.wav
