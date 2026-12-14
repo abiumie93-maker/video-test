@@ -14,3 +14,7 @@ assets/music/*.wav
 keys.txt
 snap*/
 renders_all.log
+renders_pov.log
+snapP/
+snapQ/
+snapR/

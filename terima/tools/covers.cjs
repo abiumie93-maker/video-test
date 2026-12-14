@@ -42,9 +42,12 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
 
 // [name, bg, lift, pill, chrome, chromePx, yellow, yellowPx, polaroids [[img,label]x3], box html, chips [[icon,text]]]
 const C = [
-  ['KPJSeremban', 'f1', 120, 'ALHAMDULILLAH, DAH BOLEH BALIK', 'TERIMA KASIH', 124, 'KPJ SEREMBAN', 118,
+  ['TERIMAKASIH_KPJSeremban', 'f1', 120, 'ALHAMDULILLAH, DAH BOLEH BALIK', 'TERIMA KASIH', 124, 'KPJ SEREMBAN', 118,
     [['ot', 'HARI OPERASI', 'center 40%'], ['wife', 'ISTERI SAYA', 'center 40%'], ['nurse', 'WAD ANGGERIK', 'center 50%']],
     'Doktor, staff &amp; <b>isteri tersayang</b>', [['&#10003;', 'WAD ANGGERIK'], ['&#10003;', 'BILIK BEDAH']]],
+  ['POV_KPJSeremban', 'f2', 140, 'POV: 3 HARI DI WAD', 'OPERATION', 132, 'SAMPAI DISCHARGE', 90,
+    [['ot2', 'MASUK OT', 'center 40%'], ['wife', 'ISTERI SUAPKAN', 'center 40%'], ['walk', 'BELAJAR JALAN', 'center 30%']],
+    '9 &ndash; 11 Dis, <b>KPJ Seremban</b>', [['&#10003;', 'WAD ANGGERIK'], ['&#10003;', 'DISCHARGE']]],
 ];
 
 const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips]) => `
@@ -65,7 +68,7 @@ const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips]) => `
   for (const c of C) {
     await p.setContent(`<html><head><style>${css}</style></head><body>${body(c)}</body></html>`);
     await p.evaluate(() => document.fonts.ready);
-    const f = path.join(OUT, `TERIMAKASIH_${c[0]}_Cover.jpg`);
+    const f = path.join(OUT, `${c[0]}_Cover.jpg`);
     await p.screenshot({ path: f, type: 'jpeg', quality: 92 });
     console.log(f);
   }

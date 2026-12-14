@@ -13,3 +13,9 @@ Terima kasih yang tak terhingga kepada:
 
 Terima kasih juga keluarga & kawan-kawan yang tak putus mendoakan. Doakan saya cepat sembuh ya 🙏
 #terimakasih #KPJSeremban #wadanggerik #lepasoperasi #footandankle #prubsntakaful #isteri #alhamdulillah #fyp #khalidkacak
+
+## POV_KPJSeremban
+POV: 3 hari di Wad Anggerik, KPJ Seremban 🏥 Dari masuk wad, pakai baju OT, masuk bilik bedah, isteri suapkan makan, belajar jalan bertongkat... sampai DISCHARGE 🤲
+
+Alhamdulillah semua dipermudahkan. Terima kasih semua yang jaga & doakan ❤️
+#POV #KPJSeremban #wadanggerik #operation #discharge #lepasoperasi #hospitallife #isteri #alhamdulillah #fyp #khalidkacak
