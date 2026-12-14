@@ -5,8 +5,8 @@ Assoc. Prof. Dr. Syah Irwan (Pakar Bedah, Foot & Ankle Surgeon), Assoc. Prof. Dr
 Staff Wad Anggerik, seluruh warga KPJ Seremban, isteri (jaga di wad), PRU BSN Takaful.
 
 Video kenangan/penghargaan (BUKAN promo): tiada beg kuning. Suara = c1211_192843 (dia bertongkat di wad, hari balik).
-Klip penginapan sebagai b-roll penuh + b-roll di belakang dia (cutout). Kad kredit nama (doktor, takaful). Penutup kad kertas
-"Terima kasih" (semua nama + tarikh) atas montaj malap, kemudian FOLLOW @khalidkacak. Muzik ORIGINAL lembut
+Bahagian isteri = klip isteri suapkan dia makan (c1210_222513). Klip penginapan lain sebagai b-roll penuh + b-roll di belakang dia (cutout). Kad kredit nama (doktor, takaful). Penutup kad kertas
+"Terima kasih" (semua nama, "Keluarga tercinta & semua yang mendoakan saya", tarikh) atas montaj malap, kemudian FOLLOW @khalidkacak. Muzik ORIGINAL lembut
 (`tools/music.py 100 4`, varian 4 = tanpa dram), ~0.12 bawah suara.
 
 ```

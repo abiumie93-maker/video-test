@@ -267,7 +267,7 @@ def v1():
         E.shots[-1]["style"] = FRAME
     a, b, c, d, e, f, g, h = (segs[k] for k in "ABCDEFGH")
     v_end = E.t
-    t_end = E.hold(8.6); card_end = E.t
+    t_end = E.hold(9.6); card_end = E.t
     E.hold(2.8); total = r3(E.t)
 
     # ---- A: dah boleh balik / ucapan terakhir di Wad Anggerik / seluruh warga / Prof / nurse & PPK
@@ -300,14 +300,13 @@ def v1():
 
     # ---- C: isteri
     X.leak(c["out"] - .1)
-    v.broll("c1210_153609", c["out"], v.w(c, "rakam") - .1, ms=.4, sfx="whoosh-short")
+    v.broll("c1210_222513", c["out"], v.w(c, "rakam") - .1, ms=66.0, s0=1.1, push=1.2, style="transform-origin:0% 30%;")       # isteri suapkan dia makan
     X.title(T_([("terima kasih tak terhingga", "sr", 76, v.w(c, "terima"))], [("ISTERI SAYA", "sn gd", 124, v.w(c, "isteri"))]),
             v.w(c, "terima"), v.w(c, "rakam") - .1)
     E.fx("impact-bass-1", v.w(c, "isteri"), .3)
-    v.behind("c1210_222513", v.w(c, "rakam") - .1, v.w(c, "mula-mula", near=38.2) - .1, ms=33.0)
+    v.broll("c1210_222513", v.w(c, "rakam") - .1, v.end(c) + .15, ms=98.0, sfx=None, s0=1.1, push=1.2, style="transform-origin:0% 30%;")
     X.title(T_([("yang jaga saya", "sr", 88, v.w(c, "menjaga"))], [("siang &amp; malam", "sn", 100, v.w(c, "menjaga") + .5)]),
             v.w(c, "menjaga"), v.end(c))
-    v.broll("c1210_222822", v.w(c, "mula-mula", near=38.2) - .1, v.end(c) + .15, ms=4.4, sfx=None)
 
     # ---- D: KPJ Seremban
     X.title(T_([("seronok duduk di", "sr", 84, v.w(d, "seronok"))], [("KPJ SEREMBAN", "sn gd", 116, v.w(d, "KPJ"))]), v.w(d, "seronok"), v.w(d, "sebab") - .05)
@@ -338,21 +337,24 @@ def v1():
     # ---- ending: paper thank-you card over a slow, dimmed recap montage (music only)
     dim = "filter:blur(3px) brightness(.55);"
     t = v_end
-    for clip, ms, du in (("c1210_160428", 20.0, 2.5), ("c1210_153609", 2.0, 2.5), ("c1211_125309", 4.0, card_end - v_end - 5.0)):
+    for clip, ms, du in (("c1210_160428", 20.0, 2.5), ("c1210_222513", 78.0, 2.5), ("c1211_125309", 4.0, card_end - v_end - 5.0)):
         sid = E.shot(t, du, FOOT + clip + ".mp4", ms, style=dim)
         v.A(f'tl.fromTo("#{sid}", {{scale:1.04}}, {{scale:1.12, duration:{r3(du)}, ease:"none"}}, {r3(t)});')
         t += du
     rows = [("pc1", "Assoc. Prof. Dr. Syah Irwan", 70, ""), ("pc1b", "Pakar Bedah &middot; Foot &amp; Ankle Surgeon", 48, "s"),
             ("pc2", "Assoc. Prof. Dr. Azizul", 70, ""), ("pc2b", "Pakar Bius", 48, "s"),
             ("pc3", "Staff Bilik Bedah", 64, ""), ("pc3b", "Staff Wad Anggerik", 64, ""), ("pc4", "Seluruh warga KPJ Seremban", 64, ""),
-            ("pc5", "Isteri saya, yang jaga saya di wad", 64, "r"), ("pc6", "PRUBSN Takaful &amp; agen saya", 64, "")]
+            ("pc5", "Isteri saya, yang jaga saya di wad", 64, "r"), ("pc6", "PRUBSN Takaful &amp; agen saya", 64, ""),
+            ("pc8", "Keluarga tercinta &amp;", 64, "r"), ("pc8b", "semua yang mendoakan saya", 64, "r")]
     y = 210; html = [hand("pc0", "Terima kasih", 66, 44, 116, "mk r")]
     for id_, txt, sz, cl in rows:
-        y += 14 if cl != "s" else -10
-        html.append(hand(id_, txt, 74, y, sz, cl)); y += sz + 6
+        y += -10 if (cl == "s" or id_ == "pc8b") else 14
+        html.append(hand(id_, txt, 74, y, sz, cl))
+        if id_ == "pc8": heart_y = y + 64
+        y += sz + 6
     html.append(hand("pc7", "Wad Anggerik, KPJ Seremban &middot; 9&ndash;11 Disember 2026", 74, y + 24, 44, "g"))
     H = y + 130
-    hy, hx = H - 50, 780        # little heart bottom-right, its tip at (hx, hy)
+    hy, hx = heart_y, 640       # little heart after "Keluarga tercinta &", its tip at (hx, hy)
     heart = (f"M{hx} {hy} C {hx-50} {hy-35}, {hx-58} {hy-70}, {hx-30} {hy-80} C {hx-12} {hy-86}, {hx} {hy-72}, {hx} {hy-64} "
              f"C {hx} {hy-72}, {hx+12} {hy-86}, {hx+30} {hy-80} C {hx+58} {hy-70}, {hx+50} {hy-35}, {hx} {hy} Z")
     svg = P("M66 176 C 260 160, 520 184, 840 168", "y thick", 'id="pc-ul"') + P(heart, "r thick", 'id="pc-ht"')

@@ -1,5 +1,5 @@
 {
- "total": 85.55,
+ "total": 86.55,
  "vo": [
   {
    "name": "A",
@@ -304,48 +304,26 @@
    "id": "s20",
    "start": 31.6,
    "dur": 3.69,
-   "src": "assets/footage/c1210_153609.mp4",
-   "ms": 0.4,
+   "src": "assets/footage/c1210_222513.mp4",
+   "ms": 66.0,
    "kind": "video",
    "cls": "",
-   "style": "",
+   "style": "transform-origin:0% 30%;",
    "layer": 1
   },
   {
    "id": "s21",
    "start": 35.29,
-   "dur": 2.1,
+   "dur": 3.91,
    "src": "assets/footage/c1210_222513.mp4",
-   "ms": 33.0,
+   "ms": 98.0,
    "kind": "video",
-   "cls": "brl",
-   "style": "top:0; height:900px; object-fit:cover;",
+   "cls": "",
+   "style": "transform-origin:0% 30%;",
    "layer": 1
   },
   {
    "id": "s22",
-   "start": 35.29,
-   "dur": 2.1,
-   "src": "assets/footage/c1211_192843_cut_35.7.webm",
-   "ms": 0.29,
-   "kind": "video",
-   "cls": "",
-   "style": "transform:scale(1.28); transform-origin:50% 12%;",
-   "layer": 2
-  },
-  {
-   "id": "s23",
-   "start": 37.39,
-   "dur": 1.81,
-   "src": "assets/footage/c1210_222822.mp4",
-   "ms": 4.4,
-   "kind": "video",
-   "cls": "",
-   "style": "",
-   "layer": 1
-  },
-  {
-   "id": "s24",
    "start": 39.05,
    "dur": 4.24,
    "src": "assets/footage/c1210_215153.mp4",
@@ -356,7 +334,7 @@
    "layer": 1
   },
   {
-   "id": "s25",
+   "id": "s23",
    "start": 39.05,
    "dur": 4.24,
    "src": "assets/footage/c1211_192843_cut_42.4.webm",
@@ -367,7 +345,7 @@
    "layer": 2
   },
   {
-   "id": "s26",
+   "id": "s24",
    "start": 43.34,
    "dur": 2.61,
    "src": "assets/footage/c1209_213734.mp4",
@@ -378,7 +356,7 @@
    "layer": 1
   },
   {
-   "id": "s27",
+   "id": "s25",
    "start": 43.34,
    "dur": 2.61,
    "src": "assets/footage/c1211_192843_cut_46.7.webm",
@@ -389,7 +367,7 @@
    "layer": 2
   },
   {
-   "id": "s28",
+   "id": "s26",
    "start": 45.95,
    "dur": 3.02,
    "src": "assets/footage/c1209_201529.mp4",
@@ -400,7 +378,7 @@
    "layer": 1
   },
   {
-   "id": "s29",
+   "id": "s27",
    "start": 51.11,
    "dur": 2.59,
    "src": "assets/footage/c1210_151005.mp4",
@@ -411,7 +389,7 @@
    "layer": 1
   },
   {
-   "id": "s30",
+   "id": "s28",
    "start": 53.6,
    "dur": 5.91,
    "src": "assets/footage/c1209_184820.mp4",
@@ -422,7 +400,7 @@
    "layer": 1
   },
   {
-   "id": "s31",
+   "id": "s29",
    "start": 53.6,
    "dur": 5.91,
    "src": "assets/footage/c1211_192843_cut_57.2.webm",
@@ -433,7 +411,7 @@
    "layer": 2
   },
   {
-   "id": "s32",
+   "id": "s30",
    "start": 65.25,
    "dur": 1.71,
    "src": "assets/footage/c1211_062056.mp4",
@@ -444,7 +422,7 @@
    "layer": 1
   },
   {
-   "id": "s33",
+   "id": "s31",
    "start": 65.25,
    "dur": 1.71,
    "src": "assets/footage/c1211_192843_cut_76.9.webm",
@@ -455,7 +433,7 @@
    "layer": 2
   },
   {
-   "id": "s34",
+   "id": "s32",
    "start": 66.96,
    "dur": 3.53,
    "src": "assets/footage/c1209_214545.mp4",
@@ -466,7 +444,7 @@
    "layer": 1
   },
   {
-   "id": "s35",
+   "id": "s33",
    "start": 66.96,
    "dur": 3.53,
    "src": "assets/footage/c1211_192843_cut_78.6.webm",
@@ -477,7 +455,7 @@
    "layer": 2
   },
   {
-   "id": "s36",
+   "id": "s34",
    "start": 74.15,
    "dur": 2.5,
    "src": "assets/footage/c1210_160428.mp4",
@@ -488,20 +466,20 @@
    "layer": 0
   },
   {
-   "id": "s37",
+   "id": "s35",
    "start": 76.65,
    "dur": 2.5,
-   "src": "assets/footage/c1210_153609.mp4",
-   "ms": 2.0,
+   "src": "assets/footage/c1210_222513.mp4",
+   "ms": 78.0,
    "kind": "video",
    "cls": "",
    "style": "filter:blur(3px) brightness(.55);",
    "layer": 0
   },
   {
-   "id": "s38",
+   "id": "s36",
    "start": 79.15,
-   "dur": 3.6,
+   "dur": 4.6,
    "src": "assets/footage/c1211_125309.mp4",
    "ms": 4.0,
    "kind": "video",
@@ -510,8 +488,8 @@
    "layer": 0
   },
   {
-   "id": "s39",
-   "start": 82.75,
+   "id": "s37",
+   "start": 83.75,
    "dur": 2.8,
    "src": "assets/footage/c1211_192843.mp4",
    "ms": 88.0,
@@ -654,17 +632,17 @@
   ],
   [
    "pop",
-   79.46,
+   80.06,
    0.4
   ],
   [
    "pop",
-   83.3,
+   84.3,
    0.4
   ],
   [
    "click-soft",
-   83.8,
+   84.8,
    0.5
   ]
  ],
@@ -682,11 +660,11 @@
    0.5
   ],
   [
-   84.95,
+   85.95,
    0.45
   ],
   [
-   85.55,
+   86.55,
    0
   ]
  ],
@@ -854,7 +832,7 @@
    0
   ],
   [
-   82.75,
+   83.75,
    "set",
    1.1,
    0
