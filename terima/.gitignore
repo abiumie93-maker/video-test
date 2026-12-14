@@ -18,3 +18,5 @@ renders_pov.log
 snapP/
 snapQ/
 snapR/
+pov/mix*.wav
+pov/mix_filter.txt

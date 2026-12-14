@@ -567,5 +567,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "8b6d9c6c-e1be-4144-9367-193d3fa3fcb6",
+      "completedAt": 1797254137268,
+      "output": "/home/user/video-test/terima/renders/work_pov.mp4",
+      "status": "completed",
+      "revision": "b63c6d0e-9c7a-49c9-bf6f-ecd3885a4267"
+    },
+    "retainedRevisions": [
+      "b63c6d0e-9c7a-49c9-bf6f-ecd3885a4267"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
