@@ -10,8 +10,11 @@ from scipy.signal import fftconvolve, butter, sosfilt
 
 SR = 48000
 VAR = int(sys.argv[2]) if len(sys.argv) > 2 else 0
-BPM = [100, 92, 108, 96][VAR]
-TR = [0, 2, -3, 5][VAR]   # transpose (semitones)
+SOFT = VAR == 4            # variant 4: gentle, no drums (thank-you / memory videos)
+POV = VAR == 5             # variant 5: 84 BPM story arc for the hospital POV montage (21 bars ~ 60 s), sections by bar:
+                           #   0-4 soft (pad + arp), 5-8 + light beat, 9-10 break (pad only), 11-19 full + hook, 20 out
+BPM = [100, 92, 108, 96, 72, 84][VAR]
+TR = [0, 2, -3, 5, 0, -1][VAR]   # transpose (semitones)
 BEAT = 60 / BPM
 BAR = 4 * BEAT
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -94,7 +97,7 @@ def hat(open_=False):
 
 CH = {"F": ([65, 69, 72, 76], 41), "G": ([67, 71, 74, 76], 43), "Em": ([64, 67, 71, 74], 40), "Am": ([69, 72, 76, 79], 45),
       "C": ([64, 67, 71, 72], 36), "Dm": ([62, 65, 69, 72], 38)}
-PROG = [CH[c] for c in [["F", "G", "Em", "Am"], ["C", "G", "Am", "F"], ["Am", "F", "C", "G"], ["C", "Em", "F", "G"]][VAR]]
+PROG = [CH[c] for c in [["F", "G", "Em", "Am"], ["C", "G", "Am", "F"], ["Am", "F", "C", "G"], ["C", "Em", "F", "G"], ["C", "G", "Am", "F"], ["F", "C", "G", "Am"]][VAR]]
 PROG = [([m + TR for m in ch], r + TR) for ch, r in PROG]
 PENTA = [72, 74, 76, 79, 81, 84, 86, 88]
 _r = np.random.default_rng(100 + VAR)
@@ -104,7 +107,45 @@ def _motif():
 HOOK = [(0, 84), (.75, 81), (1.5, 79), (2, 81), (2.5, 76), (3.5, 79)] if VAR == 0 else _motif()
 HOOK2 = [(0, 84), (.75, 86), (1.5, 84), (2, 81), (3, 79)] if VAR == 0 else _motif()
 
-for b in range(bars):
+for b in range(bars if POV else 0):
+    t0 = b * BAR
+    chord, root = PROG[b % 4]
+    sec = "soft" if b < 5 else "light" if b < 9 else "break" if b < 11 else "out" if b >= 20 else "full"
+    for k, m in enumerate(chord):                       # pad keys every bar
+        add(keys(m, BAR + .6), t0 + k * .02, pan=-.3 + .2 * k, g=.55 if sec == "full" else .8)
+    if sec == "break":
+        continue
+    arp = [chord[0] + 12, chord[2] + 12, chord[1] + 12, chord[3] + 12] * 2
+    for k, m in enumerate(arp):
+        add(pluck(m, .6), t0 + k * BEAT / 2, pan=(.35 if k % 2 else -.35), g=.28 if sec == "soft" else .34)
+    if sec in ("light", "full", "out"):
+        add(bass(root, BEAT * 1.8), t0, g=.8); add(bass(root, BEAT * 1.6), t0 + 2 * BEAT, g=.7)
+        add(kick(), t0, g=.7); add(kick(), t0 + 2.5 * BEAT, g=.55)
+        for k in range(8):
+            add(hat(), t0 + k * BEAT / 2 + (.012 if k % 2 else 0), pan=.35, g=.45 if k % 2 else .6)
+    if sec == "full":
+        add(kick(), t0 + 2 * BEAT, g=.7)
+        for st in (1, 3):
+            add(clap(), t0 + st * BEAT, pan=.05, g=.6)
+        for st, m in (HOOK if b % 2 == 0 else HOOK2):
+            add(pluck(m, 1.0), t0 + st * BEAT, pan=.15, g=.6)
+
+for b in range(bars if SOFT else 0):
+    t0 = b * BAR
+    chord, root = PROG[b % 4]
+    for k, m in enumerate(chord):                       # sustained pad-like keys
+        add(keys(m, BAR + .6), t0 + k * .02, pan=-.3 + .2 * k, g=.75)
+    if b >= 1:
+        add(bass(root, BAR * .95), t0, g=.7)            # soft whole-note root
+    if b >= 2:                                          # quiet eighth-note arpeggio, chord tones an octave up
+        arp = [chord[0] + 12, chord[1] + 12, chord[2] + 12, chord[1] + 12] * 2
+        for k, m in enumerate(arp):
+            add(pluck(m, .7), t0 + k * BEAT / 2, pan=(.35 if k % 2 else -.35), g=.32)
+    if b >= 4 and (b // 4) % 2 == 1:
+        for st, m in (HOOK if b % 2 == 0 else HOOK2):
+            add(pluck(m, 1.2), t0 + st * BEAT, pan=.15, g=.55)
+
+for b in range(0 if (SOFT or POV) else bars):
     t0 = b * BAR
     chord, root = PROG[b % 4]
     sec = "intro" if b < 2 else ("break" if b % 16 in (14, 15) else "groove")

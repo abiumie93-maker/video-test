@@ -1,0 +1,210 @@
+{
+ "total": 74.0,
+ "vo": [
+  {
+   "name": "205554_0",
+   "src_in": 0.0,
+   "src_out": 69.8,
+   "out": 0.0,
+   "dur": 69.8,
+   "clip": "e0511_205554",
+   "audio": "assets/a_e0511_205554.wav",
+   "video": "assets/footage/e0511_205554.mp4",
+   "gain": 1.0
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.0,
+   "dur": 69.8,
+   "src": "assets/footage/e0511_205554.mp4",
+   "ms": 0.0,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s2",
+   "start": 41.8,
+   "dur": 1.88,
+   "src": "assets/footage/c261215_212203.mp4",
+   "ms": 0.2,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 1
+  },
+  {
+   "id": "s3",
+   "start": 43.68,
+   "dur": 0.75,
+   "src": "assets/footage/c250312_163524.mp4",
+   "ms": 1.5,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 1
+  },
+  {
+   "id": "s4",
+   "start": 45.52,
+   "dur": 4.15,
+   "src": "assets/footage/p4.mp4",
+   "ms": 1.0,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 1
+  },
+  {
+   "id": "s5",
+   "start": 69.8,
+   "dur": 1.6,
+   "src": "assets/footage/e0511_205554.mp4",
+   "ms": 2.0,
+   "kind": "video",
+   "cls": "",
+   "style": "filter:blur(8px) brightness(.85); transform:scale(1.08);",
+   "layer": 0
+  },
+  {
+   "id": "s6",
+   "start": 71.4,
+   "dur": 2.6,
+   "src": "assets/footage/e0511_205554.mp4",
+   "ms": 2.0,
+   "kind": "video",
+   "cls": "",
+   "style": "filter:blur(10px) brightness(.8); transform:scale(1.08);",
+   "layer": 0
+  }
+ ],
+ "sfx": [
+  [
+   "impact-bass-1",
+   6.86,
+   0.25
+  ],
+  [
+   "pop",
+   14.72,
+   0.5
+  ],
+  [
+   "whoosh-short",
+   41.8,
+   0.35
+  ],
+  [
+   "whoosh-short",
+   45.52,
+   0.35
+  ],
+  [
+   "notification",
+   64.65,
+   0.35
+  ],
+  [
+   "impact-bass-1",
+   65.05,
+   0.35
+  ],
+  [
+   "click-soft",
+   65.5,
+   0.55
+  ],
+  [
+   "pop",
+   71.95,
+   0.4
+  ],
+  [
+   "click-soft",
+   72.45,
+   0.5
+  ]
+ ],
+ "music": [
+  [
+   0,
+   0.12
+  ],
+  [
+   69.7,
+   0.12
+  ],
+  [
+   70.3,
+   0.4
+  ],
+  [
+   73.5,
+   0.4
+  ],
+  [
+   74.0,
+   0
+  ]
+ ],
+ "zoom": [
+  [
+   6.86,
+   "punch",
+   1.13,
+   0
+  ],
+  [
+   14.72,
+   "punch",
+   1.16,
+   0
+  ],
+  [
+   20.95,
+   "punch",
+   1.13,
+   0
+  ],
+  [
+   22.47,
+   "punch",
+   1.13,
+   0
+  ],
+  [
+   45.52,
+   "punch",
+   1.13,
+   0
+  ],
+  [
+   57.07,
+   "punch",
+   1.13,
+   0
+  ],
+  [
+   0.0,
+   "set",
+   1.0,
+   0
+  ],
+  [
+   69.8,
+   "set",
+   1.07,
+   0
+  ],
+  [
+   71.4,
+   "set",
+   1.03,
+   0
+  ]
+ ],
+ "music_file": "assets/music/original2.wav"
+}

@@ -1,4 +1,4 @@
-// Cover photos (1080x1920 JPG) for the 3 Narinar LIPO-C videos, rendered in Chromium with the house fonts.
+// Cover photos (1080x1920 JPG) for the 6 lipo6 videos (3 Lipo-Kids, 3 Lipo-C), rendered in Chromium with the house fonts.
 //   bash tools/covers.sh
 // Key text sits in y 300..1600 (title block in the middle, y 800..1170; bg lifted per cover so the face sits above it).
 const { chromium } = require('playwright');
@@ -40,22 +40,31 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
         border:2px solid rgba(255,255,255,.35)}`;
 
 
-// [name, bg, lift, pill, chrome, chromePx, yellow, yellowPx, polaroids [[img,label]x3], box html, chips [[icon,text]]]
+// [name, bg, lift, pill, chrome, chromePx, yellow, yellowPx, polaroids [[img,label,pos]x3], box html, chips [[icon,text]]]
 const C = [
-  ['1_LepasOperasi', 'f1', 260, 'NARINAR LIPO-C', 'LEPAS OPERASI', 112, 'JAGA LUKA!', 140,
-    [['bed', 'LEPAS OT', 'center 50%'], ['cast', 'BERBALUT', 'center 50%'], ['walk', 'BERTONGKAT', 'center 40%']],
-    'Collagen perlukan <b>vitamin C</b>', [['&#10003;', 'LIPOSOMAL'], ['&#10003;', '2 HARI SEKALI']]],
-  ['2_PackagingBaru', 'f2', 250, 'NARINAR LIPO-C', 'PACKAGING', 124, 'BARU!', 150,
-    [['box', 'IMPROVED', 'center 50%'], ['sachet', '10 SACHET', 'center 50%'], ['drink', '2 HARI SEKALI', 'center 35%']],
-    'Tak perlu ambil <b>hari-hari</b>', [['&#10003;', '10 SACHET'], ['&#10003;', 'LIPOSOMAL']]],
-  ['3_Kajian', 'f3', 190, 'KAJIAN META-ANALISIS', 'VITAMIN C DARAH', 100, 'TURUN 39%', 150,
-    [['keys', 'KAJIAN', 'left 40%'], ['bed', 'LEPAS BEDAH', 'center 50%'], ['open', 'LIPOSOMAL', 'center 55%']],
-    'Lepas pembedahan, <b>consider vitamin C</b>', [['&#10003;', 'COLLAGEN'], ['&#10003;', 'IMUNITI']]],
+  ['LIPOKIDS_1_UjianSemut', 'k1', 290, 'GULA VS LIPO-KIDS', 'UJIAN SEMUT', 122, '0 SEMUT!', 150,
+    [['gula', 'GULA', 'center 50%'], ['cup', 'LIPO-KIDS', 'center 50%'], ['girl', 'ANAK SUKA', 'center 40%']],
+    'Tak ada <b>pemanis tiruan</b>', [['&#10003;', 'RASA OREN'], ['&#10003;', '30 SACHET']], .84],
+  ['LIPOKIDS_2_RM3Sehari', 'k2', 250, 'LIPO-KIDS', 'RM3 SEHARI', 132, 'UNTUK ANAK!', 130,
+    [['box', 'LIPO-KIDS', 'center 50%'], ['picky', 'PICKY EATER', 'center 40%'], ['dad', 'ANAK TERSAYANG', 'center 35%']],
+    'Untuk yang <b>picky eaters</b>', [['&#10003;', 'MULTIVITAMIN'], ['&#10003;', 'MULTIMINERAL']]],
+  ['LIPOKIDS_3_Selesema', 'k3', 200, 'LIPO-C &amp; LIPO-KIDS', 'SELESEMA?', 140, 'BERSIN NON-STOP', 90,
+    [['k3s', 'SATU HARI', 'center 40%'], ['ksachet', 'LIPO-KIDS', 'center 50%'], ['csachet', 'LIPO-C', 'center 50%']],
+    'Satu sachet <b>satu hari</b>', [['&#10003;', 'VITAMIN C'], ['&#10003;', 'LIPOSOMAL']]],
+  ['LIPOC_1_ManusiaVitaminC', 'c1', 230, 'NENEK MOYANG KITA', 'BOLEH CIPTA', 124, 'VITAMIN C SENDIRI?', 84,
+    [['lipo', 'LIPOSOMAL', 'center 50%'], ['csachet', 'LIPO-C', 'center 50%'], ['cclose', 'IMPROVED', 'center 50%']],
+    'Sekarang kena ambil <b>dari luar</b>', [['&#10003;', 'ANTIOKSIDAN'], ['&#10003;', 'COLLAGEN']]],
+  ['LIPOC_2_3Kesan', 'c2', 230, 'NARINAR LIPO-C', '3 KESAN', 156, 'VITAMIN C', 140,
+    [['hotel', 'KAWAL STRES', 'center 35%'], ['lipo', 'ANTIOKSIDAN', 'center 50%'], ['cclose', 'COLLAGEN', 'center 50%']],
+    'Kulit lebih <b>plumpy</b>', [['&#10003;', 'LIPOSOMAL'], ['&#10003;', '10 SACHET']]],
+  ['LIPOC_3_TakBercampur', 'c3', 230, 'KENAPA LIPO-C', 'TAK BERCAMPUR', 104, 'DENGAN AIR?', 132,
+    [['pour', 'TUANG', 'center 50%'], ['cupc', 'TAK LARUT', 'center 50%'], ['drinkc', 'MINUM TERUS', 'center 35%']],
+    'Minum terus, <b>perut kosong</b>', [['&#10003;', 'LIPOSOMAL'], ['&#10003;', 'WAKTU PAGI']]],
 ];
 
-const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips]) => `
+const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips, sc = 1]) => `
   <div class="bgb" style="background-image:url(${fr(bg + '.jpg')})"></div>
-  <div class="bg" style="top:${-lift}px;background-image:url(${fr(bg + '.jpg')})"></div><div class="shade"></div>
+  <div class="bg" style="top:${-lift}px;transform:scale(${sc});transform-origin:50% 0;background-image:url(${fr(bg + '.jpg')})"></div><div class="shade"></div>
   <div class="c pill" style="top:${895 - cpx}px">${pill}</div>
   <div class="c chrome" style="top:${1000 - cpx}px;font-size:${cpx}px;white-space:nowrap">${chrome}</div>
   <div class="c y" style="top:1018px;font-size:${ypx}px;white-space:nowrap">${yel}</div>
@@ -71,7 +80,7 @@ const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips]) => `
   for (const c of C) {
     await p.setContent(`<html><head><style>${css}</style></head><body>${body(c)}</body></html>`);
     await p.evaluate(() => document.fonts.ready);
-    const f = path.join(OUT, `VITC_${c[0]}_Cover.jpg`);
+    const f = path.join(OUT, `${c[0]}_Cover.jpg`);
     await p.screenshot({ path: f, type: 'jpeg', quality: 92 });
     console.log(f);
   }

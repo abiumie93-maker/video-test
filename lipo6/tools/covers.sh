@@ -1,15 +1,18 @@
 #!/bin/bash
-# Frames for the 3 Narinar LIPO-C covers, then render covers/VITC_*_Cover.jpg (tools/covers.cjs, specs inside).
+# Frames for the 6 lipo6 covers, then render covers/<NAME>_Cover.jpg (tools/covers.cjs, specs inside).
 set -e
 cd "$(dirname "$0")/.."
 T=$(mktemp -d)
 g() { ffmpeg -v error -y -ss "$3" -i "assets/footage/$2.mp4" -frames:v 1 -vf "${4:-null}" -q:v 2 "$T/$1.jpg" </dev/null; }
 # faces
-g f1 c1213_181542 90.0; g f2 c1213_181641 10.0; g f3 c1213_181826 60.0
+g k1 e1107_125353 113.6; g k2 e1223_205447 16.1; g k3 e0511_205554 2.0
+g c1 e0617_131552 79.0; g c2 e0617_184503 47.5; g c3 e0617_180539 34.4
 # polaroids
-g bed c1210_214735 3.0; g cast c1211_000425 1.0; g walk c1211_125309 8.0 "crop=1080:1300:0:300"
-g box c1213_182353 1.2; g sachet c1213_182408 2.0; g drink c1213_181556 2.0
-cp assets/img/art_keys.jpg "$T/keys.jpg"; g open c1213_182401 1.5
+g gula e1107_125353 15.0; g cup e1107_125353 46.0; g girl c250312_163524 1.0
+g box c261215_212225 1.0; g picky c250312_163642 8.0; g dad c250215_144351 1.0
+g k3s e0511_205554 13.0; g ksachet c261215_212203 1.0; g csachet c260616_080644 6.0
+g lipo p4 4.5; g cclose e0617_150952 4.0; g hotel c261213_181556 2.0
+g pour e0617_180539 6.0; g cupc e0617_180539 9.0; g drinkc e0617_180539 48.0
 mkdir -p covers
 node tools/covers.cjs "$T" covers
 rm -rf "$T"

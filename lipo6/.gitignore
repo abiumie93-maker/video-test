@@ -17,3 +17,7 @@ renders_all.log
 dl.log
 assets/sep/
 vox.log
+gen*.log
+[kc][0-9]/mix_raw.wav
+[kc][0-9]/mix.wav
+[kc][0-9]/mix_filter.txt
