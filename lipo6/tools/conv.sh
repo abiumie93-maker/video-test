@@ -12,5 +12,5 @@ for f in raw/*.mp4; do k=$(key "$f")
     [ -s assets/a_$k.wav ] || ffmpeg -hide_banner -nostdin -y -loglevel error -i "$f" -vn -ac 2 -ar 48000 assets/a_$k.wav
     [ -s assets/a16_$k.wav ] || ffmpeg -hide_banner -nostdin -y -loglevel error -i assets/a_$k.wav -ac 1 -ar 16000 assets/a16_$k.wav
   fi
-  echo "$k $(basename $f)"
+  echo "$k $(basename "$f")"
 done
