@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "4f64be30-6da8-4468-ae24-d684f26ce755",
-  "currentRevision": "d09de622-1cfc-4e0c-922d-ca2a0b9d66b4",
+  "currentRevision": "1d1e974f-8fce-4bf2-9e19-4af0b33372c0",
   "pendingChanges": false,
   "files": {
     "edit-plan.json": {
@@ -9,8 +9,8 @@
       "content": "/root/.cache/hyperframes/history/4f64be30-6da8-4468-ae24-d684f26ce755/blobs/3a/3a53869c8ec98abac57b7df3496fd7c0c56a4c5bac93992867aa66e7b0f7030b"
     },
     "index.html": {
-      "hash": "55f58e34f44bcb13c1fc98395a0887de827879a4b8fc605d9a1ecdb83234ae30",
-      "content": "/root/.cache/hyperframes/history/4f64be30-6da8-4468-ae24-d684f26ce755/blobs/55/55f58e34f44bcb13c1fc98395a0887de827879a4b8fc605d9a1ecdb83234ae30"
+      "hash": "b690f21b87378002013760541935774eca4252ab9f7655ec56de2951ed8ca284",
+      "content": "/root/.cache/hyperframes/history/4f64be30-6da8-4468-ae24-d684f26ce755/blobs/b6/b690f21b87378002013760541935774eca4252ab9f7655ec56de2951ed8ca284"
     }
   },
   "revisions": {
@@ -30,6 +30,21 @@
         "index.html": {
           "before": "/root/.cache/hyperframes/history/4f64be30-6da8-4468-ae24-d684f26ce755/blobs/b5/b5872da40151a686b73ff7f7f90ddcc340ea424fe0a37692bca98fc27454ff85",
           "after": "/root/.cache/hyperframes/history/4f64be30-6da8-4468-ae24-d684f26ce755/blobs/55/55f58e34f44bcb13c1fc98395a0887de827879a4b8fc605d9a1ecdb83234ae30"
+        }
+      }
+    },
+    "1d1e974f-8fce-4bf2-9e19-4af0b33372c0": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797349343866,
+      "endedAt": 1797349343867,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/4f64be30-6da8-4468-ae24-d684f26ce755/blobs/55/55f58e34f44bcb13c1fc98395a0887de827879a4b8fc605d9a1ecdb83234ae30",
+          "after": "/root/.cache/hyperframes/history/4f64be30-6da8-4468-ae24-d684f26ce755/blobs/b6/b690f21b87378002013760541935774eca4252ab9f7655ec56de2951ed8ca284"
         }
       }
     }
@@ -370,5 +385,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "60253227-6a8c-4fc2-a11d-8bd71bc08fa8",
+      "completedAt": 1797349684524,
+      "output": "/home/user/video-test/lipo6/renders/work_c3.mp4",
+      "status": "completed",
+      "revision": "1d1e974f-8fce-4bf2-9e19-4af0b33372c0"
+    },
+    "retainedRevisions": [
+      "1d1e974f-8fce-4bf2-9e19-4af0b33372c0"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }

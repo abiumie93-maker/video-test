@@ -427,5 +427,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "35357709-d933-48e1-b83d-773a49c2e545",
+      "completedAt": 1797347456133,
+      "output": "/home/user/video-test/lipo6/renders/work_k1.mp4",
+      "status": "completed",
+      "revision": "4595f91c-7ae2-4747-b0bb-aafc0ce364b8"
+    },
+    "retainedRevisions": [
+      "4595f91c-7ae2-4747-b0bb-aafc0ce364b8"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }

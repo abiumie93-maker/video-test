@@ -309,5 +309,18 @@
       ]
     },
     "unversioned": []
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "7196d250-28cd-4964-8090-b61dfb077f87",
+      "completedAt": 1797347694629,
+      "output": "/home/user/video-test/lipo6/renders/work_k2.mp4",
+      "status": "completed",
+      "revision": "d823e4d7-3a77-4616-be62-fece7b27eb13"
+    },
+    "retainedRevisions": [
+      "d823e4d7-3a77-4616-be62-fece7b27eb13"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
