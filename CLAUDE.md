@@ -126,7 +126,29 @@ merah `#E5383B`, teks gelap `#12131A`, kanvas `#F3F3F0`.
 
 ---
 
-## Format "EXPLAINER" (klip rujukan rupiah/IHSG, 2026-12-10) — **DEFAULT untuk SEMUA video baru**
+## Format "TOUR" (klip rujukan rumah Shah Alam, 2026-12-16) — **DEFAULT untuk SEMUA video baru**
+Pengguna: "Lepas ni utk video aku.. cuba ikut konsep video ni.. dengan sound effect yang dia pakai.."
+Rujukan: `tour/README.md` (analisa), helper `tour/tools/tour.py` (kelas `Tour(X)` atas `Expl` explainer), SFX sendiri
+`tour/tools/sfx3.py` → `promo/assets/sfx/{tap,shutter,flash}.mp3`. Demo/template: `lipo6/tools/gen_tour.py` (projek `lipo6/t1`,
+hasil "LIPOC_2_3Kesan_GAYABARU"). Untuk video baru salin `lipo6/tools/` (gen.py, gen6.py: `W6.run` kekal sumber + jeda
+dipendekkan, `o()`, `src()`) + `tour/tools/tour.py`, dan pastikan `common.py` ada PEAK/DUR/VOL untuk tap/shutter/flash.
+Cutout perlu `pip install mediapipe && apt-get install -y libegl1 libgles2`.
+- **Struktur:** walk-and-talk / talking head, suara asal sepanjang video (jeda sahaja dipendekkan). Hook = dia dipotong (cutout)
+  di depan gambar/klip produk (`X.behind(..., fade=0)`, teks sudah ada pada frame 0) → brush wipe (`T.wipe(rev=True)`) ke
+  footage sebenar → isi ikut seksyen dengan **flash kuning** (`T.flash`) antara seksyen → CTA (kad beg kuning atas klip produk)
+  → **"Follow for more @khalidkacak" + kad profil** (`T.follow`, avatar `assets/img/avatar_khalid.jpg`).
+- **Tajuk di 1/3 ATAS** (y≈170–480) atas gradient gelap: baris kecil tulisan tangan (Caveat, condong −2°) + baris besar
+  Montserrat 800 putih (kata kunci kuning `#FFC928`) yang pop pada perkataannya (scale 1.28→1 + blur). Senarai = baris demi
+  baris (cth. "ROS" / "Free Radical"); nombor besar boleh ada ekor skrip kecil ("ke atas"). `T.title(script, bolds, t1, tail=)`.
+- **Sari kata SATU perkataan** (Montserrat 800, 74px, putih, tanpa kotak, y≈1290), disembunyi bila tajuk di skrin. `T.captions()`.
+- **B-roll PENUH skrin** (`T.cut`, slow push) untuk produk/bukti; anak panah kuning dilukis + label (`T.arrow`, cth. "1000 mg").
+- **SFX (wajib, ikut rujukan):** `tap` setiap baris teks muncul, `shutter` (klik berganda) setiap cut / tajuk besar baru,
+  `flash` setiap kilatan kuning, whoosh lembut pada brush wipe. Muzik: rujukan sangat perlahan (~16 dB bawah suara); kita
+  ikut default NOMUSIC (beg kuning).
+- Teks burned-in dalam footage pengguna (tajuk/label CapCut): jangan tindih, tambah `X.quiet` dan atur tajuk di luar masa itu.
+- Cover photo tetap wajib (lihat aliran kerja langkah 6).
+
+## Format "EXPLAINER" (klip rujukan rupiah/IHSG, 2026-12-10) — format sebelum TOUR, guna bila pengguna minta "explainer"
 Pengguna: "Lepas ni follow step up dan konsep video ni.. Tapi kekalkan follow @khalidkacak utk akhir video".
 Rujukan: `explainer/` (README, demo `explainer/tools/gen.py` atas footage EPFR). Salin `explainer/tools/` (gen.py, expl.py,
 cutout.py, common.py, mix.py) untuk video baru. Setup setiap sesi: `pip install mediapipe && apt-get install -y libegl1 libgles2`.
@@ -144,7 +166,7 @@ cutout.py, common.py, mix.py) untuk video baru. Setup setiap sesi: `pip install 
 - Cover photo tetap wajib (lihat aliran kerja langkah 6).
 
 ## Format "affiliate fast-cut" (klip contoh phone cooler, 2026-12-03) — format lama, guna bila pengguna minta
-Pengguna lulus 2026-12-03 ("Mantap.. Teruskan konsep macam ni"), tapi sejak 2026-12-10 default = format EXPLAINER di atas.
+Pengguna lulus 2026-12-03 ("Mantap.. Teruskan konsep macam ni"), tapi sejak 2026-12-16 default = format TOUR di atas.
 Guna fast-cut hanya bila pengguna minta "fast-cut" / konsep phone cooler.
 Salin `pika/tools/gen.py` dan sesuaikan (segmen suara, hook, label, tag, gambar produk, CTA).
 Rujukan: `pika/` (`pika/tools/gen.py`, berdiri sendiri, guna `common.py`). Untuk video beg kuning ringkas (~20-25 s):

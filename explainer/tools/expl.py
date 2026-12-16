@@ -181,7 +181,7 @@ class Expl:
         self.E.fx("whoosh-short", t - .1, .3)
 
     # ------------------------------------------------------------ B-roll behind the speaker
-    def behind(self, src, t0, t1, kind="video", ms=0.0, height=900, card=False, push=1.08):
+    def behind(self, src, t0, t1, kind="video", ms=0.0, height=900, card=False, push=1.08, fade=.3):
         """src fills the top `height` px behind the speaker (cutout on top). card=True: white card (screenshot/photo)."""
         E = self.E
         if card:
@@ -190,7 +190,8 @@ class Expl:
         else:
             st = f"top:0; height:{height}px; object-fit:cover;"
             sid = E.shot(t0, t1 - t0, src, ms, kind=kind, cls="brl", style=st, layer=1)
-        self.A(f'tl.fromTo("#{sid}", {{opacity:0}}, {{opacity:1, duration:.3, ease:"power1.out"}}, {r3(t0)});')
+        if fade:
+            self.A(f'tl.fromTo("#{sid}", {{opacity:0}}, {{opacity:1, duration:{fade}, ease:"power1.out"}}, {r3(t0)});')
         self.A(f'tl.fromTo("#{sid}", {{scale:1}}, {{scale:{push}, duration:{r3(t1 - t0)}, ease:"none"}}, {r3(t0)});')
         self.A(f'tl.to("#{sid}", {{opacity:0, duration:.25}}, {r3(t1 - .25)});')
         # the speaker cutout, piece by piece over the talk shots under this window

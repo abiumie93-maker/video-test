@@ -21,3 +21,8 @@ gen*.log
 [kc][0-9]/mix_raw.wav
 [kc][0-9]/mix.wav
 [kc][0-9]/mix_filter.txt
+t[0-9]/mix_raw.wav
+t[0-9]/mix.wav
+t[0-9]/mix_filter.txt
+render_*.log
+snapT/
