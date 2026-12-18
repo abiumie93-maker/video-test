@@ -1,0 +1,26 @@
+[
+  {
+    "text": "Terima",
+    "start": 0.33,
+    "end": 0.95,
+    "id": "w0"
+  },
+  {
+    "text": "kasih",
+    "start": 0.95,
+    "end": 1.75,
+    "id": "w1"
+  },
+  {
+    "text": "kerana",
+    "start": 1.75,
+    "end": 2.7,
+    "id": "w2"
+  },
+  {
+    "text": "menonton.",
+    "start": 2.7,
+    "end": 4,
+    "id": "w3"
+  }
+]

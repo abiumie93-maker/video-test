@@ -1,0 +1,62 @@
+[
+  {
+    "text": "Sekarang",
+    "start": 0.27,
+    "end": 0.72,
+    "id": "w0"
+  },
+  {
+    "text": "bateri",
+    "start": 0.73,
+    "end": 1.26,
+    "id": "w1"
+  },
+  {
+    "text": "sepuluh",
+    "start": 1.26,
+    "end": 1.89,
+    "id": "w2"
+  },
+  {
+    "text": "lima",
+    "start": 1.89,
+    "end": 2.25,
+    "id": "w3"
+  },
+  {
+    "text": "persen.",
+    "start": 2.25,
+    "end": 2.97,
+    "id": "w4"
+  },
+  {
+    "text": "Dia",
+    "start": 3.06,
+    "end": 3.18,
+    "id": "w5"
+  },
+  {
+    "text": "masih",
+    "start": 3.18,
+    "end": 3.52,
+    "id": "w6"
+  },
+  {
+    "text": "lagi",
+    "start": 3.52,
+    "end": 3.59,
+    "id": "w7"
+  },
+  {
+    "text": "belum",
+    "start": 3.59,
+    "end": 4.13,
+    "id": "w8"
+  },
+  {
+    "text": "cabut.",
+    "start": 4.13,
+    "end": 5,
+    "id": "w9"
+  }
+]

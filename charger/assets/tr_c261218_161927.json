@@ -1,0 +1,44 @@
+[
+  {
+    "text": "dia",
+    "start": 0.27,
+    "end": 0.38,
+    "id": "w0"
+  },
+  {
+    "text": "boleh",
+    "start": 0.38,
+    "end": 0.72,
+    "id": "w1"
+  },
+  {
+    "text": "support",
+    "start": 0.72,
+    "end": 1.34,
+    "id": "w2"
+  },
+  {
+    "text": "sampai",
+    "start": 1.34,
+    "end": 1.87,
+    "id": "w3"
+  },
+  {
+    "text": "100",
+    "start": 1.87,
+    "end": 2.67,
+    "id": "w4"
+  },
+  {
+    "text": "watt",
+    "start": 2.67,
+    "end": 3.02,
+    "id": "w5"
+  },
+  {
+    "text": "maksimum",
+    "start": 3.06,
+    "end": 3.43,
+    "id": "w6"
+  }
+]

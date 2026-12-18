@@ -1,0 +1,278 @@
+[
+  {
+    "text": "Dia",
+    "start": 0.26,
+    "end": 0.36,
+    "id": "w0"
+  },
+  {
+    "text": "ada",
+    "start": 0.36,
+    "end": 0.52,
+    "id": "w1"
+  },
+  {
+    "text": "dua",
+    "start": 0.52,
+    "end": 0.78,
+    "id": "w2"
+  },
+  {
+    "text": "mode,",
+    "start": 0.78,
+    "end": 1.3,
+    "id": "w3"
+  },
+  {
+    "text": "satu",
+    "start": 1.3,
+    "end": 1.65,
+    "id": "w4"
+  },
+  {
+    "text": "biru",
+    "start": 1.65,
+    "end": 1.99,
+    "id": "w5"
+  },
+  {
+    "text": "dengan",
+    "start": 1.99,
+    "end": 2.51,
+    "id": "w6"
+  },
+  {
+    "text": "satu",
+    "start": 2.52,
+    "end": 2.87,
+    "id": "w7"
+  },
+  {
+    "text": "hijau.",
+    "start": 2.87,
+    "end": 3.4,
+    "id": "w8"
+  },
+  {
+    "text": "Kalau",
+    "start": 3.74,
+    "end": 3.77,
+    "id": "w9"
+  },
+  {
+    "text": "yang",
+    "start": 3.77,
+    "end": 4.07,
+    "id": "w10"
+  },
+  {
+    "text": "hijau",
+    "start": 4.07,
+    "end": 4.44,
+    "id": "w11"
+  },
+  {
+    "text": "ini",
+    "start": 4.44,
+    "end": 4.54,
+    "id": "w12"
+  },
+  {
+    "text": "sesuai",
+    "start": 4.67,
+    "end": 5.1,
+    "id": "w13"
+  },
+  {
+    "text": "untuk",
+    "start": 5.1,
+    "end": 5.52,
+    "id": "w14"
+  },
+  {
+    "text": "yang",
+    "start": 5.52,
+    "end": 6.38,
+    "id": "w15"
+  },
+  {
+    "text": "tak",
+    "start": 6.38,
+    "end": 6.64,
+    "id": "w16"
+  },
+  {
+    "text": "ada",
+    "start": 6.88,
+    "end": 7.06,
+    "id": "w17"
+  },
+  {
+    "text": "skrin.",
+    "start": 7.06,
+    "end": 7.64,
+    "id": "w18"
+  },
+  {
+    "text": "Contohnya",
+    "start": 7.89,
+    "end": 8.2,
+    "id": "w19"
+  },
+  {
+    "text": "seperti",
+    "start": 8.2,
+    "end": 8.64,
+    "id": "w20"
+  },
+  {
+    "text": "Bluetooth,",
+    "start": 8.64,
+    "end": 9.33,
+    "id": "w21"
+  },
+  {
+    "text": "earphone,",
+    "start": 9.33,
+    "end": 9.95,
+    "id": "w22"
+  },
+  {
+    "text": "powerbank,",
+    "start": 9.95,
+    "end": 10.63,
+    "id": "w23"
+  },
+  {
+    "text": "shaver,",
+    "start": 10.63,
+    "end": 11.16,
+    "id": "w24"
+  },
+  {
+    "text": "barang-barang",
+    "start": 11.16,
+    "end": 12.11,
+    "id": "w25"
+  },
+  {
+    "text": "mainan",
+    "start": 12.11,
+    "end": 12.51,
+    "id": "w26"
+  },
+  {
+    "text": "ataupun",
+    "start": 12.56,
+    "end": 13.33,
+    "id": "w27"
+  },
+  {
+    "text": "laptop,",
+    "start": 13.33,
+    "end": 14,
+    "id": "w28"
+  },
+  {
+    "text": "setengah",
+    "start": 14,
+    "end": 14,
+    "id": "w29"
+  },
+  {
+    "text": "laptop.",
+    "start": 14,
+    "end": 14.08,
+    "id": "w30"
+  },
+  {
+    "text": "Kalau",
+    "start": 14.42,
+    "end": 14.46,
+    "id": "w31"
+  },
+  {
+    "text": "yang",
+    "start": 14.46,
+    "end": 14.76,
+    "id": "w32"
+  },
+  {
+    "text": "biru",
+    "start": 14.76,
+    "end": 15.05,
+    "id": "w33"
+  },
+  {
+    "text": "ini",
+    "start": 15.05,
+    "end": 15.22,
+    "id": "w34"
+  },
+  {
+    "text": "sesuai",
+    "start": 15.35,
+    "end": 15.71,
+    "id": "w35"
+  },
+  {
+    "text": "untuk",
+    "start": 15.71,
+    "end": 16.09,
+    "id": "w36"
+  },
+  {
+    "text": "yang",
+    "start": 16.09,
+    "end": 16.39,
+    "id": "w37"
+  },
+  {
+    "text": "ada",
+    "start": 16.39,
+    "end": 16.6,
+    "id": "w38"
+  },
+  {
+    "text": "nampak",
+    "start": 16.6,
+    "end": 17.05,
+    "id": "w39"
+  },
+  {
+    "text": "skrin,",
+    "start": 17.05,
+    "end": 17.63,
+    "id": "w40"
+  },
+  {
+    "text": "terutamanya",
+    "start": 17.69,
+    "end": 18.3,
+    "id": "w41"
+  },
+  {
+    "text": "mobile",
+    "start": 18.3,
+    "end": 18.67,
+    "id": "w42"
+  },
+  {
+    "text": "phone",
+    "start": 18.67,
+    "end": 18.95,
+    "id": "w43"
+  },
+  {
+    "text": "dengan",
+    "start": 19,
+    "end": 19.31,
+    "id": "w44"
+  },
+  {
+    "text": "tablet.",
+    "start": 19.45,
+    "end": 19.84,
+    "id": "w45"
+  }
+]
