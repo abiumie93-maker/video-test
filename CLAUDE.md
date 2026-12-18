@@ -128,6 +128,7 @@ merah `#E5383B`, teks gelap `#12131A`, kanvas `#F3F3F0`.
 
 ## Format "TOUR" (klip rujukan rumah Shah Alam, 2026-12-16) — **DEFAULT untuk SEMUA video baru**
 Pengguna: "Lepas ni utk video aku.. cuba ikut konsep video ni.. dengan sound effect yang dia pakai.."
+**DILULUSKAN 2026-12-18** selepas tengok demo LIPOC_2_3Kesan_GAYABARU: "Ok mantap, guna gaya ni untuk semua video lepas ni".
 Rujukan: `tour/README.md` (analisa), helper `tour/tools/tour.py` (kelas `Tour(X)` atas `Expl` explainer), SFX sendiri
 `tour/tools/sfx3.py` → `promo/assets/sfx/{tap,shutter,flash}.mp3`. Demo/template: `lipo6/tools/gen_tour.py` (projek `lipo6/t1`,
 hasil "LIPOC_2_3Kesan_GAYABARU"). Untuk video baru salin `lipo6/tools/` (gen.py, gen6.py: `W6.run` kekal sumber + jeda
