@@ -112,8 +112,8 @@ def main():
     T.title(("sebab ada", s("salutan", 140.7) - .1), [("Salutan Lipid", s("lipid", 141.3), 124, "y")], o(141.75) + .1, top=150)
     T.title((G("ORIGINAL"), s("original", 148.6)), [("Beli Dari HQ", s("HQ", 151.8) - .2, 124, "y")], o(152.4), top=150)
     T.title(("isi ORI", s("color", 158.6)), [(G("Likat!"), s("pekat", 161.8) - .3, 170)], o(162.3) + .1, top=150, cut_sfx=False)
-    T.title((G("ORI"), s("test", 171.0)), [("Test Dalam Air", s("air", 171.7), 116, "y")], s("Nampak", 181.8) + .2, top=150, cut_sfx=False)
-    T.title(None, [("Bercampur Ke Tidak?", s("bercampur", 180.5) - .2, 96)], s("Sepatutnya", 189.6) - .05, top=150)
+    T.title((G("ORI"), s("test", 171.0)), [("Test Dalam Air", s("air", 171.7), 116, "y")], s("bercampur", 180.5) - .25, top=150, cut_sfx=False)
+    T.title(None, [("Bercampur Ke Tidak?", s("bercampur", 180.5) - .2, 82)], s("Sepatutnya", 189.6) - .05, top=150)
     T.title(("masuk air,", s("Sepatutnya", 189.6) + .05), [(G("Tak Bercampur"), s("bercampur", 190.7), 116)], s("salutan", 192.8), top=150)
     T.title(("sebab salutan", s("salutan", 192.8)), [("Lipid = Lemak", s("lemak", 194.1) - .3, 124, "y")], o(196.2) + .1, top=150,
             cut_sfx=False)
