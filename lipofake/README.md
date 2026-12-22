@@ -12,3 +12,16 @@ python3 tools/mkwords.py && node tools/cards.cjs && python3 tools/gen_l.py   # p
 bash tools/fin.sh l1 LipoC_ORI_vs_FAKE                                         # render + mix (NOMUSIC)
 bash tools/covers.sh                                                            # covers/LipoC_ORI_vs_FAKE_Cover.jpg
 ```
+
+## Revisi 2026-12-22 + 2 video gaya suspense / marah
+- l1: label warna paket ditukar (oren **pekat = FAKE**, oren **cair = ORI**; isi ORI = "likat"), hook "adakah saya dah terminum
+  yang fake?" di frame 0, klip tuang ORI ke dalam air (170.4–196.2) satu shot penuh tanpa potong. 2:59.
+- s1 `LipoC_FAKE_Suspense` (c261223_023708): selfie hook "senang kena tipu" → fail kes (taip) → BUKTI #1–#4 → cop FAKE.
+- s2 `LipoC_FAKE_Marah` (023809 + 023729 + M + N): rant "benda masuk badan, janganlah" (carutan di-bleep) → reaksi → ditiru →
+  makin sakit → jahat → CTA.
+- Rupa gelap: `tools/dark.py` (grade, casefile, evidence, stamp, glitch, shake, redflash, heartbeat, drone);
+  SFX sintesis sendiri `tools/sfx_dark.py` → promo/assets/sfx/{heartbeat,drone,glitch,stamp,boom,tick,sting,bleep}.mp3.
+```
+python3 tools/mkwords.py && python3 tools/gen_l.py && python3 tools/gen_s.py s1 s2
+bash tools/fin.sh s1 LipoC_FAKE_Suspense; bash tools/fin.sh s2 LipoC_FAKE_Marah; bash tools/covers.sh
+```

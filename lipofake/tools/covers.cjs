@@ -44,7 +44,13 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
 const C = [
   ['LipoC_ORI_vs_FAKE', 'bg', 800, 'JANGAN TERSALAH BELI!', 'LIPO-C ORI', 112, 'vs FAKE!', 140,
     [['front', 'ORI vs FAKE', 'center 40%'], ['email', 'EMAIL LAIN', 'center 45%'], ['cups', 'UJI DALAM AIR', 'center 35%']],
-    'Narinar <b>Lipo-C Improved Formula</b>', [['&#10003;', 'ORI: PEKAT'], ['&#10003;', 'TAK CAMPUR AIR']], 1.5],
+    'Narinar <b>Lipo-C Improved Formula</b>', [['&#10003;', 'ORI: LIKAT'], ['&#10003;', 'TAK CAMPUR AIR']], 1.5],
+  ['LipoC_FAKE_Suspense', 's1bg', 640, 'SENANG KENA TIPU!', 'LIPO-C FAKE', 118, '4 BUKTI!', 150,
+    [['s1a', 'TULISAN LAIN', 'center 50%'], ['email', 'EMAIL LAIN', 'center 45%'], ['s1c', 'BERCAMPUR AIR', 'center 40%']],
+    'Narinar <b>Lipo-C Improved Formula</b>', [['&#10003;', 'CARA KENAL ORI'], ['&#10003;', 'ORI DI BEG KUNING']], 1.08],
+  ['LipoC_FAKE_Marah', 's2bg', 760, 'BENDA MASUK BADAN!', 'JANGAN JUAL', 118, 'FAKE!', 170,
+    [['s2a', 'DAH MINUM 7!', 'center 45%'], ['sachet', 'DITIRU SEMUA', 'center 45%'], ['s2c', 'CAIR GILA', 'center 30%']],
+    'Narinar <b>Lipo-C Improved Formula</b>', [['&#10003;', 'JANGAN TERTIPU'], ['&#10003;', 'BELI YANG ORI']], 1.5],
 ];
 
 const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips, sc = 1]) => `

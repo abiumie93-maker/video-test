@@ -43,7 +43,8 @@ def main():
     s = lambda w, n: v.o(src(M, w, n), M)
 
     # ---------------------------------------------------------------- spans (source seconds of M)
-    v.run(M, 114.8, 127.65)    # HOOK: bila saya beli yang ini pula ... packaging tak sama. Alamak, adakah saya dah terminum yang fake? Aduh.
+    v.run(M, 122.4, 127.65)    # HOOK (first words): adakah saya dah terminum yang fake? Aduh.
+    v.run(M, 114.8, 121.03)    # bila saya beli yang ini pula, Lipo-C yang baru, saya tengok packaging dia tak sama guys
     v.run(M, 21.2, 31.05)      # korang tengok ni. nampak sama kan? tapi bila tengok betul-betul, lain guys
     v.run(M, 71.8, 77.7)       # STORY: saya dah amalkan yang ni lepas sepuluh hari selepas saya operation
     v.run(M, 88.1, 103.45)     # untuk improve luka, cepatkan penyembuhan, beli lagi Lipo-C ... platform lain, murah RM10
@@ -55,23 +56,21 @@ def main():
     v.run(M, 129.0, 141.75)    # 2 UJI: dengar kata ori lebih pekat, tak campur dengan air sebab salutan lipid
     v.run(M, 146.6, 152.45)    # ini Lipo-C original yang saya beli dari HQ
     v.run(M, 157.9, 162.3)     # yes, color dia macam tu guys. lebih pekat
-    v.run(M, 189.5, 196.5)     # ha nampak tak? sepatutnya dia tak bercampur dengan air sebab salutan lipid, iaitu lemak
+    v.run(M, 170.4, 196.2, min_gap=99)   # pour the ORI into water: ONE continuous shot, no cuts (user 2026-12-22): ... tak bercampur sebab salutan lipid
     v.run(M, 234.4, 241.0)     # FAKE: oh korang nampak tak? cair gila guys ... tengok warna dia
-    v.run(M, 251.5, 258.2)     # dia ada juga rasa macam ori tapi macam manis, macam air gula
     v.run(M, 284.6, 296.3)     # korang nampak dia bercampur dengan air; ori tak bercampur ... confirm fake
     v.run(M, 373.1, 389.05)    # 3 DITIRU: nutritional facts sama, EFGEE Wellness sama, warna tulisan & font sahaja berbeza
     v.run(M, 299.05, 303.8)    # AMARAN: tolong jangan jadi macam saya, tolong sangat-sangat jangan beli yang fake
-    v.run(M, 408.0, 412.95)    # yang bahaya pada badan adalah kita, saya dah amalkan tujuh paket
     v.run(M, 424.45, 429.7)    # kalau beli yang macam ni tak payah beli lah ... bukan untuk kesihatan, mungkin memudaratkan
-    v.run(M, 483.3, 491.45)     # saya tak nak korang tertipu macam saya. tolong guys, beli yang original saja
+    v.run(M, 487.8, 491.45)     # saya tak nak korang tertipu macam saya. tolong guys, beli yang original saja
     v.run(M, 429.8, 436.85)    # CTA: dapatkan Narinar Lipo-C yang original dekat beg kuning ni, saya letak yang original sahaja
 
     # ---------------------------------------------------------------- hook: him cut out in front of the ORI/FAKE photo
-    hend = o(127.65)
+    hend = o(121.03)
     hb = X.behind(IMG + "src/hook_front.jpg", 0, hend, kind="img", height=1250, push=1.1, fade=0)
     T.wipe(hb, hend - .45, rev=True)
-    T.title(("Lipo-C saya", 0.0), [(f"ORI vs {R('FAKE?')}", 0.0, 120)], s("Alamak", 121.9) - .05, top=150, cut_sfx=False)
-    T.title(("adakah saya dah", s("adakah", 123.4)), [(f"Terminum {R('FAKE?!')}", s("fake", 126.5) - .2, 108)], hend + .15, top=150)
+    T.title(("adakah saya dah", 0.0), [(f"Terminum {R('FAKE?!')}", 0.0, 108)], o(127.65) + .1, top=150, cut_sfx=False)
+    T.title(("Lipo-C saya", o(114.8) + .1), [(f"ORI vs {R('FAKE?')}", o(114.8) + .3, 120)], hend + .15, top=150)
 
     T.flash(o(21.2) + .02)
     icut(T, IMG + "c_front.jpg", s("Nampak", 22.9), o(31.05))
@@ -92,7 +91,7 @@ def main():
     icut(T, IMG + "c_front.jpg", s("tulisan", 32.2), s("Lepas", 37.6) - .05)
     T.title(("1. tulisan Improved Formula", s("tulisan", 32.2)), [(G("ORI: 1 Baris"), s("panjang", 35.0), 112),
             (R("FAKE: 2 Baris"), s("bawah", 36.3) - .2, 112)], s("Lepas", 37.6) - .05, top=150, cut_sfx=False)
-    T.title(("warna oren", s("colour", 38.0)), [(G("ORI Pekat"), s("pekat", 46.6), 112), (R("FAKE Cair"), s("cair", 48.2), 112)],
+    T.title(("warna oren", s("colour", 38.0)), [(R("FAKE Pekat"), s("pekat", 46.6), 112), (G("ORI Cair"), s("cair", 48.2), 112)],
             s("Belakang", 49.4) - .05, top=150)
     icut(T, IMG + "c_back.jpg", s("Belakang", 49.4), o(51.1))
     T.title(("belakang pun", s("Belakang", 49.4)), [("Tak Sama", s("sama", 50.9) - .3, 140, "y")], o(51.1), top=150, cut_sfx=False)
@@ -108,17 +107,18 @@ def main():
 
     # ---------------------------------------------------------------- 2 UJI
     T.flash(o(129.0) + .02)
-    T.title(("2. dengar kata yang ori", s("original", 133.8)), [("Lebih Pekat", s("pekat", 136.0), 124, "y"),
+    T.title(("2. dengar kata yang ori", s("original", 133.8)), [("Lebih Likat", s("pekat", 136.0), 124, "y"),
             ("Tak Campur Air", s("campur", 137.7), 112)], s("salutan", 140.7) - .1, top=150, cut_sfx=False)
     T.title(("sebab ada", s("salutan", 140.7) - .1), [("Salutan Lipid", s("lipid", 141.3), 124, "y")], o(141.75) + .1, top=150)
     T.title((G("ORIGINAL"), s("original", 148.6)), [("Beli Dari HQ", s("HQ", 151.8) - .2, 124, "y")], o(152.4), top=150)
-    T.title(("warna dia", s("color", 158.6)), [(G("Pekat!"), s("pekat", 161.8) - .3, 170)], o(162.3) + .1, top=150, cut_sfx=False)
+    T.title(("isi ORI", s("color", 158.6)), [(G("Likat!"), s("pekat", 161.8) - .3, 170)], o(162.3) + .1, top=150, cut_sfx=False)
+    T.title((G("ORI"), s("test", 171.0)), [("Test Dalam Air", s("air", 171.7), 116, "y")], s("Nampak", 181.8) + .2, top=150, cut_sfx=False)
+    T.title(None, [("Bercampur Ke Tidak?", s("bercampur", 180.5) - .2, 96)], s("Sepatutnya", 189.6) - .05, top=150)
     T.title(("masuk air,", s("Sepatutnya", 189.6) + .05), [(G("Tak Bercampur"), s("bercampur", 190.7), 116)], s("salutan", 192.8), top=150)
-    T.title(("sebab salutan", s("salutan", 192.8)), [("Lipid = Lemak", s("lemak", 194.1) - .3, 124, "y")], o(196.5) + .1, top=150,
+    T.title(("sebab salutan", s("salutan", 192.8)), [("Lipid = Lemak", s("lemak", 194.1) - .3, 124, "y")], o(196.2) + .1, top=150,
             cut_sfx=False)
     T.flash(o(234.4) + .02)
     T.title((R("yang FAKE"), s("Cair", 236.8) - .4), [(R("Cair Gila!"), s("Cair", 236.8), 160)], o(241.0) + .1, top=150)
-    T.title(("rasa dia", s("manis", 256.0) - .5), [("Macam Air Gula", s("gula", 257.6) - .4, 116, "y")], o(258.2) + .1, top=150, cut_sfx=False)
     T.title((R("FAKE"), s("bercampur", 286.4) - .2), [(R("Bercampur Air"), s("bercampur", 286.4), 116)], s("original", 289.9) - .3, top=150)
     T.title((G("ORI"), s("original", 289.9) - .3), [(G("Tak Bercampur"), s("bercampur", 291.5), 116)], s("confirm", 295.2), top=150,
             cut_sfx=False)
@@ -139,7 +139,6 @@ def main():
     T.title(("tolong", s("tolong", 299.1)), [("Jangan Jadi", s("jangan", 300.0), 124), ("Macam Saya", s("macam", 300.6), 124, "y")],
             s("tolong", 301.3) - .05, top=150, cut_sfx=False)
     T.title(None, [("Jangan Beli", s("jangan", 302.4), 124), (R("Yang FAKE!"), s("fake", 304.6) - .4, 124)], o(303.8) + .1, top=150)
-    T.title(("saya dah minum", s("amalkan", 411.4)), [(R("7 Paket"), s("tujuh", 412.1), 160)], o(412.95) + .1, top=150, cut_sfx=False)
     T.title(("bukan untuk kesihatan,", s("bukan", 426.9)), [(R("Memudaratkan"), s("memudaratkan", 428.7) - .2, 116)], o(429.7) + .1, top=150)
     T.title(("tolong beli yang", s("Beli", 489.8)), [(G("ORIGINAL"), s("original", 490.6), 150)], o(491.45) + .1, top=150)
     T.flash(o(429.8) + .02)

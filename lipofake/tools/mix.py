@@ -8,6 +8,8 @@ from common import PEAK, DUR, ROOT
 proj = os.path.join(ROOT, sys.argv[1])
 plan = json.load(open(os.path.join(proj, "edit-plan.json")))
 total = plan["total"]
+if os.environ.get("NOSFX"):        # voice only (for checking the cuts with a transcriber)
+    plan["sfx"] = []
 A = os.path.join(ROOT, "assets")
 inputs = ["-stream_loop", "-1", "-i", os.path.join(ROOT, plan["music_file"])]
 fc, labels = [], []

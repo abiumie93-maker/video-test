@@ -14,12 +14,15 @@ WORDS = json.load(open(os.path.join(ROOT, "transcript.json")))
 # Bundled SFX: where the loud part peaks, how much of the file to use, default gain.
 PEAK = {"whoosh": .162, "whoosh-short": .162, "pop": .12, "impact-bass-1": .073, "riser": 3.472,
         "click-soft": .05, "notification": .229, "error": .745,
-        "tap": .002, "shutter": .142, "flash": .223}
+        "tap": .002, "shutter": .142, "flash": .223,
+        "heartbeat": .04, "drone": 0.0, "glitch": .01, "stamp": .03, "boom": .04, "tick": .003, "sting": .04, "bleep": .01}
 DUR = {"whoosh": .574, "whoosh-short": .574, "pop": .72, "impact-bass-1": 2.1, "riser": 3.6,
        "click-soft": .365, "notification": 1.5, "error": 1.0,
-       "tap": .12, "shutter": .32, "flash": 1.3}
+       "tap": .12, "shutter": .32, "flash": 1.3,
+       "heartbeat": 1.1, "drone": 150.0, "glitch": .4, "stamp": 1.2, "boom": 2.6, "tick": .1, "sting": 2.2, "bleep": .9}
 VOL = {"whoosh": .55, "whoosh-short": .45, "pop": .6, "impact-bass-1": .5, "riser": .28,
-       "click-soft": .6, "notification": .4, "error": .55, "tap": .35, "shutter": .4, "flash": .45}
+       "click-soft": .6, "notification": .4, "error": .55, "tap": .35, "shutter": .4, "flash": .45,
+       "heartbeat": .6, "drone": .12, "glitch": .4, "stamp": .6, "boom": .55, "tick": .3, "sting": .45, "bleep": .3}
 
 FONTS_CSS = """
   @font-face { font-family:'Caveat'; font-weight:700; src:url('assets/fonts/caveat-700.woff2') format('woff2'); }
