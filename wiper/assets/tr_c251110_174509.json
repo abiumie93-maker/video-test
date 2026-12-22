@@ -1,0 +1,434 @@
+[
+  {
+    "text": "ok",
+    "start": 0.18,
+    "end": 0.33,
+    "id": "w0"
+  },
+  {
+    "text": "guys,",
+    "start": 0.33,
+    "end": 0.72,
+    "id": "w1"
+  },
+  {
+    "text": "sekarang",
+    "start": 0.72,
+    "end": 1.44,
+    "id": "w2"
+  },
+  {
+    "text": "aku",
+    "start": 1.44,
+    "end": 1.71,
+    "id": "w3"
+  },
+  {
+    "text": "cuba",
+    "start": 1.71,
+    "end": 2.07,
+    "id": "w4"
+  },
+  {
+    "text": "spray",
+    "start": 2.07,
+    "end": 2.52,
+    "id": "w5"
+  },
+  {
+    "text": "sabun",
+    "start": 2.52,
+    "end": 3,
+    "id": "w6"
+  },
+  {
+    "text": "ni",
+    "start": 3,
+    "end": 3.34,
+    "id": "w7"
+  },
+  {
+    "text": "kat",
+    "start": 3.64,
+    "end": 3.69,
+    "id": "w8"
+  },
+  {
+    "text": "geridaku,",
+    "start": 3.71,
+    "end": 4.76,
+    "id": "w9"
+  },
+  {
+    "text": "dan",
+    "start": 4.76,
+    "end": 4.88,
+    "id": "w10"
+  },
+  {
+    "text": "kita",
+    "start": 4.95,
+    "end": 5.18,
+    "id": "w11"
+  },
+  {
+    "text": "akan",
+    "start": 5.18,
+    "end": 5.42,
+    "id": "w12"
+  },
+  {
+    "text": "tengok",
+    "start": 5.42,
+    "end": 5.78,
+    "id": "w13"
+  },
+  {
+    "text": "daripada",
+    "start": 5.78,
+    "end": 6.25,
+    "id": "w14"
+  },
+  {
+    "text": "dalam",
+    "start": 6.25,
+    "end": 6.6,
+    "id": "w15"
+  },
+  {
+    "text": "ni",
+    "start": 6.6,
+    "end": 6.76,
+    "id": "w16"
+  },
+  {
+    "text": "boleh",
+    "start": 7.07,
+    "end": 7.12,
+    "id": "w17"
+  },
+  {
+    "text": "nampak,",
+    "start": 7.13,
+    "end": 7.74,
+    "id": "w18"
+  },
+  {
+    "text": "boleh",
+    "start": 7.74,
+    "end": 8.2,
+    "id": "w19"
+  },
+  {
+    "text": "bilang",
+    "start": 8.2,
+    "end": 8.71,
+    "id": "w20"
+  },
+  {
+    "text": "tak?",
+    "start": 8.71,
+    "end": 10.718,
+    "id": "w21"
+  },
+  {
+    "text": "jom,",
+    "start": 10.718,
+    "end": 12.727,
+    "id": "w22"
+  },
+  {
+    "text": "kita",
+    "start": 12.727,
+    "end": 14.735,
+    "id": "w23"
+  },
+  {
+    "text": "cuba",
+    "start": 14.735,
+    "end": 16.743,
+    "id": "w24"
+  },
+  {
+    "text": "tengok",
+    "start": 16.743,
+    "end": 18.752,
+    "id": "w25"
+  },
+  {
+    "text": "daripada",
+    "start": 18.752,
+    "end": 20.76,
+    "id": "w26"
+  },
+  {
+    "text": "dalam",
+    "start": 20.76,
+    "end": 22.35,
+    "id": "w27"
+  },
+  {
+    "text": "so",
+    "start": 22.35,
+    "end": 28.2,
+    "id": "w28"
+  },
+  {
+    "text": "dekat",
+    "start": 28.2,
+    "end": 28.45,
+    "id": "w29"
+  },
+  {
+    "text": "dalam",
+    "start": 28.45,
+    "end": 28.83,
+    "id": "w30"
+  },
+  {
+    "text": "memang",
+    "start": 28.83,
+    "end": 29.29,
+    "id": "w31"
+  },
+  {
+    "text": "tak",
+    "start": 29.29,
+    "end": 29.46,
+    "id": "w32"
+  },
+  {
+    "text": "jelas",
+    "start": 29.53,
+    "end": 29.91,
+    "id": "w33"
+  },
+  {
+    "text": "lah,",
+    "start": 29.91,
+    "end": 30.527,
+    "id": "w34"
+  },
+  {
+    "text": "kita",
+    "start": 30.527,
+    "end": 31.143,
+    "id": "w35"
+  },
+  {
+    "text": "cuba",
+    "start": 31.143,
+    "end": 31.76,
+    "id": "w36"
+  },
+  {
+    "text": "wow,",
+    "start": 31.76,
+    "end": 32.38,
+    "id": "w37"
+  },
+  {
+    "text": "sekali",
+    "start": 32.38,
+    "end": 32.98,
+    "id": "w38"
+  },
+  {
+    "text": "je",
+    "start": 33.04,
+    "end": 33.26,
+    "id": "w39"
+  },
+  {
+    "text": "dah",
+    "start": 33.26,
+    "end": 33.59,
+    "id": "w40"
+  },
+  {
+    "text": "hilang",
+    "start": 33.6,
+    "end": 34.2,
+    "id": "w41"
+  },
+  {
+    "text": "guys",
+    "start": 34.25,
+    "end": 34.26,
+    "id": "w42"
+  },
+  {
+    "text": "dan",
+    "start": 34.26,
+    "end": 35.693,
+    "id": "w43"
+  },
+  {
+    "text": "bunyi",
+    "start": 35.693,
+    "end": 37.127,
+    "id": "w44"
+  },
+  {
+    "text": "ni",
+    "start": 37.127,
+    "end": 38.56,
+    "id": "w45"
+  },
+  {
+    "text": "memang",
+    "start": 38.56,
+    "end": 38.63,
+    "id": "w46"
+  },
+  {
+    "text": "senyap",
+    "start": 38.96,
+    "end": 40.27,
+    "id": "w47"
+  },
+  {
+    "text": "lah",
+    "start": 40.29,
+    "end": 40.46,
+    "id": "w48"
+  },
+  {
+    "text": "guys",
+    "start": 40.46,
+    "end": 40.54,
+    "id": "w49"
+  },
+  {
+    "text": "memang",
+    "start": 40.54,
+    "end": 43.4,
+    "id": "w50"
+  },
+  {
+    "text": "senyap",
+    "start": 43.4,
+    "end": 46.26,
+    "id": "w51"
+  },
+  {
+    "text": "bunyi",
+    "start": 46.26,
+    "end": 46.47,
+    "id": "w52"
+  },
+  {
+    "text": "dia,",
+    "start": 46.66,
+    "end": 47.64,
+    "id": "w53"
+  },
+  {
+    "text": "so",
+    "start": 47.64,
+    "end": 47.72,
+    "id": "w54"
+  },
+  {
+    "text": "korang",
+    "start": 47.72,
+    "end": 47.97,
+    "id": "w55"
+  },
+  {
+    "text": "memang",
+    "start": 47.97,
+    "end": 48.25,
+    "id": "w56"
+  },
+  {
+    "text": "boleh",
+    "start": 48.31,
+    "end": 48.64,
+    "id": "w57"
+  },
+  {
+    "text": "percaya",
+    "start": 48.64,
+    "end": 49.13,
+    "id": "w58"
+  },
+  {
+    "text": "dengan",
+    "start": 49.13,
+    "end": 49.78,
+    "id": "w59"
+  },
+  {
+    "text": "brand",
+    "start": 50.1,
+    "end": 50.23,
+    "id": "w60"
+  },
+  {
+    "text": "daripada",
+    "start": 50.23,
+    "end": 50.93,
+    "id": "w61"
+  },
+  {
+    "text": "Nakamichi",
+    "start": 50.95,
+    "end": 51.77,
+    "id": "w62"
+  },
+  {
+    "text": "ni",
+    "start": 51.83,
+    "end": 52.2,
+    "id": "w63"
+  },
+  {
+    "text": "korang",
+    "start": 52.35,
+    "end": 52.49,
+    "id": "w64"
+  },
+  {
+    "text": "dapatkan",
+    "start": 52.57,
+    "end": 52.91,
+    "id": "w65"
+  },
+  {
+    "text": "terus",
+    "start": 52.91,
+    "end": 53.17,
+    "id": "w66"
+  },
+  {
+    "text": "dekat",
+    "start": 53.17,
+    "end": 53.42,
+    "id": "w67"
+  },
+  {
+    "text": "beli",
+    "start": 53.42,
+    "end": 53.62,
+    "id": "w68"
+  },
+  {
+    "text": "kuning",
+    "start": 53.62,
+    "end": 53.91,
+    "id": "w69"
+  },
+  {
+    "text": "guys",
+    "start": 53.91,
+    "end": 54.19,
+    "id": "w70"
+  },
+  {
+    "text": "APROVE!",
+    "start": 54.53,
+    "end": 56.2,
+    "id": "w71"
+  }
+]

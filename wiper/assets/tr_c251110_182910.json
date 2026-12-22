@@ -1,0 +1,308 @@
+[
+  {
+    "text": "So",
+    "start": 0.23,
+    "end": 0.38,
+    "id": "w0"
+  },
+  {
+    "text": "guys",
+    "start": 0.38,
+    "end": 0.7,
+    "id": "w1"
+  },
+  {
+    "text": "kita",
+    "start": 0.7,
+    "end": 1.17,
+    "id": "w2"
+  },
+  {
+    "text": "nak",
+    "start": 1.17,
+    "end": 1.51,
+    "id": "w3"
+  },
+  {
+    "text": "cuba",
+    "start": 1.52,
+    "end": 1.99,
+    "id": "w4"
+  },
+  {
+    "text": "wiper",
+    "start": 1.99,
+    "end": 2.54,
+    "id": "w5"
+  },
+  {
+    "text": "baru",
+    "start": 2.6,
+    "end": 3,
+    "id": "w6"
+  },
+  {
+    "text": "daripada",
+    "start": 3,
+    "end": 3.37,
+    "id": "w7"
+  },
+  {
+    "text": "Nakamichi",
+    "start": 3.46,
+    "end": 3.99,
+    "id": "w8"
+  },
+  {
+    "text": "Kita",
+    "start": 3.99,
+    "end": 4.31,
+    "id": "w9"
+  },
+  {
+    "text": "gunakan",
+    "start": 4.31,
+    "end": 4.77,
+    "id": "w10"
+  },
+  {
+    "text": "air,",
+    "start": 4.77,
+    "end": 5.18,
+    "id": "w11"
+  },
+  {
+    "text": "kita",
+    "start": 5.18,
+    "end": 5.54,
+    "id": "w12"
+  },
+  {
+    "text": "sirap",
+    "start": 5.54,
+    "end": 5.98,
+    "id": "w13"
+  },
+  {
+    "text": "tengok",
+    "start": 6,
+    "end": 7,
+    "id": "w14"
+  },
+  {
+    "text": "ke",
+    "start": 7,
+    "end": 8.5,
+    "id": "w15"
+  },
+  {
+    "text": "depannya",
+    "start": 8.5,
+    "end": 10,
+    "id": "w16"
+  },
+  {
+    "text": "Oh,",
+    "start": 10,
+    "end": 11.5,
+    "id": "w17"
+  },
+  {
+    "text": "ambik",
+    "start": 11.5,
+    "end": 13,
+    "id": "w18"
+  },
+  {
+    "text": "gawur",
+    "start": 13,
+    "end": 14.91,
+    "id": "w19"
+  },
+  {
+    "text": "Nampak",
+    "start": 14.91,
+    "end": 17.145,
+    "id": "w20"
+  },
+  {
+    "text": "lah",
+    "start": 17.145,
+    "end": 19.38,
+    "id": "w21"
+  },
+  {
+    "text": "guys",
+    "start": 19.38,
+    "end": 20.98,
+    "id": "w22"
+  },
+  {
+    "text": "So,",
+    "start": 29.38,
+    "end": 30.91,
+    "id": "w23"
+  },
+  {
+    "text": "ha?",
+    "start": 30.99,
+    "end": 31,
+    "id": "w24"
+  },
+  {
+    "text": "Oh,",
+    "start": 31,
+    "end": 34.31,
+    "id": "w25"
+  },
+  {
+    "text": "clear",
+    "start": 34.31,
+    "end": 34.45,
+    "id": "w26"
+  },
+  {
+    "text": "guys",
+    "start": 34.47,
+    "end": 35.98,
+    "id": "w27"
+  },
+  {
+    "text": "Memang",
+    "start": 35.98,
+    "end": 41.38,
+    "id": "w28"
+  },
+  {
+    "text": "clear",
+    "start": 41.38,
+    "end": 42.98,
+    "id": "w29"
+  },
+  {
+    "text": "So",
+    "start": 42.98,
+    "end": 43.29,
+    "id": "w30"
+  },
+  {
+    "text": "inilah",
+    "start": 43.29,
+    "end": 43.58,
+    "id": "w31"
+  },
+  {
+    "text": "brand",
+    "start": 43.7,
+    "end": 43.96,
+    "id": "w32"
+  },
+  {
+    "text": "daripada",
+    "start": 43.96,
+    "end": 44.54,
+    "id": "w33"
+  },
+  {
+    "text": "Nakamichi",
+    "start": 44.54,
+    "end": 45.19,
+    "id": "w34"
+  },
+  {
+    "text": "punya",
+    "start": 45.21,
+    "end": 45.54,
+    "id": "w35"
+  },
+  {
+    "text": "wiper",
+    "start": 45.57,
+    "end": 46,
+    "id": "w36"
+  },
+  {
+    "text": "Dan",
+    "start": 46,
+    "end": 46.38,
+    "id": "w37"
+  },
+  {
+    "text": "memang",
+    "start": 46.38,
+    "end": 46.71,
+    "id": "w38"
+  },
+  {
+    "text": "harga",
+    "start": 46.75,
+    "end": 47.06,
+    "id": "w39"
+  },
+  {
+    "text": "pun",
+    "start": 47.12,
+    "end": 47.34,
+    "id": "w40"
+  },
+  {
+    "text": "tak",
+    "start": 47.34,
+    "end": 47.58,
+    "id": "w41"
+  },
+  {
+    "text": "mahal,",
+    "start": 47.58,
+    "end": 48.09,
+    "id": "w42"
+  },
+  {
+    "text": "korang",
+    "start": 48.09,
+    "end": 48.37,
+    "id": "w43"
+  },
+  {
+    "text": "boleh",
+    "start": 48.37,
+    "end": 48.57,
+    "id": "w44"
+  },
+  {
+    "text": "dapatkan",
+    "start": 48.6,
+    "end": 49,
+    "id": "w45"
+  },
+  {
+    "text": "terus",
+    "start": 49,
+    "end": 49.25,
+    "id": "w46"
+  },
+  {
+    "text": "dari",
+    "start": 49.25,
+    "end": 49.37,
+    "id": "w47"
+  },
+  {
+    "text": "Kabir",
+    "start": 49.46,
+    "end": 49.65,
+    "id": "w48"
+  },
+  {
+    "text": "Kuling",
+    "start": 49.69,
+    "end": 49.99,
+    "id": "w49"
+  },
+  {
+    "text": "Approved!",
+    "start": 50.38,
+    "end": 52,
+    "id": "w50"
+  }
+]

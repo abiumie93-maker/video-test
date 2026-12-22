@@ -1,0 +1,98 @@
+[
+  {
+    "text": "Sari",
+    "start": 0,
+    "end": 0.2,
+    "id": "w0"
+  },
+  {
+    "text": "kata",
+    "start": 0.25,
+    "end": 0.4,
+    "id": "w1"
+  },
+  {
+    "text": "oleh",
+    "start": 0.4,
+    "end": 0.61,
+    "id": "w2"
+  },
+  {
+    "text": "Anwar",
+    "start": 0.61,
+    "end": 0.86,
+    "id": "w3"
+  },
+  {
+    "text": "Hashim",
+    "start": 0.86,
+    "end": 1.17,
+    "id": "w4"
+  },
+  {
+    "text": "Mediacorp",
+    "start": 1.17,
+    "end": 1.61,
+    "id": "w5"
+  },
+  {
+    "text": "Pte",
+    "start": 1.62,
+    "end": 1.77,
+    "id": "w6"
+  },
+  {
+    "text": "Ltd",
+    "start": 1.77,
+    "end": 2,
+    "id": "w7"
+  },
+  {
+    "text": "Sari",
+    "start": 30,
+    "end": 30.34,
+    "id": "w8"
+  },
+  {
+    "text": "kata",
+    "start": 30.36,
+    "end": 30.68,
+    "id": "w9"
+  },
+  {
+    "text": "oleh",
+    "start": 30.68,
+    "end": 31.01,
+    "id": "w10"
+  },
+  {
+    "text": "Anwar",
+    "start": 31.02,
+    "end": 31.44,
+    "id": "w11"
+  },
+  {
+    "text": "Hashim",
+    "start": 31.45,
+    "end": 32,
+    "id": "w12"
+  },
+  {
+    "text": "Mediacorp",
+    "start": 32,
+    "end": 32.3,
+    "id": "w13"
+  },
+  {
+    "text": "Pte",
+    "start": 32.3,
+    "end": 32.6,
+    "id": "w14"
+  },
+  {
+    "text": "Ltd",
+    "start": 32.6,
+    "end": 32.9,
+    "id": "w15"
+  }
+]
