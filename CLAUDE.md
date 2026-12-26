@@ -149,6 +149,16 @@ Cutout perlu `pip install mediapipe && apt-get install -y libegl1 libgles2`.
 - Teks burned-in dalam footage pengguna (tajuk/label CapCut): jangan tindih, tambah `X.quiet` dan atur tajuk di luar masa itu.
 - Cover photo tetap wajib (lihat aliran kerja langkah 6).
 
+## Format "KINETIC" (klip rujukan reviewer "5 kekurangan", 2026-12-26) — guna bila pengguna minta "macam video ni" / kinetic
+Pengguna: "Cuba buat video lipokids macam video lagi 1 ni". Rujukan: `lkref/` (README, `lkref/tools/kin.py`, demo
+`lkref/tools/gen_k.py` → "LipoKids_Kisah_Anak"). Belum diluluskan sebagai default (default kekal TOUR).
+- Talking head, suara asal sepanjang video, jump cut rapat. **Sari kata kinetik setiap frasa, kiri atas** (x 64, y≈150):
+  baris kecil Montserrat 700 + **kata kunci BESAR** (Montserrat 800 ~96px) ditaip huruf demi huruf + baris kecil;
+  putih atas footage/biru, hitam atas kertas. `K.captions()`.
+- Latar bertukar: footage penuh / **kanvas kertas** (`K.paper`) atau **kanvas biru blueprint** (`K.blue`) dengan footage /
+  b-roll dalam kad bulat besar; dissolve **blok piksel biru** (`K.pix`) pada setiap tukar kanvas; **tag merah** seksyen
+  (`K.tag`), **label merah + garisan** (`K.label`), hati merah (`K.heart`). Penutup: kad beg kuning + follow (TOUR).
+
 ## Format "EXPLAINER" (klip rujukan rupiah/IHSG, 2026-12-10) — format sebelum TOUR, guna bila pengguna minta "explainer"
 Pengguna: "Lepas ni follow step up dan konsep video ni.. Tapi kekalkan follow @khalidkacak utk akhir video".
 Rujukan: `explainer/` (README, demo `explainer/tools/gen.py` atas footage EPFR). Salin `explainer/tools/` (gen.py, expl.py,
