@@ -45,6 +45,12 @@ const C = [
   ['LipoKids_Kisah_Anak', 'bg', 620, 'KAMI GAGAL SEBAGAI IBU AYAH?', 'ANAK KAMI', 128, '5X MASUK WAD!', 112,
     [['baby', 'BARU LAHIR', 'center 45%'], ['neb', 'SEDUT GAS', 'center 40%'], ['now', 'SEKARANG', 'center 40%']],
     'Rosswell <b>Lipo-Kids</b>', [['&#10003;', 'PENGALAMAN SENDIRI'], ['&#10003;', 'ADA DI BEG KUNING']], 1.0],
+  ['LipoKids_Kenapa_Pilih', 'k2bg', 560, 'DIA TAK JANJI APA-APA', 'KENAPA KAMI', 118, 'PILIH INI?', 140,
+    [['k2a', 'TANPA GULA', 'center 45%'], ['k2b', 'BAHAN ASLI', 'center 50%'], ['k2c', 'ANAK SUKA', 'center 35%']],
+    'Rosswell <b>Lipo-Kids</b>', [['&#10003;', '4 SEBAB'], ['&#10003;', 'ADA DI BEG KUNING']], 1.0],
+  ['LipoKids_Anak_Susah_Makan', 'k3bg', 280, 'MAK AYAH, TENGOK NI', 'SUSAH MAKAN', 118, '&amp; MUDAH SAKIT?', 100,
+    [['picky', 'SUSAH MAKAN', 'center 40%'], ['neb', 'MASUK WAD', 'center 40%'], ['now', 'SEKARANG', 'center 40%']],
+    'Rosswell <b>Lipo-Kids</b>', [['&#10003;', 'PENGALAMAN SENDIRI'], ['&#10003;', 'ADA DI BEG KUNING']], 1.0],
 ];
 
 const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips, sc = 1]) => `

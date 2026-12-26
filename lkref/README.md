@@ -10,5 +10,6 @@ dissolve, red section tags, red labels with a leader line, heart pop, then beg k
   (main = lv_0_20241206142116, lv26 = lv_0_20260807113201 "7 years ago vs now", VID_* -> cYYMMDD_HHMMSS).
 - Transcript: hyperframes transcribe (medium, ms) in 50 s chunks -> `assets/tr_main.json`; `python3 tools/mkwords.py`.
 - `python3 tools/gen_k.py k1` -> `k1/`; `bash tools/fin.sh k1 LipoKids_Kisah_Anak` (NOMUSIC); `bash tools/covers.sh`.
+- `python3 tools/gen_k.py k2 k3` -> `k2/` ("kenapa kami pilih", 4 sebab) and `k3/` ("anak susah makan & mudah sakit?"), same main clip, different cut; `fin.sh k2 LipoKids_Kenapa_Pilih`, `fin.sh k3 LipoKids_Anak_Susah_Makan`.
 - Canvases: `assets/img/paper.jpg`, `blueprint.jpg` (numpy, generated in this repo). Images: `sachet5.jpg`
   (ingredients, no claims), `picky.jpg`, `kotak.jpg`. Claim images ("meningkatkan imun", "mencegah demam") not used.
