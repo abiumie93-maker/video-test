@@ -191,7 +191,8 @@ class Kin:
         ws.sort(key=lambda x: x["t"])
         out, cur = [], []
         for k, x in enumerate(ws):
-            if cur and (x["t"] - cur[-1]["e"] >= .32 or len(cur) >= 7):
+            jump = cur and (x["src"] < cur[-1]["src"] or x["src"] - cur[-1]["src"] > 3.0)   # new source region
+            if cur and (x["t"] - cur[-1]["e"] >= .32 or len(cur) >= 7 or jump):
                 out.append(cur)
                 cur = []
             cur.append(x)
@@ -203,7 +204,8 @@ class Kin:
         # merge 1-word phrases into the previous one when close
         m = []
         for p in out:
-            if m and len(p) == 1 and p[0]["t"] - m[-1][-1]["e"] < .3 and len(m[-1]) < 8:
+            if (m and len(p) == 1 and p[0]["t"] - m[-1][-1]["e"] < .3 and len(m[-1]) < 8
+                    and 0 <= p[0]["src"] - m[-1][-1]["src"] <= 3.0):
                 m[-1].extend(p)
             else:
                 m.append(p)

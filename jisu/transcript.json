@@ -42,111 +42,111 @@
 "file": "main"
 },
 {
-"text": "ya",
-"start": 4.76,
-"end": 4.8,
+"text": "Ooooooh!",
+"start": 8.68,
+"end": 11.06,
 "file": "main"
 },
 {
 "text": "Sebenarnya,",
-"start": 4.8,
-"end": 8.23,
+"start": 11.56,
+"end": 12.38,
 "file": "main"
 },
 {
 "text": "ini",
-"start": 8.23,
-"end": 11.67,
+"start": 12.38,
+"end": 12.62,
 "file": "main"
 },
 {
 "text": "adalah",
-"start": 11.67,
-"end": 12.53,
+"start": 12.62,
+"end": 13.32,
 "file": "main"
 },
 {
 "text": "hadiah",
-"start": 12.93,
-"end": 13.92,
-"file": "main"
-},
-{
-"text": "Wife",
-"start": 14.04,
-"end": 14.44,
-"file": "main"
-},
-{
-"text": "daripada",
-"start": 14.44,
-"end": 15.14,
-"file": "main"
-},
-{
-"text": "dia",
-"start": 15.38,
-"end": 15.67,
-"file": "main"
-},
-{
-"text": "punya",
-"start": 15.67,
-"end": 16.05,
-"file": "main"
-},
-{
-"text": "klinik",
-"start": 16.05,
-"end": 16.52,
-"file": "main"
-},
-{
-"text": "Tapi",
-"start": 16.87,
-"end": 16.97,
-"file": "main"
-},
-{
-"text": "biasalah,",
-"start": 16.97,
-"end": 18.01,
+"start": 13.32,
+"end": 14.1,
 "file": "main"
 },
 {
 "text": "wife",
-"start": 18.0,
-"end": 18.29,
+"start": 14.1,
+"end": 14.54,
+"file": "main"
+},
+{
+"text": "daripada",
+"start": 14.54,
+"end": 15.33,
+"file": "main"
+},
+{
+"text": "dia",
+"start": 15.33,
+"end": 15.68,
+"file": "main"
+},
+{
+"text": "punya",
+"start": 15.68,
+"end": 15.92,
+"file": "main"
+},
+{
+"text": "klinik.",
+"start": 15.92,
+"end": 16.38,
+"file": "main"
+},
+{
+"text": "Tapi",
+"start": 16.72,
+"end": 16.9,
+"file": "main"
+},
+{
+"text": "biasalah,",
+"start": 16.9,
+"end": 18.06,
+"file": "main"
+},
+{
+"text": "wife",
+"start": 18.2,
+"end": 18.45,
 "file": "main"
 },
 {
 "text": "ni",
-"start": 18.29,
-"end": 18.44,
+"start": 18.45,
+"end": 18.62,
 "file": "main"
 },
 {
-"text": "hadiah",
-"start": 18.44,
-"end": 18.97,
+"text": "hadiah,",
+"start": 18.62,
+"end": 19.01,
 "file": "main"
 },
 {
 "text": "kita",
-"start": 18.97,
-"end": 19.18,
+"start": 19.01,
+"end": 19.26,
 "file": "main"
 },
 {
 "text": "yang",
-"start": 19.18,
-"end": 19.48,
+"start": 19.26,
+"end": 19.5,
 "file": "main"
 },
 {
 "text": "unboxingkan.",
-"start": 19.48,
-"end": 20.58,
+"start": 19.5,
+"end": 20.24,
 "file": "main"
 },
 {
@@ -1566,111 +1566,129 @@
 "file": "main"
 },
 {
-"text": "so,",
-"start": 144.67,
-"end": 145.75,
+"text": "So,",
+"start": 145.55,
+"end": 145.95,
 "file": "main"
 },
 {
 "text": "kita",
-"start": 145.75,
-"end": 146.11,
+"start": 146.85,
+"end": 147.1,
 "file": "main"
 },
 {
 "text": "unboxing",
-"start": 146.18,
-"end": 147.55,
+"start": 147.1,
+"end": 147.6,
 "file": "main"
 },
 {
 "text": "benda",
-"start": 147.56,
-"end": 147.89,
+"start": 147.6,
+"end": 147.9,
 "file": "main"
 },
 {
 "text": "yang",
-"start": 147.89,
-"end": 148.11,
+"start": 147.9,
+"end": 148.1,
 "file": "main"
 },
 {
 "text": "paling",
-"start": 148.16,
-"end": 148.57,
+"start": 148.1,
+"end": 148.5,
 "file": "main"
 },
 {
 "text": "kita",
-"start": 148.57,
-"end": 148.67,
+"start": 148.5,
+"end": 148.78,
 "file": "main"
 },
 {
 "text": "mahu",
-"start": 148.96,
-"end": 149.1,
+"start": 148.78,
+"end": 149.04,
 "file": "main"
 },
 {
-"text": "tunggu",
-"start": 149.1,
-"end": 149.55,
+"text": "tunggu.",
+"start": 149.04,
+"end": 149.38,
+"file": "main"
+},
+{
+"text": "Wuuu!",
+"start": 150.8,
+"end": 151.45,
 "file": "main"
 },
 {
 "text": "Ya",
-"start": 150,
-"end": 151.05,
+"start": 151.5,
+"end": 152.07,
 "file": "main"
 },
 {
-"text": "Allah",
-"start": 151.05,
-"end": 152.81,
+"text": "Allah,",
+"start": 152.07,
+"end": 152.9,
 "file": "main"
 },
 {
-"text": "cantiknya,",
-"start": 152.81,
-"end": 156.34,
+"text": "cantiknya!",
+"start": 153.0,
+"end": 154.1,
 "file": "main"
 },
 {
-"text": "saya",
-"start": 156.34,
-"end": 157.06,
+"text": "Fuh!",
+"start": 154.6,
+"end": 155.9,
+"file": "main"
+},
+{
+"text": "Saya",
+"start": 157.15,
+"end": 157.6,
+"file": "main"
+},
+{
+"text": "yang",
+"start": 157.6,
+"end": 157.85,
 "file": "main"
 },
 {
 "text": "lelaki",
-"start": 157.18,
-"end": 158.12,
+"start": 157.85,
+"end": 158.4,
 "file": "main"
 },
 {
 "text": "ni",
-"start": 158.12,
-"end": 158.47,
+"start": 158.4,
+"end": 158.65,
 "file": "main"
 },
 {
 "text": "pun",
-"start": 158.47,
-"end": 158.84,
+"start": 158.65,
+"end": 159.15,
 "file": "main"
 },
 {
 "text": "tergugat",
-"start": 159.17,
-"end": 160.48,
+"start": 159.15,
+"end": 160.0,
 "file": "main"
 },
 {
-"text": "Iman.",
-"start": 160.48,
-"end": 161.03,
+"text": "iman.",
+"start": 160.25,
+"end": 160.6,
 "file": "main"
 },
 {

@@ -1,0 +1,1148 @@
+{
+ "total": 76.12,
+ "vo": [
+  {
+   "name": "main_0",
+   "src_in": 146.8,
+   "src_out": 149.5,
+   "out": 0.0,
+   "dur": 2.7,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_1",
+   "src_in": 149.5,
+   "src_out": 156.0,
+   "out": 2.7,
+   "dur": 6.5,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_2",
+   "src_in": 157.1,
+   "src_out": 160.7,
+   "out": 9.2,
+   "dur": 3.6,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_3",
+   "src_in": 11.5,
+   "src_out": 16.45,
+   "out": 12.8,
+   "dur": 4.95,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_4",
+   "src_in": 16.65,
+   "src_out": 20.3,
+   "out": 17.75,
+   "dur": 3.65,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_5",
+   "src_in": 161.0,
+   "src_out": 162.76,
+   "out": 21.4,
+   "dur": 1.76,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_6",
+   "src_in": 163.36,
+   "src_out": 167.7,
+   "out": 23.16,
+   "dur": 4.34,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_7",
+   "src_in": 169.88,
+   "src_out": 173.15,
+   "out": 27.5,
+   "dur": 3.27,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_8",
+   "src_in": 178.25,
+   "src_out": 180.45,
+   "out": 30.77,
+   "dur": 2.2,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_9",
+   "src_in": 180.63,
+   "src_out": 182.45,
+   "out": 32.97,
+   "dur": 1.82,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_10",
+   "src_in": 229.38,
+   "src_out": 238.6,
+   "out": 34.79,
+   "dur": 9.22,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_11",
+   "src_in": 244.05,
+   "src_out": 248.05,
+   "out": 44.01,
+   "dur": 4.0,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_12",
+   "src_in": 258.25,
+   "src_out": 260.33,
+   "out": 48.01,
+   "dur": 2.08,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_13",
+   "src_in": 260.89,
+   "src_out": 261.41,
+   "out": 50.09,
+   "dur": 0.52,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_14",
+   "src_in": 261.67,
+   "src_out": 262.45,
+   "out": 50.61,
+   "dur": 0.78,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_15",
+   "src_in": 264.35,
+   "src_out": 265.38,
+   "out": 51.39,
+   "dur": 1.03,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_16",
+   "src_in": 265.98,
+   "src_out": 267.15,
+   "out": 52.42,
+   "dur": 1.17,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_17",
+   "src_in": 275.85,
+   "src_out": 277.5,
+   "out": 53.59,
+   "dur": 1.65,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_18",
+   "src_in": 85.18,
+   "src_out": 87.06,
+   "out": 55.24,
+   "dur": 1.88,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_19",
+   "src_in": 87.72,
+   "src_out": 89.95,
+   "out": 57.12,
+   "dur": 2.23,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_20",
+   "src_in": 278.4,
+   "src_out": 278.68,
+   "out": 59.35,
+   "dur": 0.28,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_21",
+   "src_in": 278.88,
+   "src_out": 286.15,
+   "out": 59.63,
+   "dur": 7.27,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  },
+  {
+   "name": "main_22",
+   "src_in": 290.33,
+   "src_out": 294.75,
+   "out": 66.9,
+   "dur": 4.42,
+   "clip": "main",
+   "audio": "assets/a_main.wav",
+   "video": "assets/footage/main.mp4",
+   "gain": 1.0
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0.0,
+   "dur": 2.7,
+   "src": "assets/footage/main.mp4",
+   "ms": 146.8,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s2",
+   "start": 2.7,
+   "dur": 6.5,
+   "src": "assets/footage/main.mp4",
+   "ms": 149.5,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s3",
+   "start": 9.2,
+   "dur": 3.6,
+   "src": "assets/footage/main.mp4",
+   "ms": 157.1,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s4",
+   "start": 12.8,
+   "dur": 4.95,
+   "src": "assets/footage/main.mp4",
+   "ms": 11.5,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s5",
+   "start": 17.75,
+   "dur": 3.65,
+   "src": "assets/footage/main.mp4",
+   "ms": 16.65,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s6",
+   "start": 21.4,
+   "dur": 1.76,
+   "src": "assets/footage/main.mp4",
+   "ms": 161.0,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s7",
+   "start": 23.16,
+   "dur": 4.34,
+   "src": "assets/footage/main.mp4",
+   "ms": 163.36,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s8",
+   "start": 27.5,
+   "dur": 3.27,
+   "src": "assets/footage/main.mp4",
+   "ms": 169.88,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s9",
+   "start": 30.77,
+   "dur": 2.2,
+   "src": "assets/footage/main.mp4",
+   "ms": 178.25,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s10",
+   "start": 32.97,
+   "dur": 1.82,
+   "src": "assets/footage/main.mp4",
+   "ms": 180.63,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s11",
+   "start": 34.79,
+   "dur": 9.22,
+   "src": "assets/footage/main.mp4",
+   "ms": 229.38,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s12",
+   "start": 44.01,
+   "dur": 4.0,
+   "src": "assets/footage/main.mp4",
+   "ms": 244.05,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s13",
+   "start": 48.01,
+   "dur": 2.08,
+   "src": "assets/footage/main.mp4",
+   "ms": 258.25,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s14",
+   "start": 50.09,
+   "dur": 0.52,
+   "src": "assets/footage/main.mp4",
+   "ms": 260.89,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s15",
+   "start": 50.61,
+   "dur": 0.78,
+   "src": "assets/footage/main.mp4",
+   "ms": 261.67,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s16",
+   "start": 51.39,
+   "dur": 1.03,
+   "src": "assets/footage/main.mp4",
+   "ms": 264.35,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s17",
+   "start": 52.42,
+   "dur": 1.17,
+   "src": "assets/footage/main.mp4",
+   "ms": 265.98,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s18",
+   "start": 53.59,
+   "dur": 1.65,
+   "src": "assets/footage/main.mp4",
+   "ms": 275.85,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s19",
+   "start": 55.24,
+   "dur": 1.88,
+   "src": "assets/footage/main.mp4",
+   "ms": 85.18,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s20",
+   "start": 57.12,
+   "dur": 2.23,
+   "src": "assets/footage/main.mp4",
+   "ms": 87.72,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s21",
+   "start": 59.35,
+   "dur": 0.28,
+   "src": "assets/footage/main.mp4",
+   "ms": 278.4,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s22",
+   "start": 59.63,
+   "dur": 7.27,
+   "src": "assets/footage/main.mp4",
+   "ms": 278.88,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s23",
+   "start": 66.9,
+   "dur": 4.42,
+   "src": "assets/footage/main.mp4",
+   "ms": 290.33,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 0
+  },
+  {
+   "id": "s24",
+   "start": 14.42,
+   "dur": 3.31,
+   "src": "assets/img/paper.jpg",
+   "ms": 0.0,
+   "kind": "img",
+   "cls": "",
+   "style": "",
+   "layer": 1
+  },
+  {
+   "id": "s25",
+   "start": 14.42,
+   "dur": 3.31,
+   "src": "assets/footage/c261226_221744.mp4",
+   "ms": 0.3,
+   "kind": "video",
+   "cls": "",
+   "style": "left:90px; top:560px; width:900px; height:1100px; object-fit:cover; border-radius:36px; box-shadow:0 30px 70px rgba(0,0,0,.35);",
+   "layer": 2
+  },
+  {
+   "id": "s26",
+   "start": 25.18,
+   "dur": 2.37,
+   "src": "assets/footage/c261226_221516.mp4",
+   "ms": 8.0,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 1
+  },
+  {
+   "id": "s27",
+   "start": 31.0,
+   "dur": 3.79,
+   "src": "assets/img/blueprint.jpg",
+   "ms": 0.0,
+   "kind": "img",
+   "cls": "",
+   "style": "",
+   "layer": 1
+  },
+  {
+   "id": "s28",
+   "start": 31.0,
+   "dur": 3.79,
+   "src": "assets/img/shop_000325.jpg",
+   "ms": 0.0,
+   "kind": "img",
+   "cls": "",
+   "style": "left:90px; top:640px; width:900px; height:900px; object-fit:contain; border-radius:36px; box-shadow:0 30px 70px rgba(0,0,0,.35);",
+   "layer": 2
+  },
+  {
+   "id": "s29",
+   "start": 44.02,
+   "dur": 3.99,
+   "src": "assets/footage/c261226_221516.mp4",
+   "ms": 20.0,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 1
+  },
+  {
+   "id": "s30",
+   "start": 48.42,
+   "dur": 3.07,
+   "src": "assets/img/paper.jpg",
+   "ms": 0.0,
+   "kind": "img",
+   "cls": "",
+   "style": "",
+   "layer": 1
+  },
+  {
+   "id": "s31",
+   "start": 48.42,
+   "dur": 3.07,
+   "src": "assets/footage/c261226_221839.mp4",
+   "ms": 14.0,
+   "kind": "video",
+   "cls": "",
+   "style": "left:90px; top:560px; width:900px; height:1100px; object-fit:cover; border-radius:36px; box-shadow:0 30px 70px rgba(0,0,0,.35);",
+   "layer": 2
+  },
+  {
+   "id": "s32",
+   "start": 51.34,
+   "dur": 2.72,
+   "src": "assets/img/blueprint.jpg",
+   "ms": 0.0,
+   "kind": "img",
+   "cls": "",
+   "style": "",
+   "layer": 1
+  },
+  {
+   "id": "s33",
+   "start": 51.34,
+   "dur": 2.72,
+   "src": "assets/img/shop_000332.jpg",
+   "ms": 0.0,
+   "kind": "img",
+   "cls": "",
+   "style": "left:90px; top:640px; width:900px; height:900px; object-fit:contain; border-radius:36px; box-shadow:0 30px 70px rgba(0,0,0,.35);",
+   "layer": 2
+  },
+  {
+   "id": "s34",
+   "start": 55.22,
+   "dur": 4.18,
+   "src": "assets/footage/c261226_221647.mp4",
+   "ms": 1.5,
+   "kind": "video",
+   "cls": "",
+   "style": "",
+   "layer": 1
+  },
+  {
+   "id": "s35",
+   "start": 71.32,
+   "dur": 4.8,
+   "src": "assets/footage/main.mp4",
+   "ms": 283.0,
+   "kind": "video",
+   "cls": "",
+   "style": "filter:blur(7px) brightness(.72); transform:scale(1.08);",
+   "layer": 0
+  }
+ ],
+ "sfx": [
+  [
+   "pop",
+   6.25,
+   0.5
+  ],
+  [
+   "pop",
+   0.02,
+   0.35
+  ],
+  [
+   "pop",
+   4.02,
+   0.35
+  ],
+  [
+   "pop",
+   12.88,
+   0.35
+  ],
+  [
+   "pop",
+   14.47,
+   0.3
+  ],
+  [
+   "whoosh-short",
+   14.32,
+   0.3
+  ],
+  [
+   "pop",
+   15.65,
+   0.35
+  ],
+  [
+   "pop",
+   21.46,
+   0.35
+  ],
+  [
+   "whoosh-short",
+   25.18,
+   0.22
+  ],
+  [
+   "pop",
+   31.22,
+   0.35
+  ],
+  [
+   "pop",
+   31.05,
+   0.3
+  ],
+  [
+   "whoosh-short",
+   30.9,
+   0.3
+  ],
+  [
+   "pop",
+   33.68,
+   0.35
+  ],
+  [
+   "whoosh-short",
+   44.02,
+   0.22
+  ],
+  [
+   "pop",
+   48.08,
+   0.35
+  ],
+  [
+   "pop",
+   48.47,
+   0.3
+  ],
+  [
+   "whoosh-short",
+   48.32,
+   0.3
+  ],
+  [
+   "pop",
+   49.61,
+   0.35
+  ],
+  [
+   "pop",
+   51.39,
+   0.3
+  ],
+  [
+   "whoosh-short",
+   51.24,
+   0.3
+  ],
+  [
+   "pop",
+   52.77,
+   0.35
+  ],
+  [
+   "pop",
+   56.96,
+   0.35
+  ],
+  [
+   "whoosh-short",
+   55.22,
+   0.22
+  ],
+  [
+   "notification",
+   67.03,
+   0.35
+  ],
+  [
+   "impact-bass-1",
+   67.43,
+   0.35
+  ],
+  [
+   "click-soft",
+   67.88,
+   0.55
+  ],
+  [
+   "tap",
+   73.32,
+   0.3
+  ],
+  [
+   "tap",
+   73.57,
+   0.3
+  ],
+  [
+   "shutter",
+   73.82,
+   0.4
+  ],
+  [
+   "click-soft",
+   74.42,
+   0.45
+  ],
+  [
+   "tap",
+   6.2,
+   0.12
+  ],
+  [
+   "tap",
+   11.25,
+   0.12
+  ],
+  [
+   "tap",
+   14.62,
+   0.12
+  ],
+  [
+   "tap",
+   17.22,
+   0.12
+  ],
+  [
+   "tap",
+   18.0,
+   0.12
+  ],
+  [
+   "tap",
+   19.72,
+   0.12
+  ],
+  [
+   "tap",
+   20.6,
+   0.12
+  ],
+  [
+   "tap",
+   21.44,
+   0.12
+  ],
+  [
+   "tap",
+   25.48,
+   0.12
+  ],
+  [
+   "tap",
+   30.0,
+   0.12
+  ],
+  [
+   "tap",
+   32.04,
+   0.12
+  ],
+  [
+   "tap",
+   34.28,
+   0.12
+  ],
+  [
+   "tap",
+   37.0,
+   0.12
+  ],
+  [
+   "tap",
+   40.1,
+   0.12
+  ],
+  [
+   "tap",
+   42.0,
+   0.12
+  ],
+  [
+   "tap",
+   47.07,
+   0.12
+  ],
+  [
+   "tap",
+   48.62,
+   0.12
+  ],
+  [
+   "tap",
+   49.36,
+   0.12
+  ],
+  [
+   "tap",
+   51.44,
+   0.12
+  ],
+  [
+   "tap",
+   52.52,
+   0.12
+  ],
+  [
+   "tap",
+   54.78,
+   0.12
+  ],
+  [
+   "tap",
+   56.5,
+   0.12
+  ],
+  [
+   "tap",
+   58.97,
+   0.12
+  ],
+  [
+   "tap",
+   59.37,
+   0.12
+  ],
+  [
+   "tap",
+   60.07,
+   0.12
+  ],
+  [
+   "tap",
+   61.1,
+   0.12
+  ],
+  [
+   "tap",
+   62.66,
+   0.12
+  ],
+  [
+   "tap",
+   65.44,
+   0.12
+  ]
+ ],
+ "music": [
+  [
+   0,
+   0.08
+  ],
+  [
+   76.12,
+   0.08
+  ]
+ ],
+ "zoom": [
+  [
+   0.0,
+   "set",
+   1.0,
+   0
+  ],
+  [
+   2.7,
+   "set",
+   1.08,
+   0
+  ],
+  [
+   9.2,
+   "set",
+   1.04,
+   0
+  ],
+  [
+   12.8,
+   "set",
+   1.12,
+   0
+  ],
+  [
+   17.75,
+   "set",
+   1.0,
+   0
+  ],
+  [
+   21.4,
+   "set",
+   1.08,
+   0
+  ],
+  [
+   23.16,
+   "set",
+   1.04,
+   0
+  ],
+  [
+   30.77,
+   "set",
+   1.12,
+   0
+  ],
+  [
+   34.79,
+   "set",
+   1.0,
+   0
+  ],
+  [
+   44.01,
+   "set",
+   1.08,
+   0
+  ],
+  [
+   48.01,
+   "set",
+   1.04,
+   0
+  ],
+  [
+   59.63,
+   "set",
+   1.12,
+   0
+  ],
+  [
+   66.9,
+   "set",
+   1.0,
+   0
+  ],
+  [
+   71.32,
+   "set",
+   1.08,
+   0
+  ],
+  [
+   14.42,
+   "set",
+   1.0,
+   0
+  ],
+  [
+   17.73,
+   "set",
+   1.04,
+   0
+  ],
+  [
+   31.0,
+   "set",
+   1.0,
+   0
+  ],
+  [
+   34.79,
+   "set",
+   1.12,
+   0
+  ],
+  [
+   48.42,
+   "set",
+   1.0,
+   0
+  ],
+  [
+   51.49,
+   "set",
+   1.0,
+   0
+  ],
+  [
+   51.34,
+   "set",
+   1.0,
+   0
+  ],
+  [
+   54.06,
+   "set",
+   1.08,
+   0
+  ],
+  [
+   25.18,
+   "set",
+   1.0,
+   0
+  ],
+  [
+   27.55,
+   "set",
+   1.04,
+   0
+  ],
+  [
+   44.02,
+   "set",
+   1.0,
+   0
+  ],
+  [
+   48.01,
+   "set",
+   1.12,
+   0
+  ],
+  [
+   55.22,
+   "set",
+   1.0,
+   0
+  ],
+  [
+   59.4,
+   "set",
+   1.0,
+   0
+  ],
+  [
+   5.27,
+   "punch",
+   1.2,
+   0
+  ],
+  [
+   6.2,
+   "punch",
+   1.2,
+   0
+  ],
+  [
+   11.25,
+   "punch",
+   1.2,
+   0
+  ],
+  [
+   29.18,
+   "punch",
+   1.2,
+   0
+  ],
+  [
+   42.0,
+   "punch",
+   1.2,
+   0
+  ]
+ ],
+ "music_file": "assets/music/be-chillin.mp3"
+}

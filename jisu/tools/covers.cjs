@@ -45,6 +45,12 @@ const C = [
   ['JisuLife_Butterbear_Unboxing', 'bg', 520, 'KIPAS JISULIFE &times; BUTTERBEAR', 'LELAKI PUN', 128, 'TERGUGAT IMAN!', 94,
     [['cu', 'COMEL GILA', 'center 45%'], ['box', 'SET HADIAH', 'center 40%'], ['lan', 'ADA TALI GANTUNG', 'center 35%']],
     'JisuLife <b>Butterbear</b>', [['&#10003;', '5000 mAh'], ['&#10003;', 'ADA DI BEG KUNING']], 1.0],
+  ['JisuLife_Hadiah_Wife_Dari_Boss', 'gift', 230, 'KIPAS JISULIFE &times; BUTTERBEAR', 'HADIAH WIFE', 128, 'DARI BOSS DIA!', 96,
+    [['box', 'SET HADIAH', 'center 40%'], ['pull', 'BUKA PLASTIK', 'center 30%'], ['cu', 'COMEL GILA', 'center 45%']],
+    'JisuLife <b>Butterbear</b>', [['&#10003;', 'HADIAH CUN'], ['&#10003;', 'ADA DI BEG KUNING']], 1.15],
+  ['JisuLife_Momen_Buka_Plastik', 'wow', 330, 'MOMEN PALING DITUNGGU', 'BILA BUKA', 128, 'PLASTIK KIPAS NI...', 88,
+    [['pull', 'BUKA PLASTIK', 'center 30%'], ['cu', 'ANGIN 1-100', 'center 45%'], ['lan', 'ADA TALI GANTUNG', 'center 35%']],
+    'JisuLife <b>Butterbear</b>', [['&#10003;', '5000 mAh'], ['&#10003;', 'ADA DI BEG KUNING']], 1.15],
 ];
 
 const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips, sc = 1]) => `

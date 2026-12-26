@@ -8,3 +8,10 @@
   `python3 tools/mkwords.py` (spelling fixes + `REPL`: whisper drifted up to 2 s at 18-31 s and in the noisy fan demo,
   re-timed from short re-transcriptions and loudness).
 - `python3 tools/gen_j.py j1` -> `j1/`; `bash tools/fin.sh j1 JisuLife_Butterbear_Unboxing` (NOMUSIC); `bash tools/covers.sh`.
+- j2 `JisuLife_Hadiah_Wife_Dari_Boss` and j3 `JisuLife_Momen_Buka_Plastik` (`python3 tools/gen_j.py j2 j3`): the user's
+  favourite part is the plastic reveal (main 145.5-160.7: silent pull 149.4-150.8, "Ya Allah cantiknya", excited face) ->
+  `reveal()` keeps it untightened (`min_gap=2.5`); both also carry the gift line (11.5-20.3, "hadiah wife daripada dia punya
+  klinik" = from her boss, tag "HADIAH WIFE DARI BOSS"). j3 opens on the reveal.
+- kin.py `_phrases`: a caption phrase now breaks where the source jumps (back, or > 3 s ahead) so words from two edits
+  never share one caption block.
+
