@@ -51,6 +51,12 @@ const C = [
   ['OxyEnergy_WhiteTomato_Serbuk_Itu_Fake', 'b3', 120, 'OXYENERGY WHITE TOMATO', 'SERBUK?', 128, 'ITU FAKE!', 110,
     [['pour', 'ORIGINAL = CECAIR', 'center 45%'], ['mall', 'CARI MALL', '0% 30%'], ['front', 'OXYENERGY ASLI', 'center 55%']],
     'OxyEnergy <b>White Tomato</b>', [['&#10007;', 'BUKAN SERBUK'], ['&#10003;', 'CECAIR + MALL']], 1.15],
+  ['OxyEnergy_WhiteTomato_Taste_Test', 'b4', 300, 'OXYENERGY WHITE TOMATO', 'RASA DIA', 128, 'MACAM MANA?', 104,
+    [['sip', 'TASTE TEST', 'center 30%'], ['nutri', 'GULA 0.2g', 'center 35%'], ['sach', 'CECAIR', 'center 60%']],
+    'OxyEnergy <b>White Tomato</b>', [['&#10003;', 'MINUM SEJUK'], ['&#10003;', 'CARI TULISAN MALL']], 1.15],
+  ['OxyEnergy_WhiteTomato_Sunscreen_Dari_Dalam', 'b5', 300, 'KATA KHALID', 'SUNSCREEN LUAR', 90, 'YANG NI DARI DALAM', 80,
+    [['trio', 'NIACINAMIDE', 'center 30%'], ['uv', 'RESEARCH DELIMA', 'left 20%'], ['front', 'WHITE TOMATO', 'center 55%']],
+    'OxyEnergy <b>White Tomato</b>', [['&#10003;', '1 SACHET SEHARI'], ['&#10003;', 'CARI TULISAN MALL']], 1.15],
 ];
 
 const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips, sc = 1]) => `

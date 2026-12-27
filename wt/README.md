@@ -9,5 +9,6 @@
   finds speech phrases from energy and transcribes each alone (`assets/ph_<clip>.json`); `tools/mkwords.py` holds the
   corrected text per phrase and spreads the words over the phrase's speech chunks (`tools/align.py`).
 - `python3 tools/gen_w.py w1 w2 w3`; `bash tools/fin.sh wN <NAME>` (NOMUSIC); `bash tools/covers.sh`.
-  w1 = kebaikan (white tomato + delima), w2 = cantik sebelum raya, w3 = serbuk itu fake / cari Mall.
+  w1 = kebaikan (white tomato + delima), w2 = cantik sebelum raya, w3 = serbuk itu fake / cari Mall,
+  w4 = taste test, w5 = "sunscreen luar, yang ni dari dalam" (w4/w5 end with the wb Mall part, `mall()`).
 - kin.py: a tag starting at 0 is already on screen at frame 0 (thumbnail).

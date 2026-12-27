@@ -41,3 +41,27 @@ OxyEnergy White Tomato yang ORIGINAL hanya dalam bentuk CECAIR 💧
 Jangan bagi duit kesihatan korang kena tipu. Tekan beg kuning 💛
 
 #oxyenergy #whitetomato #original #jangankenatipu #tiktokmall #supplement #begkuning #fyp
+
+## OxyEnergy_WhiteTomato_Taste_Test (gaya KINETIC)
+**Tajuk:** Rasa OxyEnergy White Tomato macam mana? Jom taste test 😋
+
+Ramai tanya rasa dia macam mana… so saya cuba depan korang.
+Rasa White Tomato campur Vitamin C, Mixed Berry & delima. Minum sejuk lagi sedap!
+
+✅ Bentuk cecair, 1 sachet sehari lepas sarapan
+✅ Gula 0.2g je setiap sachet (ikut label)
+✅ Pastikan ada tulisan MALL kat TikTok sebelum beli, atau terus tekan beg kuning dalam video ni
+
+#oxyenergy #whitetomato #tastetest #delima #supplement #tiktokmall #begkuning #fyp
+
+## OxyEnergy_WhiteTomato_Sunscreen_Dari_Dalam (gaya KINETIC)
+**Tajuk:** Sunscreen pakai kat luar… yang ni dari dalam ☀️
+
+Sunscreen kita pakai kat luar, OxyEnergy White Tomato ni kita amalkan dari dalam.
+White Tomato + delima + Vitamin C + Niacinamide dalam satu sachet cecair.
+
+✅ 1 sachet sehari lepas sarapan
+✅ Amalkan dari sekarang sebelum raya
+✅ Pastikan ada tulisan MALL kat TikTok sebelum beli, atau tekan beg kuning 💛
+
+#oxyenergy #whitetomato #skincaredaridalam #sunscreen #niacinamide #supplement #begkuning #fyp

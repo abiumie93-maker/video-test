@@ -7,7 +7,9 @@ a day), wb = VID_20261227_150629 (1:52: "kenapa serbuk?", original = cecair (pou
 sellers cheat, look for "Mall" on TikTok, beg kuning). B-roll (silent): c261227_144705 box back, 144711 box side,
 144718 box front, 144802 sachets on the table, 144815 collagen bottle + sachets, 151329 box front close.
 Images: shop banners (shop_*), his Google research screenshots (web_*), the TikTok title with the Mall badge.
-  python3 tools/mkwords.py && python3 tools/gen_w.py w1 w2 w3
+  python3 tools/mkwords.py && python3 tools/gen_w.py w1 w2 w3 w4 w5
+w4/w5 (user: "Buat lagi 2 video white tomato gaya ni"): w4 = taste test, w5 = "sunscreen luar, yang ni dari dalam";
+both end with the wb "cari tulisan Mall" part before the CTA.
 """
 import os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -203,6 +205,104 @@ def w3():
     K.tag("JANGAN KENA TIPU", s("badan", 97.73), se("guys.", 104.14))
     finish(v, T, K, s("Kalau", 105.44), [s("serbuk,", 20.43), s("original,", 24.11), s("cecair", 41.76), s("tipu.", 52.25),
                                           s("menipu", 61.2), s("Mall.", 78.28), s("Mall,", 79.59), s("supplement", 101.77)], B, 108.0)
+
+
+def mall(v, K, s, se, lead):
+    """wb: 'kalau nak tahu original ... dekat TikTok ada tulis Mall ... yang itu sahaja yang original.' + Mall card/ring/label."""
+    if lead == "pasti":
+        v.run(72.55, 73.28, c=B)     # Kalau korang nak pasti,
+        v.run(76.08, 84.2, c=B)      # dekat TikTok korang akan tengok kat situ ada tulis Mall ... yang itu sahaja yang original.
+        t0 = s("Kalau", 72.59, B)
+    else:
+        v.run(74.15, 84.2, c=B)      # kalau korang nak tahu dia original ataupun tak, dekat TikTok ... ada tulis Mall ... original.
+        t0 = s("kalau", 74.2, B)
+    K.tag("CARI TULISAN MALL", t0, se("original.", 83.6, B))
+    K.blue(s("dekat", 76.12, B) - .2, se("original.", 83.6, B) + .05, IMG + "mall_title.jpg", img=True, fit="contain",
+           card=dict(x=40, y=760, w=1000, h=231), push=1.0)
+    K.ring(s("Mall.", 78.28, B) - .1, se("original.", 83.6, B) + .05, 38, 766, 126, 72)
+    K.label("MALL &#10003;", s("Mall.", 78.28, B), se("original.", 83.6, B) + .05, 90, 1060, 100, 842)
+
+
+def w4():
+    """TASTE TEST: Bismillah -> sip -> 'Mmm, sedapnya!' -> what it is -> taste of white tomato + vit C + berry -> inside
+    (nutrition label) -> 1 sachet after breakfast -> look for Mall -> beg kuning original -> CTA."""
+    v, T, K, s, se = setup("w4", A)
+    v.run(31.58, 39.6, min_gap=3.5)    # HOOK: So kita cuba rasa sekejap. Bismillah. (sips) Mmm, sedapnya! Dan ramai yang cakap kalau minum sejuk lagi sedap.
+    v.run(20.0, 26.0)            # OxyEnergy sekarang ini dah ada produk White Tomato sendiri. Yang ini campuran dengan delima dan juga Vitamin C.
+    v.run(26.33, 31.24)          # So dekat sini dia ada rasa White Tomato, campur Vitamin C, campur dengan Mixed Berry Blend.
+    v.run(43.8, 48.16)           # So dalam ni ada White Tomato, ada Vitamin C, ada Mixed Berry,
+    v.run(50.6, 53.02)           # ada pomegranate, pomegranate iaitu delima,
+    v.run(139.3, 143.25)         # So kalau korang nak amalkan, korang amalkan satu sachet satu. Itu saja.
+    v.run(148.33, 152.12)        # Pastikan korang amalkan White Tomato satu hari sekali selepas sarapan.
+    mall(v, K, s, se, "tahu")
+    v.run(85.73, 90.13, c=B)     # Ataupun korang tengok dekat beg kuning yang saya letak ni, yang ini memang original daripada OxyEnergy.
+    v.run(156.2, 159.08)         # Jangan lupa dapatkan OxyEnergy White Tomato korang sekarang!
+
+    K.tag("TASTE TEST!", 0.0, se("sedap.", 39.11))
+    K.heart(s("sedapnya!", 36.66), s("sedapnya!", 36.66) + 1.0, x=780, y=1250)
+    K.label("MINUM SEJUK", s("sejuk", 38.6), se("sedap.", 39.11) + .1, 560, 1560, 560, 1250)
+    K.tag("WHITE TOMATO + DELIMA", s("OxyEnergy", 20.0), se("Blend.", 31.06))
+    K.paper(s("produk", 20.75) - .15, se("C.", 25.59) + .1, F(FRONT2), ms=0.2)
+    K.label("+ DELIMA", s("delima", 24.07), se("C.", 25.59) + .1, 600, 1560, 560, 1200)
+    K.blue(s("rasa", 26.9) - .1, se("Blend.", 31.06) + .1, IMG + "shop_145150.jpg", img=True, fit="contain",
+           card=dict(x=90, y=640, w=900, h=900))
+    K.label("RASA TOMATO", s("rasa", 26.9), se("Blend.", 31.06) + .1, 90, 1620, 300, 1000)
+    K.tag("APA DALAM SACHET?", s("So", 43.83), se("delima,", 53.22))
+    K.paper(s("So", 43.83) - .1, se("delima,", 53.22) + .05, IMG + "shop_145159.jpg", img=True, fit="contain",
+            card=dict(x=60, y=520, w=960, h=1000))
+    K.ring(s("Vitamin", 46.45) - .1, se("delima,", 53.22) + .05, 66, 992, 948, 48)
+    K.label("GULA 0.2g / SACHET", s("Mixed", 47.57), se("delima,", 53.22) + .05, 520, 1640, 640, 1040)
+    K.tag("1 SACHET SEHARI", s("So", 139.32), se("sarapan.", 151.57))
+    K.broll(s("satu", 141.4) - .1, se("saja.", 143.02) + .05, F(SACH), ms=0.3)
+    K.paper(s("satu", 150.34) - .2, se("sarapan.", 151.57) + .05, F(FRONT), ms=1.0)
+    K.label("LEPAS SARAPAN", s("selepas", 151.28) - .2, se("sarapan.", 151.57) + .05, 560, 1600, 560, 1200)
+    K.tag("BEG KUNING = ORIGINAL", s("Ataupun", 85.89, B), se("OxyEnergy.", 89.53, B))
+    K.paper(s("yang", 87.98, B) - .1, se("OxyEnergy.", 89.53, B) + .05, F(FRONT2), ms=0.2)
+    K.label("ORIGINAL", s("original", 88.79, B), se("OxyEnergy.", 89.53, B) + .05, 600, 1560, 560, 1150)
+    finish(v, T, K, s("Jangan", 156.23), [s("sedapnya!", 36.66), s("delima", 24.07), s("Blend.", 30.5), s("pomegranate", 52.42),
+                                          s("sachet", 142.02), s("Mall.", 78.28, B), s("original", 88.79, B), s("sekarang!", 158.32)], A, 157.0)
+
+
+def w5():
+    """SUNSCREEN LUAR, YANG NI DARI DALAM (his words): hook -> what it is -> Niacinamide + what it helps (his words) -> the whole
+    package -> amalkan 2 bulan -> 1 sachet after breakfast -> look for Mall -> CTA beg kuning."""
+    v, T, K, s, se = setup("w5", A)
+    v.run(77.68, 80.36)          # HOOK: So sunscreen kita pakai kat luar, yang ni adalah daripada dalam.
+    v.run(20.0, 26.0)            # OxyEnergy sekarang ini dah ada produk White Tomato sendiri. Yang ini campuran dengan delima dan juga Vitamin C.
+    v.run(56.78, 59.85)          # dan juga dia ada Niacinamide yang mana semua bahan-bahan
+    v.run(61.55, 62.76)          # ni membantu untuk
+    v.run(64.22, 65.1)           # kelembapan kulit,
+    v.run(72.58, 77.26)          # membantu untuk masalah kulit yang tak sekata dan juga membantu sunblock daripada dalam.
+    v.run(130.1, 138.98)         # Semua yang ada di depan korang ni membantu untuk pencerahan kulit ... kelembapan kulit daripada dalam.
+    v.run(80.68, 86.72)          # So kalau korang nak amalkan, amalkan sebelum raya, insyaAllah selepas 2 bulan ... perubahan yang lebih baik.
+    v.run(148.33, 152.12)        # Pastikan korang amalkan White Tomato satu hari sekali selepas sarapan.
+    mall(v, K, s, se, "pasti")
+    v.run(105.4, 108.42, c=B)    # Kalau korang nak dapatkan OxyEnergy ni, korang check dekat beg kuning.
+
+    K.tag("LUAR vs DALAM", 0.0, se("dalam.", 79.74))
+    K.label("YANG NI = DALAM", s("yang", 78.76), se("dalam.", 79.74) + .1, 90, 1560, 330, 760)
+    K.heart(s("daripada", 79.48), se("dalam.", 79.74) + .2)
+    K.tag("OXYENERGY WHITE TOMATO", s("OxyEnergy", 20.0), se("C.", 25.59))
+    K.paper(s("produk", 20.75) - .15, se("C.", 25.59) + .1, F(FRONT2), ms=0.2)
+    K.label("+ DELIMA + VIT C", s("delima", 24.07), se("C.", 25.59) + .1, 560, 1560, 560, 1200)
+    K.tag("NIACINAMIDE + VIT C", s("dan", 57.08), se("dalam.", 76.82))
+    K.blue(s("Niacinamide", 58.45) - .3, se("kulit,", 64.87) + .05, IMG + "shop_145121.jpg", img=True, fit="contain",
+           card=dict(x=90, y=640, w=900, h=900))
+    K.label("NIACINAMIDE 15mg", s("Niacinamide", 58.45), se("kulit,", 64.87) + .05, 90, 1600, 330, 1500)
+    K.paper(s("sunblock", 75.77) - .3, se("dalam.", 76.82) + .05, IMG + "web_150907.jpg", img=True, fit="contain",
+            card=dict(x=60, y=620, w=960, h=640))
+    K.label("RESEARCH DELIMA", s("sunblock", 75.77), se("dalam.", 76.82) + .05, 560, 1460, 560, 1150)
+    K.tag("SEMUA DALAM PACKAGE", s("Semua", 130.12), se("dalam.", 138.51))
+    K.blue(s("pencerahan", 131.89) - .2, se("sekata,", 135.6) + .05, IMG + "shop_145137.jpg", img=True, fit="contain",
+           card=dict(x=90, y=640, w=900, h=900))
+    K.broll(s("kelembapan", 137.29) - .3, se("dalam.", 138.51) + .05, F(COLL), ms=5.2)
+    K.tag("AMALKAN 2 BULAN", s("So", 80.75), se("baik.", 86.59))
+    K.paper(s("selepas", 84.0) - .2, se("baik.", 86.59) + .05, IMG + "shop_145202.jpg", img=True, fit="contain",
+            card=dict(x=90, y=640, w=900, h=900))
+    K.tag("1 SACHET SEHARI", s("Pastikan", 148.53), se("sarapan.", 151.57))
+    K.broll(s("satu", 150.34) - .1, se("sarapan.", 151.57) + .05, F(SACH), ms=3.3)
+    finish(v, T, K, s("Kalau", 105.44, B), [s("sunscreen", 77.91), s("dalam.", 79.74), s("delima", 24.07), s("Niacinamide", 58.45),
+                                          s("sunblock", 75.77), s("pencerahan", 131.89), s("Mall.", 78.28, B), s("sarapan.", 151.57)], B, 108.0)
 
 
 if __name__ == "__main__":
