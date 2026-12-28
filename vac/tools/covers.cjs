@@ -45,6 +45,12 @@ const C = [
   ['HETCH_Vacuum_Kereta_Masuk_Air', 'bg', 520, 'MUSIM HUJAN NI...', 'KERETA AKU', 128, 'MASUK AIR!', 120,
     [['tank', 'AIR HUJAN', 'center 40%'], ['nozzle', 'SEDUT AIR', 'center 55%'], ['carpet', 'KARPET BASAH', 'center 50%']],
     'Hetch <b>V10</b> Vacuum', [['&#10003;', 'WET, DRY &amp; BLOWER'], ['&#10003;', 'SEDUT AIR DALAM KERETA']], 1.0],
+  ['HETCH_Upah_RM280_vs_Buat_Sendiri', 'bg2', 420, 'UPAH ORANG CUCI KARPET', 'RM280?', 150, 'BUAT SENDIRI!', 112,
+    [['wa', 'WHATSAPP SERVIS', 'center 30%'], ['nozzle', 'SEDUT AIR', 'center 55%'], ['tank', 'AIR HUJAN', 'center 40%']],
+    'Hetch <b>V10</b> Vacuum', [['&#10003;', 'SEPARUH HARGA'], ['&#10003;', 'WET, DRY &amp; BLOWER']], 1.0],
+  ['HETCH_Kuasa_Sedutan_Cara_Guna_Wet', 'bg3', 380, 'SEDUT AIR DALAM KERETA', 'KUAT GILA', 140, 'SEKALI SEDUT!', 112,
+    [['nozzle2', 'AIR KOTOR', 'center 55%'], ['tank', 'DALAM TANGKI', 'center 40%'], ['product', 'KEPALA WET', 'center 50%']],
+    'Hetch <b>V10</b> Vacuum', [['&#10003;', 'CARA GUNA WET'], ['&#10003;', '16000Pa']], 1.0],
 ];
 
 const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips, sc = 1]) => `

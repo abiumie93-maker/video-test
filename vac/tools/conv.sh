@@ -3,7 +3,7 @@
 # explainer clips (square / landscape: howto, liposomal, serap90) keep their aspect (1080 wide) for cards on the canvas.
 cd "$(dirname "$0")/.."
 key(){ b=$(basename "$1" .mp4); case $b in
-  VID_20261228_145808) echo va;; VID_20261228_150857) echo vb;; VID_20261228_145605) echo vc;; VID_20261228_145900) echo vd;;
+  VID_20261228_145808) echo va;; VID_20261228_150857) echo vb;; VID_20261228_145605) echo vc;; VID_20261228_145900) echo vd;; VID_20261119_123412) echo rain;;
   VID_*) echo "c${b:6:2}${b:8:4}_${b:13:6}";;
   lv_0_20241206142116) echo main;; lv_0_20260807113201) echo lv26;; ref_*) echo "";;
   howto_lipoc) echo xhowto;; liposomal_vitc) echo xlipo;; serap90) echo xserap;; HnVideoEditor_*) echo "h${b:19:2}${b:22:2}";; *) echo "";; esac; }

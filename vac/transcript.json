@@ -78,32 +78,38 @@
 "file": "va"
 },
 {
-"text": "kepala",
+"text": "kepala,",
 "start": 4.41,
 "end": 4.69,
 "file": "va"
 },
 {
-"text": "dalam",
+"text": "bahagian",
 "start": 4.99,
 "end": 5.34,
 "file": "va"
 },
 {
-"text": "tu",
+"text": "dalam",
 "start": 5.34,
-"end": 5.51,
+"end": 5.57,
+"file": "va"
+},
+{
+"text": "tu",
+"start": 5.57,
+"end": 5.69,
 "file": "va"
 },
 {
 "text": "korang",
-"start": 5.51,
-"end": 5.86,
+"start": 5.69,
+"end": 5.92,
 "file": "va"
 },
 {
 "text": "buang.",
-"start": 5.86,
+"start": 5.92,
 "end": 6.04,
 "file": "va"
 },
@@ -138,38 +144,44 @@
 "file": "va"
 },
 {
-"text": "dah",
+"text": "dia",
 "start": 10.01,
 "end": 10.06,
 "file": "va"
 },
 {
-"text": "jadi",
+"text": "akan",
 "start": 10.13,
 "end": 10.27,
 "file": "va"
 },
 {
-"text": "macam",
+"text": "jadi",
 "start": 10.27,
 "end": 10.4,
 "file": "va"
 },
 {
-"text": "ni",
+"text": "macam",
 "start": 10.47,
-"end": 10.55,
+"end": 10.58,
 "file": "va"
 },
 {
-"text": "lah",
-"start": 10.55,
+"text": "ni",
+"start": 10.58,
 "end": 10.64,
 "file": "va"
 },
 {
-"text": "bentuk",
+"text": "lah",
 "start": 10.64,
+"end": 10.7,
+"file": "va"
+},
+{
+"text": "bentuk",
+"start": 10.7,
 "end": 10.81,
 "file": "va"
 },
@@ -620,25 +632,25 @@
 {
 "text": "korang",
 "start": 62.46,
-"end": 62.83,
+"end": 62.64,
 "file": "vb"
 },
 {
 "text": "boleh",
-"start": 62.94,
-"end": 63.29,
+"start": 62.64,
+"end": 62.83,
 "file": "vb"
 },
 {
 "text": "pakai,",
-"start": 63.56,
-"end": 63.63,
+"start": 62.94,
+"end": 63.28,
 "file": "vb"
 },
 {
 "text": "korang",
 "start": 63.7,
-"end": 64.03,
+"end": 63.87,
 "file": "vb"
 },
 {
@@ -662,13 +674,13 @@
 {
 "text": "dalam",
 "start": 65.03,
-"end": 65.26,
+"end": 65.25,
 "file": "vb"
 },
 {
 "text": "rumah,",
-"start": 65.26,
-"end": 65.49,
+"start": 65.25,
+"end": 65.48,
 "file": "vb"
 },
 {
@@ -896,60 +908,60 @@
 {
 "text": "So",
 "start": 80.74,
-"end": 80.8,
-"file": "vb"
-},
-{
-"text": "kalau",
-"start": 80.8,
 "end": 80.91,
 "file": "vb"
 },
 {
-"text": "korang",
+"text": "kalau",
 "start": 81.17,
 "end": 81.37,
 "file": "vb"
 },
 {
-"text": "nak",
+"text": "korang",
 "start": 81.37,
-"end": 81.46,
+"end": 81.56,
 "file": "vb"
 },
 {
-"text": "pakai",
-"start": 81.46,
+"text": "nak",
+"start": 81.56,
 "end": 81.66,
 "file": "vb"
 },
 {
-"text": "yang",
+"text": "dapatkan",
 "start": 81.66,
-"end": 81.76,
+"end": 81.95,
+"file": "vb"
+},
+{
+"text": "yang",
+"start": 81.95,
+"end": 82.05,
 "file": "vb"
 },
 {
 "text": "ni,",
-"start": 81.76,
-"end": 81.86,
-"file": "vb"
-},
-{
-"text": "pastikan",
-"start": 81.86,
+"start": 82.05,
 "end": 82.15,
 "file": "vb"
 },
 {
-"text": "dia",
+"text": "pastikan",
 "start": 82.38,
 "end": 82.64,
 "file": "vb"
 },
 {
-"text": "Hetch",
+"text": "dia",
 "start": 82.73,
+"end": 82.78,
+"file": "vb"
+},
+{
+"text": "Hetch",
+"start": 82.78,
 "end": 82.82,
 "file": "vb"
 },
@@ -2052,7 +2064,7 @@
 "file": "vd"
 },
 {
-"text": "sit",
+"text": "seat",
 "start": 31.9,
 "end": 32.05,
 "file": "vd"
