@@ -42,3 +42,30 @@ Siapa tahu kenapa kena simpan dalam peti ais? Jawab kat komen 👇
 Tekan beg kuning 💛
 
 #republikaperfume #iseymyakie #perfumetips #perfumelelaki #scentjourney #begkuning #fyp
+
+## REPUBLIKA_Repeat_10_Kali_Kata_Pembeli (gaya perfumer)
+**Tajuk:** Ada orang repeat beli perfume ni sampai 10 kali?! 😳
+
+Isey Myakie Men dari Republika Perfume: 4.7⭐ dengan 2.2K review.
+"Belian ke-10", "kali ke-3 repeat", "dah 3 botol": ni semua kata pembeli 👀
+Notes: lemon & bergamot 🍋 → sandalwood & musk 🪵, aquatic citrus.
+Sesuai indoor & outdoor, tahan 5 jam+, harga berbaloi 💸
+Tip: spray kat leher, 5–6 pam dah cukup.
+
+Tekan beg kuning 💛
+
+#republikaperfume #iseymyakie #perfumelelaki #reviewjujur #perfumedupe #begkuning #fyp
+
+## REPUBLIKA_Dulu_Tak_Suka_Bau_Lelaki (gaya perfumer)
+**Tajuk:** Dulu aku tak suka bau perfume lelaki... sekarang lain cerita 😅
+
+Isey Myakie Men dari Republika Perfume
+🍋 Top: Lemon & Bergamot
+🪵 Base: Sandalwood & Musk
+💧 Fresh, clean, aquatic citrus
+Tip: perfume baru beli, simpan dalam peti ais 36 jam 🧊 (kenapa? jawab kat komen 👇)
+Tahan 5 jam+ · budget-friendly
+
+Tekan beg kuning 💛
+
+#republikaperfume #iseymyakie #perfumelelaki #perfumetips #begkuning #fyp

@@ -45,6 +45,19 @@ CSS = """
   .pc .plab .pnt { font-family:'Playfair Display'; font-weight:600; font-size:56px; color:#fff; line-height:1.08; margin-top:6px; }
   .pc .plab .pnt i { color:#EDCF8A; }
   .pc svg { position:absolute; left:0; top:0; overflow:visible; }
+  .pc .pst { display:flex; align-items:center; gap:34px; opacity:0; }
+  .pc .pst .pbn { font-family:'Playfair Display'; font-weight:700; font-size:170px; line-height:.9; color:#fff; }
+  .pc .pst .pstar { font-size:46px; letter-spacing:.12em; color:#E6C77E; }
+  .pc .pst .psub { font-family:Montserrat; font-weight:600; font-size:30px; letter-spacing:.2em; color:#9b988f; margin-top:10px; }
+  .pc .pchips { display:flex; flex-wrap:wrap; gap:16px; margin-top:30px; }
+  .pc .pchip { opacity:0; padding:14px 26px; border-radius:40px; border:1.5px solid rgba(230,199,126,.6); font-family:'Playfair Display';
+               font-style:italic; font-size:36px; color:#EDCF8A; background:rgba(230,199,126,.08); }
+  .pc .pgr { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:8px; }
+  .pc .ptile { opacity:0; border:1.5px solid rgba(230,199,126,.45); border-radius:10px; padding:30px 30px 26px; min-height:190px;
+               background:linear-gradient(160deg, rgba(230,199,126,.1), rgba(230,199,126,0) 60%); }
+  .pc .ptile .pti { font-family:'Playfair Display'; font-style:italic; font-size:30px; color:#8d8a84; }
+  .pc .ptile .ptt { font-family:'Playfair Display'; font-weight:700; font-size:56px; color:#fff; line-height:1.05; margin-top:10px; }
+  .pc .ptile .pts { font-family:Montserrat; font-weight:500; font-size:27px; color:#b9b5aa; margin-top:10px; line-height:1.25; }
   .pf { position:absolute; left:70px; right:70px; z-index:31; overflow:hidden; opacity:0;
         -webkit-mask-image:linear-gradient(180deg, transparent 0, #000 40px, #000 calc(100% - 90px), transparent 100%);
                 mask-image:linear-gradient(180deg, transparent 0, #000 40px, #000 calc(100% - 90px), transparent 100%); }
@@ -229,6 +242,34 @@ class Pro:
                 self.A(f'tl.to("#{c}ln", {{strokeDashoffset:{ln - k * step}, duration:.45, ease:"power2.inOut"}}, {r3(t - .35)});')
             self.A(f'tl.fromTo("#{c}d{k}", {{opacity:0, scale:0, transformOrigin:"50% 50%"}}, {{opacity:1, scale:1, duration:.3, ease:"back.out(2.5)"}}, {r3(t)});')
             self.A(f'tl.fromTo("#{c}t{k}", {{opacity:0, x:-20}}, {{opacity:1, x:0, duration:.35, ease:"power2.out"}}, {r3(t + .05)});')
+            self.E.fx("tap", t, .3)
+        return c
+
+    # ------------------------------------------------------------ rating: big number + stars + quote chips
+    def stat(self, t0, t1, big, sub, chips, top=460, kicker="RATING PEMBELI", no=""):
+        """big = (text, t); chips = [(html, t)]"""
+        inner = (f'<div id="{{ID}}s" class="pst"><span class="pbn">{big[0]}</span><div><div class="pstar">&#9733;&#9733;&#9733;&#9733;&#9733;</div>'
+                 f'<div class="psub">{sub}</div></div></div><div class="pchips">'
+                 + "".join(f'<span id="{{ID}}c{k}" class="pchip">{h}</span>' for k, (h, _) in enumerate(chips)) + '</div>')
+        c = self._card(inner, t0, t1, top, kicker, no)
+        self.X.HTML[-1] = self.X.HTML[-1].replace("{ID}", c)
+        self.A(f'tl.fromTo("#{c}s", {{opacity:0, scale:.9}}, {{opacity:1, scale:1, duration:.45, ease:"back.out(1.6)"}}, {r3(big[1])});')
+        self.E.fx("shutter", big[1], .35)
+        for k, (_, t) in enumerate(chips):
+            self.A(f'tl.fromTo("#{c}c{k}", {{opacity:0, y:16}}, {{opacity:1, y:0, duration:.3, ease:"power2.out"}}, {r3(t)});')
+            self.E.fx("tap", t, .3)
+        return c
+
+    # ------------------------------------------------------------ 2-column tiles (occasions etc.)
+    def grid(self, t0, t1, tiles, top=640, kicker="SESUAI UNTUK", no=""):
+        """tiles = [(title_html, sub, t)]"""
+        inner = '<div class="pgr">' + "".join(
+            f'<div id="{{ID}}g{k}" class="ptile"><div class="pti">{k + 1:02d}</div><div class="ptt">{h}</div><div class="pts">{sb}</div></div>'
+            for k, (h, sb, _) in enumerate(tiles)) + '</div>'
+        c = self._card(inner, t0, t1, top, kicker, no)
+        self.X.HTML[-1] = self.X.HTML[-1].replace("{ID}", c)
+        for k, (_, _, t) in enumerate(tiles):
+            self.A(f'tl.fromTo("#{c}g{k}", {{opacity:0, y:24, scale:.94}}, {{opacity:1, y:0, scale:1, duration:.35, ease:"back.out(1.5)"}}, {r3(t)});')
             self.E.fx("tap", t, .3)
         return c
 

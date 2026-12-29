@@ -51,6 +51,12 @@ const C = [
   ['REPUBLIKA_Scent_Journey_Peti_Ais_36_Jam', 'bg3', 300, 'PERFUME BARU BELI?', 'SIMPAN PETI AIS', 96, '36 JAM! KENAPA?', 80,
     [['bottle', 'DALAM PETI AIS', 'center 55%'], ['spray', 'SCENT JOURNEY', 'center 50%'], ['review', 'KATA PEMBELI', 'center 30%']],
     'Isey Myakie <b>Men</b>', [['&#10003;', 'AQUATIC CITRUS'], ['&#10003;', 'BUDGET-FRIENDLY']], 1.0],
+  ['REPUBLIKA_Repeat_10_Kali_Kata_Pembeli', 'bg4', 260, '4.7 &#9733; 2.2K REVIEW', 'REPEAT 10 KALI?!', 94, 'KATA PEMBELI ISEY MYAKIE', 58,
+    [['review3', 'BELIAN KE-10', 'center 30%'], ['bottle2', 'RASA JANTAN', 'center 50%'], ['review4', 'MAIN SUKAN', 'center 30%']],
+    'Isey Myakie <b>Men</b>', [['&#10003;', 'TAHAN 5 JAM+'], ['&#10003;', 'HARGA BERBALOI']], 1.0],
+  ['REPUBLIKA_Dulu_Tak_Suka_Bau_Lelaki', 'bg5', 240, 'PENGAKUAN', 'DULU AKU TAK SUKA', 84, 'SEKARANG MAKIN SUKA', 70,
+    [['bottle', 'DALAM PETI AIS', 'center 55%'], ['pyr', 'NOTA BAU', 'center 40%'], ['review', 'KATA PEMBELI', 'center 30%']],
+    'Isey Myakie <b>Men</b>', [['&#10003;', 'BAU KELAKIAN'], ['&#10003;', 'BUDGET-FRIENDLY']], 1.0],
 ];
 
 const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips, sc = 1]) => `

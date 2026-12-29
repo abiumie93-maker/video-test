@@ -14,3 +14,4 @@
   main accords, performance meters, scent timeline, verdict, reviews stacked + scrolling (`P.feed`, `assets/img/rc_*.jpg`).
   `python3 tools/gen_p.py p2 p3`; `bash tools/fin.sh p2 REPUBLIKA_Perfumer_Review_Isey_Myakie`,
   `bash tools/fin.sh p3 REPUBLIKA_Scent_Journey_Peti_Ais_36_Jam`. Accord bars follow the notes in the user's message.
+- p4 (repeat buyers: rating `P.stat`, occasions `P.grid`) and p5 (confession hook + tip card): `python3 tools/gen_p.py p4 p5`.

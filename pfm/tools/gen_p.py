@@ -330,6 +330,140 @@ def p3():
     finish(v, X, E, T, "p3", s("Untuk", 48.5, C))
 
 
+def p4():
+    """Repeat buyers: '10x?!' hook -> rating + stacked reviews -> jantan & misteri -> spray tip -> notes -> occasions ->
+    budget-friendly verdict -> beg kuning."""
+    v, X, E, T, P, run, raw, s, se = setup("p4")
+    run(C, 30.40, 35.85)              # HOOK: memang sedap perfume daripada Isey Myakie, Exclusive Republika Perfume ni.
+    run(B, 16.95, 26.95)              # Memang ramai gila lelaki-lelaki jantan ... yang pakai Republika ni, yang Isey Myakie. So saya pun try.
+    run(B, 27.35, 31.55)              # Dan saya rasa bau dia memang ke arah lelaki-lelaki jantan.
+    sp = raw(B, 5.9, 9.55, 1.0)       # spray on the neck + 'Ho!'
+    run(C, 19.15, 21.25)              # Ho! Memang sedap.
+    run(B, 46.55, 59.98)              # So perfume ni ... lelaki alpha ... projection ... 5 jam. Itu yang for sure.
+    run(C, 36.50, 41.90)              # ... harga berbaloi,
+    run(C, 43.35, 46.15)              # korang boleh dapatkan Isey Myakie. Memang sedap.
+    run(C, 48.40, 50.75)              # Untuk lelaki alpha sahaja.
+
+    P.title("4.7 &#9733; &middot; 2.2K REVIEW", [("Repeat Sampai", 0.0, 112), ("<i>10 Kali</i>?!", 0.0, 138)], s("Isey", 33.0, C), top=170)
+    P.title("ISEY MYAKIE MEN", [("Republika <i>Exclusive</i>", s("Isey", 33.0, C), 104)], se("ni.", 35.7, C) + .05, top=170,
+            kt=s("Isey", 33.0, C))
+    # rating + stacked reviews
+    r0 = s("Memang", 17.1, B); r1 = se("try.", 26.9, B) + .05
+    T.flash(r0)
+    E.shot(r0, r1 - r0, STUDIO_A, 0, kind="img", layer=1, style=BLUR)
+    E.fx("shutter", r0, .35)
+    P.stat(r0 + .1, r3(r0 + 3.4), ("4.7", r0 + .3), "2.2K REVIEWS", [("&ldquo;belian ke-10&rdquo;", r0 + 1.0),
+           ("&ldquo;kali ke-3 repeat&rdquo;", r0 + 1.6), ("&ldquo;dah 3 botol&rdquo;", r0 + 2.2)], top=520)
+    P.title("RAMAI DAH PAKAI", [("Kata <i>Pembeli</i>", r3(r0 + 3.5), 108)], r1, top=150, kt=r3(r0 + 3.5))
+    P.feed(r3(r0 + 3.5), r1, RV("10x", "3x", "sukan", "mirip"), top=430)
+    P.title("KATA PEMBELI", [("Rasa Jantan", s("bau", 28.4, B), 108), ("&amp; <i>Misteri</i>", s("jantan.", 30.8, B), 124)],
+            se("jantan.", 31.4, B), top=170, kt=s("Dan", 27.5, B))
+    # spray tip
+    s0 = sp["out"]
+    T.flash(s0)
+    P.title("TIP PAKAI", [("Spray Di <i>Leher</i>", s0 + .4, 112), ("<i>5&ndash;6 pam cukup</i>", s0 + 1.6, 64)], s("Ho!", 9.1, B) + .3,
+            top=170, kt=s0 + .1)
+    P.title("FIRST IMPRESSION", [("Memang <i>Sedap</i>", s("Memang", 20.8, C), 124)], se("sedap.", 21.1, C) + .05, top=170, kt=s("Ho!", 19.3, C))
+    # notes sheet over 'diinspirasikan untuk lelaki alpha'
+    q0 = s("So", 46.6, B); q1 = s("ni", 52.7, B)
+    T.flash(q0)
+    P.stage(STUDIO_B, q0, q1)
+    P.title("UNTUK LELAKI ALPHA", [("Nota <i>Bau</i>", q0 + .2, 112)], q1, top=150)
+    P.sheet(r3(q0 + .4), q1, "THE NOTES", [("TOP", "Lemon &middot; <i>Bergamot</i>", q0 + .8),
+            ("DRY DOWN", "Sandalwood &middot; <i>Musk</i>", q0 + 2.2), ("KARAKTER", "<i>Aquatic Citrus</i>", q0 + 3.6)], top=720, no="01")
+    # occasions
+    g1 = se("sure.", 59.9, B) + .05
+    P.stage(STUDIO_A, q1, g1)
+    P.title("PROJECTION &amp; LONGEVITY", [("Tahan <i>5 Jam+</i>", s("5", 58.4, B), 112)], g1, top=150, kt=q1 + .1)
+    P.grid(r3(q1 + .3), g1, [("Indoor", "&ldquo;sesuai indoor&rdquo;", q1 + .6), ("Outdoor", "&ldquo;main sukan&rdquo;", q1 + 1.3),
+           ("Seharian", "&ldquo;melekat seharian&rdquo;", q1 + 2.0), ("5 jam+", "longevity", s("5", 58.4, B))], top=560, no="02")
+    # value + verdict
+    b0 = s("So", 36.6, C)
+    T.flash(b0)
+    P.title("PALING PENTING", [("Budget-", s("harga", 41.0, C), 112), ("<i>Friendly</i>", s("berbaloi,", 41.4, C), 124)],
+            se("berbaloi,", 41.8, C) + .1, top=170, kt=b0 + .3)
+    w0 = s("korang", 43.5, C); w1 = se("sedap.", 46.0, C) + .05
+    P.stage(STUDIO_B, w0, w1)
+    P.verdict(w0 + .1, w1, ("Patut <i>cuba</i>", w0 + .3),
+              [("Ramai repeat order", w0 + .9), ("Tahan 5 jam+", w0 + 1.4), ("Harga berbaloi", w0 + 1.9)], top=600, no="03")
+    finish(v, X, E, T, "p4", s("Untuk", 48.5, C))
+
+
+def p5():
+    """Confession: 'dulu tak suka bau lelaki' hook -> now loves it -> fridge joke -> tip peti ais 36 jam -> name ->
+    stacked reviews -> notes pyramid -> performance -> rating over 'harga berbaloi' -> beg kuning."""
+    v, X, E, T, P, run, raw, s, se = setup("p5")
+    run(B, 31.95, 36.85)              # HOOK: So dulu saya memang tak suka bau-bau yang macam ni, bau-bau yang sangat-sangat lelaki ni.
+    run(B, 37.05, 39.75)              # Tapi sekarang ni semenjak kita dah beralih,
+    run(B, 40.66, 45.80)              # tahun ni, kita dah semakin suka perfume-perfume yang lebih kelakian macam ni.
+    run(A, 0.75, 4.25)                # Oh, haus lah. Kita tengok apa menu ada.
+    fr = raw(A, 10.9, 15.1, 1.8)      # the perfume on the fridge shelf
+    run(A, 15.15, 20.10)              # Uish, macam sedapnya ni. Kita cuba minum ni ya.
+    run(B, 60.90, 65.95)              # kalau korang dapat perfume ni, korang kena letak dalam peti ais sekurang-kurangnya 36 jam.
+    run(B, 11.75, 16.85)              # Isey Myakie Men. Yang ini Republika Exclusive Perfume.
+    run(B, 16.95, 26.95)              # Memang ramai gila ... So saya pun try.
+    run(C, 30.40, 35.85)              # memang sedap perfume daripada Isey Myakie ...
+    run(B, 51.97, 59.98)              # Dan memang perfume ni bila korang pakai ... 5 jam. Itu yang for sure.
+    run(C, 36.50, 41.90)              # ... harga berbaloi,
+    run(C, 43.35, 46.15)              # korang boleh dapatkan Isey Myakie. Memang sedap.
+    run(C, 48.40, 50.75)              # Untuk lelaki alpha sahaja.
+
+    P.title("PENGAKUAN", [("Dulu Aku", 0.0, 116), ("<i>Tak Suka</i>", 0.0, 140)], se("ni.", 36.8, B), top=170)
+    k0 = s("Tapi", 37.1, B)
+    P.title("TAPI SEKARANG", [("Makin Suka", s("semakin", 41.9, B), 110), ("Bau <i>Kelakian</i>", s("kelakian", 44.6, B), 118)],
+            se("ni.", 45.6, B) + .05, top=170, kt=k0)
+    # fridge joke
+    h0 = s("Oh,", 0.9, A)
+    T.flash(h0)
+    P.title("PAGI-PAGI", [("Haus <i>Lah</i>", h0 + .2, 124)], se("ada.", 4.0, A), top=170, kt=h0)
+    f0 = fr["out"]
+    P.title("EH, APA NI?", [("Dalam <i>Peti Ais</i>", r3(f0 + 1.2), 120)], r3(f0 + fr["dur"]), top=170, kt=f0 + .3)
+    P.title("BUKAN UNTUK MINUM", [("Macam <i>Sedap</i>...", s("sedapnya", 16.1, A), 112)], se("ya.", 19.9, A), top=170, kt=s("Uish,", 15.3, A))
+    # tip card
+    t0 = s("kalau", 61.0, B); t1 = se("jam.", 65.8, B) + .05
+    T.flash(t0)
+    P.stage(STUDIO_A, t0, t1)
+    P.title("TIP PERFUME BARU", [("Simpan <i>Sejuk</i>", t0 + .2, 112)], t1, top=150)
+    P.sheet(r3(t0 + .4), t1, "SEBELUM PAKAI", [("SIMPAN", "Peti <i>ais</i>", t0 + .8),
+            ("TEMPOH", "<i>36</i> jam", s("36", 64.9, B)), ("KENAPA?", "Jawab kat <i>komen</i>", se("jam.", 65.8, B) - .35)], top=720, no="01")
+    # name
+    n0 = s("Isey", 11.9, B); n1 = se("Perfume.", 16.7, B) + .05
+    T.flash(n0)
+    T.cut(ROT, n0, n1, ms=0.0, push=1.1)
+    P.title("REPUBLIKA EXCLUSIVE PERFUME", [("Isey Myakie", n0 + .1, 112), ("<i>Men</i>", s("Men.", 13.0, B), 140)], n1, top=170, kt=n0 + .1)
+    # stacked reviews
+    r0 = s("Memang", 17.1, B); r1 = se("try.", 26.9, B) + .05
+    E.shot(r0, r1 - r0, STUDIO_B, 0, kind="img", layer=1, style=BLUR)
+    E.fx("shutter", r0, .35)
+    P.title("4.7 &#9733; &middot; 2.2K REVIEWS", [("Ramai <i>Dah Pakai</i>", s("ramai", 17.4, B), 100)], r1, top=150, kt=r0)
+    P.feed(r0, r1, RV("8jam", "citrus", "indoor", "sukan", "3x"), top=430)
+    # pyramid
+    q0 = s("memang", 30.5, C); q1 = se("ni.", 35.7, C) + .05
+    T.flash(q0)
+    P.stage(STUDIO_B, q0, q1)
+    P.pyramid(q0 + .1, q1, [("TOP NOTES", "Lemon<br><i>Bergamot</i>", q0 + .5),
+                            ("BASE NOTES", "Sandalwood<br><i>Musk</i>", q0 + 2.0)],
+              footer=("KARAKTER", "Fresh &middot; Clean &middot; Aquatic Citrus", q0 + 3.4), top=470, no="02")
+    # performance
+    f0_ = s("Dan", 52.0, B); f1 = se("sure.", 59.9, B) + .05
+    P.stage(STUDIO_A, f0_, f1)
+    P.title("PERFORMANCE", [("Tahan <i>Lama</i>", f0_ + .1, 108)], f1, top=150)
+    P.perf(r3(f0_ + .3), f1, [
+        ("PROJECTION", "Jelas", None, s("projection", 54.6, B)),
+        ("LONGEVITY", "<i>5 jam+</i>", .7, s("longevity", 56.4, B)),
+        ("SESUAI", "Indoor &amp; Outdoor", None, s("5", 58.4, B))], top=780, no="03")
+    # value: rating card
+    b0 = s("So", 36.6, C)
+    T.flash(b0)
+    P.title("PALING PENTING", [("Budget-", s("harga", 41.0, C), 112), ("<i>Friendly</i>", s("berbaloi,", 41.4, C), 124)],
+            se("berbaloi,", 41.8, C) + .1, top=170, kt=b0 + .3)
+    w0 = s("korang", 43.5, C); w1 = se("sedap.", 46.0, C) + .05
+    P.stage(STUDIO_B, w0, w1)
+    P.stat(w0 + .1, w1, ("4.7", w0 + .3), "2.2K REVIEWS", [("&ldquo;pembelian yang berbaloi&rdquo;", w0 + 1.0),
+           ("&ldquo;tak sakit hidung&rdquo;", w0 + 1.6)], top=620, kicker="VERDICT PEMBELI", no="04")
+    finish(v, X, E, T, "p5", s("Untuk", 48.5, C))
+
+
 if __name__ == "__main__":
     for a in (sys.argv[1:] or ["p1"]):
         globals()[a]()
