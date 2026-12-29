@@ -45,6 +45,12 @@ const C = [
   ['REPUBLIKA_Isey_Myakie_Men_Peti_Ais', 'bg', 380, 'REPUBLIKA EXCLUSIVE PERFUME', 'ISEY MYAKIE MEN', 94, 'BAU TINGGAL BELAKANG', 68,
     [['bottle', 'SIMPAN PETI AIS?', 'center 55%'], ['spray', 'LEMON &amp; BERGAMOT', 'center 50%'], ['review', '4.7 &#9733; 2.2K REVIEW', 'center 30%']],
     'Isey Myakie <b>Men</b>', [['&#10003;', 'FRESH AQUATIC CITRUS'], ['&#10003;', 'BUDGET-FRIENDLY']], 1.0],
+  ['REPUBLIKA_Perfumer_Review_Isey_Myakie', 'bg2', 260, 'FRAGRANCE REVIEW', 'ISEY MYAKIE MEN', 94, 'NOTA BAU + REVIEW PEMBELI', 60,
+    [['pyr', 'LEMON &amp; BERGAMOT', 'center 40%'], ['bottle2', 'SANDALWOOD &amp; MUSK', 'center 50%'], ['review2', '4.7 &#9733; 2.2K REVIEW', 'center 30%']],
+    'Isey Myakie <b>Men</b>', [['&#10003;', 'TAHAN 5 JAM+'], ['&#10003;', 'INDOOR &amp; OUTDOOR']], 1.0],
+  ['REPUBLIKA_Scent_Journey_Peti_Ais_36_Jam', 'bg3', 300, 'PERFUME BARU BELI?', 'SIMPAN PETI AIS', 96, '36 JAM! KENAPA?', 80,
+    [['bottle', 'DALAM PETI AIS', 'center 55%'], ['spray', 'SCENT JOURNEY', 'center 50%'], ['review', 'KATA PEMBELI', 'center 30%']],
+    'Isey Myakie <b>Men</b>', [['&#10003;', 'AQUATIC CITRUS'], ['&#10003;', 'BUDGET-FRIENDLY']], 1.0],
 ];
 
 const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips, sc = 1]) => `

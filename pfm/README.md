@@ -9,3 +9,8 @@
   come from the user's message, not his voice.
 - `python3 tools/mkwords.py && python3 tools/gen_p.py`; `bash tools/fin.sh p1 REPUBLIKA_Isey_Myakie_Men_Peti_Ais` (NOMUSIC);
   `bash tools/covers.sh`.
+- p2 / p3 = "gaya perfumer profesional" (user: review berderet ke bawah, gaya lain sikit): `tools/pro.py` (`Pro(T)`):
+  gold kicker + Playfair titles, dark studio stage (`assets/img/studio_a/b.jpg`), fragrance profile sheet, notes pyramid,
+  main accords, performance meters, scent timeline, verdict, reviews stacked + scrolling (`P.feed`, `assets/img/rc_*.jpg`).
+  `python3 tools/gen_p.py p2 p3`; `bash tools/fin.sh p2 REPUBLIKA_Perfumer_Review_Isey_Myakie`,
+  `bash tools/fin.sh p3 REPUBLIKA_Scent_Journey_Peti_Ais_36_Jam`. Accord bars follow the notes in the user's message.
