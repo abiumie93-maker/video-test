@@ -126,7 +126,7 @@ merah `#E5383B`, teks gelap `#12131A`, kanvas `#F3F3F0`.
 
 ---
 
-## Format "TOUR" (klip rujukan rumah Shah Alam, 2026-12-16) — **DEFAULT untuk SEMUA video baru**
+## Format "TOUR" (klip rujukan rumah Shah Alam, 2026-12-16) — default lama (sehingga 2027-01-01), guna bila pengguna minta "TOUR"
 Pengguna: "Lepas ni utk video aku.. cuba ikut konsep video ni.. dengan sound effect yang dia pakai.."
 **DILULUSKAN 2026-12-18** selepas tengok demo LIPOC_2_3Kesan_GAYABARU: "Ok mantap, guna gaya ni untuk semua video lepas ni".
 Rujukan: `tour/README.md` (analisa), helper `tour/tools/tour.py` (kelas `Tour(X)` atas `Expl` explainer), SFX sendiri
@@ -149,10 +149,12 @@ Cutout perlu `pip install mediapipe && apt-get install -y libegl1 libgles2`.
 - Teks burned-in dalam footage pengguna (tajuk/label CapCut): jangan tindih, tambah `X.quiet` dan atur tajuk di luar masa itu.
 - Cover photo tetap wajib (lihat aliran kerja langkah 6).
 
-## Format "STUDIO" (klip rujukan UI explainer Flowmaster, 2027-01-01): guna bila pengguna minta "format macam ni / profesional"
+## Format "STUDIO" (klip rujukan UI explainer Flowmaster, 2027-01-01) — **DEFAULT untuk SEMUA video baru**
 Pengguna: "Nanti try edit video aku format macam ni.. Nampak lebih profesional". Rujukan + analisa: `proref/README.md`,
-helper `proref/tools/studio.py` (kelas `Studio`), demo pertama `plug/tools/gen.py` → "Plug3Pin_Studio" (belum diluluskan,
-default kekal TOUR sampai pengguna kata lain).
+helper `proref/tools/studio.py` (kelas `Studio`), template `plug/tools/gen.py` → "Plug3Pin_Studio".
+**DILULUSKAN sebagai default 2027-01-01** selepas tengok Plug3Pin_Studio: "Cantik giler" / "Betul.. Default yang ni..".
+Untuk video baru: salin `plug/tools/` (gen.py, vmix.py, vfin.sh, covers.*), symlink `assets/fonts`, `assets/sfx` ke
+`promo/assets` dan `node_modules` ke `proref/node_modules`; gen.py import `proref/tools/studio.py` (satu sumber).
 - Kanvas kelabu cerah + blob lembut, **lead serif italic** (Instrument Serif) + **kata kunci tebal rapat** (Inter Tight 800,
   `[kata]` = merah `#EF3E2C`), kotak merah `hl`, kad putih bayang lembut, kad kaca gelap (bar / prompt menaip + kursor klik).
 - Transisi: **bulatan** masuk/keluar kanvas (`canvas_in/out`), **panel atas** turun tolak footage ke bawah (`panel`, hook
@@ -163,7 +165,7 @@ default kekal TOUR sampai pengguna kata lain).
 
 ## Format "KINETIC" (klip rujukan reviewer "5 kekurangan", 2026-12-26) — guna bila pengguna minta "macam video ni" / kinetic
 Pengguna: "Cuba buat video lipokids macam video lagi 1 ni". Rujukan: `lkref/` (README, `lkref/tools/kin.py`, demo
-`lkref/tools/gen_k.py` → "LipoKids_Kisah_Anak"). Belum diluluskan sebagai default (default kekal TOUR).
+`lkref/tools/gen_k.py` → "LipoKids_Kisah_Anak"). Bukan default (default = STUDIO).
 - Talking head, suara asal sepanjang video, jump cut rapat. **Sari kata kinetik setiap frasa, kiri atas** (x 64, y≈150):
   baris kecil Montserrat 700 + **kata kunci BESAR** (Montserrat 800 ~96px) ditaip huruf demi huruf + baris kecil;
   putih atas footage/biru, hitam atas kertas. `K.captions()`.
@@ -189,7 +191,7 @@ cutout.py, common.py, mix.py) untuk video baru. Setup setiap sesi: `pip install 
 - Cover photo tetap wajib (lihat aliran kerja langkah 6).
 
 ## Format "affiliate fast-cut" (klip contoh phone cooler, 2026-12-03) — format lama, guna bila pengguna minta
-Pengguna lulus 2026-12-03 ("Mantap.. Teruskan konsep macam ni"), tapi sejak 2026-12-16 default = format TOUR di atas.
+Pengguna lulus 2026-12-03 ("Mantap.. Teruskan konsep macam ni"), tapi sekarang default = format STUDIO.
 Guna fast-cut hanya bila pengguna minta "fast-cut" / konsep phone cooler.
 Salin `pika/tools/gen.py` dan sesuaikan (segmen suara, hook, label, tag, gambar produk, CTA).
 Rujukan: `pika/` (`pika/tools/gen.py`, berdiri sendiri, guna `common.py`). Untuk video beg kuning ringkas (~20-25 s):
