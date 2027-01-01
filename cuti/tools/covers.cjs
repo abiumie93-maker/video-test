@@ -40,18 +40,20 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
         border:2px solid rgba(255,255,255,.35)}`;
 
 
-// [name, bg, lift, pill, chrome, chromePx, yellow, yellowPx, polaroids [[img,label,pos]x3], box html, chips [[icon,text]]]
+// [name, bg, pill, chrome, chromePx, yellow, yellowPx, polaroids [[img,label,pos]x3], box html, chips [[icon,text]]]
+// bg = landscape frame of the family dinner time-lapse: 1080x770 band at the top (all three faces y~130-470, food ~560), title below.
 const C = [
-  ['MONKEYS_CANOPY_Vlog_NewYear_Reels', 'bg', 400, 'VLOG CUTI KELUARGA', 'MONKEYS CANOPY', 100, 'SAMBUT NEW YEAR 2027', 70,
+  ['MONKEYS_CANOPY_Vlog_NewYear_Reels', 'tl', 'VLOG CUTI KELUARGA', 'MONKEYS CANOPY', 100, 'SAMBUT NEW YEAR 2027', 70,
     [['fw', 'BUNGA API', 'center 40%'], ['pool', 'KOLAM INFINITY', 'center 50%'], ['dino', 'DINO WALK', 'center 50%']],
-    'Tip: <b>15%</b> aktiviti &middot; <b>10%</b> A\'HAN', [['&#10003;', 'CAFE ATAS AIR'], ['&#10003;', 'NEW YEAR 2027']], 1.0],
-  ['MONKEYS_CANOPY_Highlight_1m30', 'bg2', 330, 'HIGHLIGHT 1:30', 'CUTI NEW YEAR', 104, 'MONKEYS CANOPY RESORT', 66,
-    [['climb', 'PANJAT', 'center 40%'], ['fw', 'BUNGA API', 'center 40%'], ['cafe', 'CAFE ATAS AIR', 'center 50%']],
-    'Semua moment <b>terbaik</b>', [['&#10003;', 'FAMILY TRIP'], ['&#10003;', 'NEW YEAR 2027']], 1.0],
+    'Tip: <b>15%</b> aktiviti &middot; <b>10%</b> A\'HAN', [['&#10003;', 'CAFE ATAS AIR'], ['&#10003;', 'NEW YEAR 2027']]],
+  ['MONKEYS_CANOPY_Highlight_1m30', 'tl', 'HIGHLIGHT 1:30', 'CUTI NEW YEAR', 104, 'MONKEYS CANOPY RESORT', 66,
+    [['climb', 'PANJAT', 'center 40%'], ['fw', 'BUNGA API', 'center 40%'], ['aerial', 'RESORT', 'center 50%']],
+    'Semua moment <b>terbaik</b>', [['&#10003;', 'FAMILY TRIP'], ['&#10003;', 'NEW YEAR 2027']]],
 ];
-const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips, sc = 1]) => `
+const body = ([, bg, pill, chrome, cpx, yel, ypx, pols, box, chips]) => `
   <div class="bgb" style="background-image:url(${fr(bg + '.jpg')})"></div>
-  <div class="bg" style="top:${-lift}px;transform:scale(${sc});transform-origin:50% 0;background-image:url(${fr(bg + '.jpg')})"></div><div class="shade"></div>
+  <div class="bg" style="top:50px;height:770px;background-size:cover;background-position:60% 0;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent 100%);mask-image:linear-gradient(180deg,#000 82%,transparent 100%);background-image:url(${fr(bg + '.jpg')})"></div><div class="shade"></div>
+  <div class="c" style="top:80px;font-family:Montserrat;font-weight:800;font-size:30px;color:#fff;background:rgba(0,0,0,.45);padding:8px 22px;border-radius:999px">&#9679; time-lapse makan malam kat A'HAN THAI</div>
   <div class="c pill" style="top:${895 - cpx}px">${pill}</div>
   <div class="c chrome" style="top:${1000 - cpx}px;font-size:${cpx}px;white-space:nowrap">${chrome}</div>
   <div class="c y" style="top:1018px;font-size:${ypx}px;white-space:nowrap">${yel}</div>
@@ -71,22 +73,19 @@ const body = ([, bg, lift, pill, chrome, cpx, yel, ypx, pols, box, chips, sc = 1
     await p.screenshot({ path: f, type: 'jpeg', quality: 92 });
     console.log(f);
   }
-  // YouTube thumbnail 1920x1080: family photo left, title right over blurred fireworks
+  // YouTube thumbnail 1920x1080: the dinner time-lapse frame full bleed (faces top half), title over the dark table below
   await p.setViewportSize({ width: 1920, height: 1080 });
   const yt = `<html><head><style>${css}
     html,body{width:1920px;height:1080px}
-    .ybg{position:absolute;inset:-40px;background:url(${fr('fw.jpg')}) center/cover;filter:blur(6px) brightness(.55) saturate(1.3)}
-    .fam{position:absolute;left:60px;top:70px;width:760px;height:940px;border:12px solid #fff;border-radius:34px;overflow:hidden;transform:rotate(-3deg);box-shadow:0 30px 80px rgba(0,0,0,.7)}
-    .fam img{width:100%;height:100%;object-fit:cover;object-position:center 60%}
-    .r{position:absolute;left:880px;right:50px;text-align:center}
+    .ybg{position:absolute;left:0;top:-90px;width:1920px;height:1170px;background:url(${fr('tl.jpg')}) center/cover;filter:saturate(1.12) contrast(1.05) brightness(1.05)}
+    .ysh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(0,0,0,.6) 66%,rgba(0,0,0,.85) 100%)}
   </style></head><body>
-    <div class="ybg"></div>
-    <div class="fam"><img src="${fr('bg.jpg')}"></div>
-    <div class="r" style="top:120px"><span class="pill" style="font-size:46px">VLOG CUTI KELUARGA</span></div>
-    <div class="r chrome" style="top:230px;font-size:128px">MONKEYS<br>CANOPY</div>
-    <div class="r y" style="top:520px;font-size:84px">NEW YEAR 2027</div>
-    ${[['aerial','RESORT'],['cafe','CAFE ATAS AIR'],['dino','DINO WALK']].map(([im,lb],k)=>`<div class="pol" style="left:${905+k*320}px;top:680px;width:270px;height:300px;transform:rotate(${[-5,2,6][k]}deg)"><img src="${fr(im+'.jpg')}"><span>${lb}</span></div>`).join('')}
-    <div class="handle" style="position:absolute;right:50px;bottom:24px;font-size:30px">@khalidkacak</div>
+    <div class="ybg"></div><div class="ysh"></div>
+    <div class="c pill" style="top:660px;font-size:40px">VLOG CUTI KELUARGA</div>
+    <div class="c chrome" style="top:745px;font-size:112px;white-space:nowrap">MONKEYS CANOPY</div>
+    <div class="c y" style="top:875px;font-size:72px;white-space:nowrap">SAMBUT NEW YEAR 2027</div>
+    ${[['drone','RESORT','left:50px;top:735px;transform:rotate(-6deg)'],['fw','BUNGA API','right:50px;top:735px;transform:rotate(6deg)']].map(([im,lb,st])=>`<div class="pol" style="${st};width:215px;height:245px"><img src="${fr(im+'.jpg')}"><span>${lb}</span></div>`).join('')}
+    <div class="handle" style="position:absolute;left:0;right:0;margin:0 auto;width:fit-content;bottom:22px;font-size:28px;padding:6px 22px">@khalidkacak</div>
   </body></html>`;
   await p.setContent(yt);
   await p.evaluate(() => document.fonts.ready);
