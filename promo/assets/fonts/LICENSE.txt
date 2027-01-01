@@ -1,1 +1,3 @@
 Caveat, Permanent Marker, Montserrat, Archivo Black, Plus Jakarta Sans, Anton, Playfair Display: SIL Open Font License 1.1 (Google Fonts).
+
+fraunces-900.woff2: Fraunces Black (Undercase Type), SIL Open Font License 1.1, via fontsource (latin subset).

@@ -20,7 +20,25 @@ FONTS = """
   @font-face { font-family:'Caveat'; font-weight:700; src:url('assets/fonts/caveat-700.woff2') format('woff2'); }
   @font-face { font-family:'Montserrat'; font-weight:100 900; src:url('assets/fonts/montserrat.woff2') format('woff2'); }
   @font-face { font-family:'Archivo Black'; src:url('assets/fonts/archivo-black.woff2') format('woff2'); }
+  @font-face { font-family:'Fraunces'; font-weight:900; src:url('assets/fonts/fraunces-900.woff2') format('woff2'); }
 """
+# ---- cinematic look (reference travel edit, 2027-01-01): teal/orange grade, white-silhouette pops, spin transitions
+GRADE = ("eq=contrast=1.08:saturation=0.88:gamma=0.97,colorbalance=rs=-0.07:gs=-0.01:bs=0.08:rm=0.04:bm=-0.03:rh=0.08:gh=0.02:bh=-0.08,"
+         "vignette=angle=PI/5")
+GR, SIL = "assets/graded/", "assets/sil/"
+_seg = None
+
+
+def segment(rgb):
+    """person probability map (MediaPipe selfie_multiclass, same model as explainer/tools/cutout.py)."""
+    global _seg
+    if _seg is None:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("cutout", os.path.join(ROOT, "tools", "cutout.py"))
+        m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+        _seg = m.segmenter()
+    return _seg(rgb)
+
 
 
 class Vlog:
@@ -33,6 +51,10 @@ class Vlog:
         self.n = 0
         self.trk = 0
         os.makedirs(BG, exist_ok=True)
+        os.makedirs(GR, exist_ok=True)
+        os.makedirs(SIL, exist_ok=True)
+        self.jobs = []          # ffmpeg grade jobs, run in parallel by write()
+        self.ncut = 0
 
     # ---------------------------------------------------------------- helpers
     def uid(self, p="e"):
@@ -76,23 +98,76 @@ class Vlog:
         "droneL": ({"scale": 1.22, "xPercent": 6, "rotation": 1.2}, {"scale": 1.3, "xPercent": -6, "rotation": -1.0}),
     }
 
-    def shot(self, key, ms, d, mv="push", vol=.3, lay=None, tr="cut", pos="50% 50%", img=False, speech=False, fw=None):
-        """key: footage key (assets/footage/<key>.mp4) or image file name (img=True). Returns start time."""
+    def gimg(self, name):
+        """graded copy of a photo."""
+        out = f"{GR}{name}"
+        if not os.path.exists(out):
+            self.jobs.append(["ffmpeg", "-v", "error", "-y", "-i", IMG + name, "-vf", GRADE, "-q:v", "2", out])
+        return out
+
+    def gvid(self, key, ms, d):
+        """graded segment [ms, ms+d] of a clip (media start becomes 0)."""
+        out = f"{GR}{key}_{int(ms * 100)}_{int(d * 100)}.mp4"
+        if not os.path.exists(out):
+            self.jobs.append(["ffmpeg", "-v", "error", "-y", "-ss", str(ms), "-i", f"{FOOT}{key}.mp4", "-t", str(round(d + .4, 3)),
+                              "-vf", GRADE, "-c:v", "libx264", "-preset", "fast", "-crf", "17", "-g", "30", "-pix_fmt", "yuv420p", "-an", out])
+        return out
+
+    def silhouette(self, src, ms, img):
+        """white person silhouette PNG (same size as the source frame) or None when nobody is in frame."""
+        import numpy as np, cv2
+        key = os.path.basename(src).rsplit(".", 1)[0]
+        out = f"{SIL}{key}_{int(ms * 100)}.png"
+        if os.path.exists(out):
+            return out
+        if os.path.exists(out + ".none"):
+            return None
+        if img:
+            fr = cv2.imread(src)
+        else:
+            tmp = f"/tmp/sil_{key}.png"
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(ms + .04), "-i", src, "-frames:v", "1", tmp], check=True)
+            fr = cv2.imread(tmp)
+        h, w = fr.shape[:2]
+        sm = cv2.resize(fr, (w // 2, h // 2))
+        m = segment(np.ascontiguousarray(cv2.cvtColor(sm, cv2.COLOR_BGR2RGB)))
+        m = cv2.resize(m.astype(np.float32), (w, h))
+        m = np.clip((m - .45) / .2, 0, 1)
+        if m.mean() < .04:
+            open(out + ".none", "w").close()
+            return None
+        m = cv2.GaussianBlur(m, (0, 0), 2)
+        rgba = np.dstack([np.full((h, w, 3), 255, np.uint8), (m * 255).astype(np.uint8)])
+        cv2.imwrite(out, rgba)
+        return out
+
+    def shot(self, key, ms, d, mv="push", vol=.3, lay=None, tr="cut", pos="50% 50%", img=False, speech=False, fw=None, sil=None):
+        """key: footage key (assets/footage/<key>.mp4) or image file name (img=True). Returns start time.
+        sil: white-silhouette pop on the first frames (None = automatic on every 2nd plain cut with people)."""
         t = round(self.t, 3)
         d = round(d, 3)
-        src = (IMG + key) if img else f"{FOOT}{key}.mp4"
-        assert os.path.exists(src), src
+        osrc = (IMG + key) if img else f"{FOOT}{key}.mp4"
+        assert os.path.exists(osrc), osrc
+        src = self.gimg(key) if img else self.gvid(key, ms, d)
+        sil_png = None
+        if sil is None and tr == "cut" and d >= .5:
+            self.ncut += 1
+            sil = self.ncut % 2 == 0
+        if sil:
+            sil_png = self.silhouette(osrc, ms, img)
         sid = self.uid("s")
         self.trk = 3 - self.trk if self.trk in (1, 2) else 1
         tag = "img" if img else "video"
-        media = "" if img else f' muted playsinline data-media-start="{ms}"'
+        media = "" if img else ' muted playsinline data-media-start="0"'
         end = "" if img else "></video"
         if lay is None:
-            lay = "crop" if (mv.startswith("drone") or img and key.startswith("fb_")) else "fill"
+            scenery = key in ("c261230_180337", "c261230_191351", "c261230_191359", "c261231_195324", "c261231_102704",
+                              "c241223_145026", "IMG_261230_191401.jpg")
+            lay = "crop" if (mv.startswith("drone") or scenery or img and key.startswith("fb_")) else "fill"
         wrap_id = sid
         if lay == "band" and not self.land:
             # landscape footage in the portrait frame: full-width band over a blurred still of itself
-            bg = self._bg(src, ms, d, img)
+            bg = self._bg(osrc, ms, d, img)
             bid = self.uid("b")
             self.clips.append(f'<img id="{bid}" class="clip" src="{bg}" data-start="{t}" data-duration="{d}" data-track-index="{self.trk + 10}" '
                               f'style="position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover;" />')
@@ -105,8 +180,10 @@ class Vlog:
             st = f"position:absolute; left:0; top:0; width:{self.W}px; height:{self.H}px; object-fit:cover; object-position:{pos};"
             self.clips.append(f'<{tag} id="{sid}" class="clip" src="{src}" data-start="{t}" data-duration="{d}" '
                               f'data-track-index="{self.trk}"{media} style="{st}" {"/" if img else ""}{end}>')
+            if sil_png:
+                self.clips.append(self._silimg(sid, sil_png, t, st, mv))
         else:
-            bg = self._bg(src, ms, d, img)
+            bg = self._bg(osrc, ms, d, img)
             bid = self.uid("b")
             self.clips.append(f'<img id="{bid}" class="clip" src="{bg}" data-start="{t}" data-duration="{d}" data-track-index="{self.trk + 10}" '
                               f'style="position:absolute; left:0; top:0; width:1920px; height:1080px; object-fit:cover;" />')
@@ -116,7 +193,8 @@ class Vlog:
             self.A(f"tl.set('#{wrap_id}', {{visibility:'visible'}}, {t}); tl.set('#{wrap_id}', {{visibility:'hidden'}}, {round(t + d, 3)});")
             self.clips.append(f'<div id="{wrap_id}" class="fgw" style="left:{(1920 - fw) // 2}px; width:{fw}px;">'
                               f'<{tag} id="{sid}" class="clip" src="{src}" data-start="{t}" data-duration="{d}" '
-                              f'data-track-index="{self.trk + 20}"{media} style="{st}" {"/" if img else ""}{end}></div>')
+                              f'data-track-index="{self.trk + 20}"{media} style="{st}" {"/" if img else ""}{end}>'
+                              + (self._silimg(sid, sil_png, t, st, mv) if sil_png else "") + '</div>')
         a, b = self.MOVES[mv]
         self.A(f"tl.fromTo('#{sid}', {json.dumps(a)}, {{...{json.dumps(b)}, duration:{d}, ease:'none'}}, {t});")
         if tr == "whip":
@@ -124,6 +202,8 @@ class Vlog:
             self.sfx("whoosh", t + .05)
         elif tr == "flash":
             self.flash(t)
+        elif tr == "spin":
+            self.spin(t)
         elif tr == "fade":
             self.A(f"tl.set('#blk', {{opacity:1}}, {t});")
             self.A(f"tl.to('#blk', {{opacity:0, duration:.6, ease:'power1.out'}}, {t});")
@@ -133,6 +213,37 @@ class Vlog:
             self.duck.append([t, t + d])
         self.t = t + d
         return t
+
+    def _silimg(self, sid, png, t, st, mv):
+        """white silhouette over the first 3 frames of a shot (pop-in, like the reference edit)."""
+        pid = sid + "s"
+        a, _ = self.MOVES[mv]
+        self.A(f"tl.set('#{pid}', {json.dumps(a)}, {t});")
+        self.sfx("pop", t, .35)
+        return (f'<img id="{pid}" class="clip" src="{png}" data-start="{t}" data-duration="0.1" data-track-index="{40 + self.trk}" '
+                f'style="{st} z-index:5;" />')
+
+    def spin(self, t):
+        """whole-picture spin + motion blur across the cut (overlays stay still)."""
+        self.A(f"tl.to('#stage', {{rotation:16, scale:1.38, filter:'blur(16px)', duration:.17, ease:'power2.in'}}, {t - .17});")
+        self.A(f"tl.fromTo('#stage', {{rotation:-16, scale:1.38, filter:'blur(16px)'}}, {{rotation:0, scale:1, filter:'blur(0px)', "
+               f"duration:.36, ease:'power3.out', immediateRender:false}}, {t});")
+        self.sfx("whoosh", t - .12, .55)
+
+    def cine(self, t, d, big, small=None, y=None, size=150):
+        """cinematic location title: big cream serif + small red spaced caps (reference: "Phu Quoc / VIETNAM")."""
+        cid = self.uid("cn")
+        y = y if y is not None else (self.H * .40)
+        sm = f'<div class="cs">{small}</div>' if small else ""
+        self.html.append(f'<div id="{cid}" class="cn" style="top:{int(y)}px;"><div class="cb" style="font-size:{int(size * 1.2) if self.land else size}px">{big}</div>{sm}</div>')
+        self.A(f"tl.set('#{cid}', {{opacity:1}}, {t});")
+        self.A(f"tl.fromTo('#{cid} .cb', {{opacity:0, scale:1.22, filter:'blur(14px)'}}, "
+               f"{{opacity:1, scale:1, filter:'blur(0px)', duration:.55, ease:'expo.out'}}, {t});")
+        if small:
+            self.A(f"tl.fromTo('#{cid} .cs', {{opacity:0, y:14, scaleX:1.3}}, {{opacity:1, y:0, scaleX:1, duration:.5, ease:'power3.out'}}, {t + .2});")
+        self.A(f"tl.to('#{cid}', {{opacity:0, scale:1.06, filter:'blur(10px)', duration:.32, ease:'power2.in'}}, {t + d - .32});")
+        self.sfx("impact-bass-1", t, .4)
+        self.sfx("whoosh-short", t - .1, .3)
 
     def drone(self, name, d, ms=0.3, tr="cut"):
         """AI drone-style shot (tools/drone.py: depth + parallax camera move baked into the clip)."""
@@ -145,7 +256,7 @@ class Vlog:
         t0 = self.t
         if not self.land:
             for i, nme in enumerate(names):
-                self.shot(nme, 0, each, mv_cycle[i % len(mv_cycle)], img=True)
+                self.shot(nme, 0, each, mv_cycle[i % len(mv_cycle)], img=True, sil=(i == 0))
                 self.sfx("shutter", self.t - each + .02)
             return t0
         groups = [names[i:i + 3] for i in range(0, len(names), 3)]
@@ -157,7 +268,7 @@ class Vlog:
             inner = []
             for j, nme in enumerate(g):
                 pid = self.uid("p")
-                inner.append(f'<img id="{pid}" class="clip" src="{IMG}{nme}" data-start="{t}" data-duration="{d}" data-track-index="{30 + j}" '
+                inner.append(f'<img id="{pid}" class="clip" src="{self.gimg(nme)}" data-start="{t}" data-duration="{d}" data-track-index="{30 + j}" '
                              f'style="position:absolute; left:{j * w}px; top:0; width:{w - (6 if j < len(g) - 1 else 0)}px; height:1080px; object-fit:cover;" />')
                 self.A(f"tl.fromTo('#{pid}', {{yPercent:{100 if j % 2 == 0 else -100}}}, {{yPercent:0, duration:.42, ease:'power3.out'}}, {t + j * .14});")
                 self.A(f"tl.fromTo('#{pid}', {{scale:1.0}}, {{scale:1.06, duration:{d}, ease:'none'}}, {t});")
@@ -206,25 +317,12 @@ class Vlog:
         self.sfx("shutter", t + .22)
         self._out(f"#{tid}", t + d)
 
-    def chapter(self, t, d, tag, big):
-        cid = self.uid("ch")
-        x, y = (90, 700) if self.land else (70, 1330)
-        if self.land:
-            x = 90
-        longest = max(len(H.unescape(l)) for l in big.split("<br>"))
-        fs = 104 if longest <= 14 else int(104 * 14 / longest)
-        if "<br>" in big:
-            y -= self.px(fs)
-        self.html.append(f'<div id="{cid}" class="ch" style="left:{x}px; top:{y}px;"><div class="tag">{tag}</div>'
-                         f'<div class="big" style="font-size:{self.px(fs)}px">{big}</div><div class="ln"></div></div>')
-        self._grad(t, d, top=False)
-        self.A(f"tl.set('#{cid}', {{opacity:1}}, {t});")
-        self.A(f"tl.fromTo('#{cid} .tag', {{opacity:0, x:-40}}, {{opacity:1, x:0, duration:.4, ease:'power3.out'}}, {t});")
-        self.A(f"tl.fromTo('#{cid} .big', {{opacity:0, y:40, filter:'blur(8px)'}}, {{opacity:1, y:0, filter:'blur(0px)', duration:.45, ease:'power3.out'}}, {t + .12});")
-        self.A(f"tl.fromTo('#{cid} .ln', {{scaleX:0}}, {{scaleX:1, duration:.5, ease:'power2.inOut'}}, {t + .3});")
-        self.sfx("whoosh-short", t)
-        self.sfx("tap", t + .14)
-        self._out(f"#{cid}", t + d)
+    def chapter(self, t, d, tag, big, y=None):
+        """section title in the cinematic style: big cream serif + small red caps tag."""
+        big = big.replace("<br>", " ")
+        n = len(H.unescape(big))
+        size = 150 if n <= 10 else int(150 * 10 / n) if not self.land else min(150, int(150 * 18 / n))
+        self.cine(t, d, big, H.unescape(tag).upper().replace("&", "&amp;"), size=max(size, 84), y=y)
 
     def label(self, t, d, text):
         lid = self.uid("lb")
@@ -317,6 +415,12 @@ class Vlog:
   .fgw {{ position:absolute; top:0; height:1080px; overflow:hidden; visibility:hidden; box-shadow:0 0 60px rgba(0,0,0,.6); }}
   .strip {{ position:absolute; inset:0; overflow:hidden; }}
   .strip img {{ will-change:transform; }}
+  #stage {{ position:absolute; inset:0; overflow:hidden; transform-origin:50% 50%; }}
+  .cn {{ position:absolute; left:0; right:0; margin:0 auto; width:fit-content; max-width:{self.W - 60}px; text-align:center; z-index:32; opacity:0; }}
+  .cn .cb {{ font-family:Fraunces; font-weight:900; color:#F6E8C6; line-height:1.0; letter-spacing:0; white-space:nowrap;
+            text-shadow:0 2px 3px rgba(0,0,0,.35), 0 10px 40px rgba(0,0,0,.45); }}
+  .cn .cs {{ font-family:Montserrat; font-weight:800; color:#E5312B; font-size:{int(44 * k)}px; font-weight:900; letter-spacing:.32em; margin-top:{int(6 * k)}px;
+            text-shadow:0 2px 10px rgba(0,0,0,.35); padding-left:.32em; }}
   #wf {{ position:absolute; inset:0; background:#fff; opacity:0; z-index:60; pointer-events:none; }}
   #blk {{ position:absolute; inset:0; background:#000; opacity:0; z-index:61; pointer-events:none; }}
   .tgr {{ position:absolute; left:0; right:0; top:0; height:{int(self.H * .5)}px; z-index:20; opacity:0;
@@ -387,7 +491,9 @@ class Vlog:
   </head>
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="{total}" data-width="{self.W}" data-height="{self.H}">
+      <div id="stage">
 {chr(10).join('      ' + c for c in self.clips)}
+      </div>
 {chr(10).join('      ' + h for h in self.html)}
       <div id="wf"></div><div id="blk"></div>
     </div>
@@ -401,6 +507,11 @@ class Vlog:
   </body>
 </html>
 """
+        if self.jobs:
+            from concurrent.futures import ThreadPoolExecutor
+            with ThreadPoolExecutor(4) as ex:
+                list(ex.map(lambda c: subprocess.run(c, check=True), self.jobs))
+            self.jobs = []
         open(f"{proj}/index.html", "w").write(doc)
         json.dump(dict(total=total, aud=self.aud, sfx=self.sfxl, duck=self.duck, peak=PEAK), open(f"{proj}/audio.json", "w"), indent=1)
         print(proj, "total", total, "clips", len(self.clips), "sfx", len(self.sfxl))
@@ -415,18 +526,18 @@ def hook(v, short=False):
     t0 = v.shot(FW, 28.0, 2.3, "push", vol=.7, lay="crop")
     for k, ms in [("c261231_204008", 16.0), ("c261231_211711", 21.0), ("c261231_114209", 9.0),
                   ("c261230_202311", 7.0), ("c261230_191351", 3.0), ("c261231_211859", 4.0)]:
-        v.shot(k, ms, d, "push", vol=.35)
+        v.shot(k, ms, d, "push", vol=.35, sil=False if k == "c261231_211711" else None)
         v.sfx("shutter", v.t - d + .02, .25)
-    v.title(t0, v.t - t0, "vlog cuti keluarga kami", "SAMBUT|*NEW *YEAR|KAT SINI!", size=124)
-    t = v.drone("aerial", 3.0 if short else 4.0, tr="flash")
-    v.title(t + .2, (2.8 if short else 3.8), "welcome to", "MONKEYS|*CANOPY RESORT", sub="30.12.2026 &ndash; 1.1.2027", size=130)
+    v.cine(t0 + .1, v.t - t0 - .1, "New Year 2027", "CUTI KELUARGA KAMI", size=112)
+    t = v.shot("fb_54482.jpg", 0, 3.0 if short else 4.0, "pull", img=True, tr="spin", sil=False)
+    v.cine(t + .15, (2.8 if short else 3.8), "Monkeys Canopy", "MALAYSIA", size=104)
 
 
 def vlog(v):
     hook(v)
     # ---- DAY 1: check-in
-    t = v.shot("c241223_145026", 0, 2.2, "push", vol=.2, tr="whip")
-    v.chapter(t + .1, 3.6, "DAY 1 &middot; 30 DIS", "CHECK-IN!")
+    t = v.shot("c241223_145026", 0, 2.2, "push", vol=.2, tr="spin")
+    v.chapter(t + .1, 3.6, "DAY 1 &middot; 30 DIS", "Check-in", y=v.H * (.74 if v.land else .66))
     v.shot("c261230_171126", 0.3, 2.8, "push", vol=.5)
     v.shot("c261230_171126", 12.3, 2.8, "pull", vol=.4)
     t = v.shot("c261230_171304", 0.0, 3.0, "push", vol=.6)
@@ -437,7 +548,7 @@ def vlog(v):
     t = v.shot("c261230_181455", 0.2, 7.5, "still", vol=1.0, speech=True, tr="whip")
     v.label(t + .3, 3.0, "jalan-jalan petang")
     SUBS.get("181455", lambda v, t: None)(v, t)
-    v.drone("garden", 4.5)
+    v.shot("c261230_180337", 0.0, 4.5, "push", vol=.2)
     v.shot("c261230_180802", 0.5, 4.0, "push", vol=.8)
     v.photos(["IMG_261230_180314.jpg", "IMG_261230_180546.jpg", "IMG_261230_180648.jpg",
               "IMG_261230_181022.jpg", "IMG_261230_181342.jpg", "IMG_261230_180734.jpg"], .75)
@@ -449,16 +560,16 @@ def vlog(v):
     v.shot("c261230_184139", 1.5, 4.5, "push", vol=.7)
     v.photos(["IMG_261230_184114.jpg", "IMG_261230_184153.jpg"], .9)
     # ---- infinity pool (drone-style)
-    t = v.drone("pool", 5.0, tr="flash")
-    v.chapter(t + .2, 3.8, "WAKTU SENJA", "KOLAM INFINITY")
-    v.drone("view", 3.5)
-    v.shot("c261230_191351", 0.0, 2.5, "push", vol=.25)
+    t = v.shot("c261230_191351", 0.0, 5.0, "push", vol=.25, tr="spin")
+    v.chapter(t + .2, 3.8, "WAKTU SENJA", "Infinity Pool")
+    v.shot("c261230_191359", 0.0, 3.5, "panR", vol=.2)
+    v.shot("IMG_261230_191401.jpg", 0, 2.5, "push", img=True)
     t = v.shot("c261230_193404", 2.0, 2.5, "push", vol=.35)
     v.label(t + .1, 2.3, "mandi kolam malam")
     v.shot("c261230_194403", 9.5, 2.4, "pull", vol=.35)
     # ---- dinner: A'HAN THAI SEAFOOD
-    t = v.drone("cafe", 5.0, tr="flash")
-    v.chapter(t + .2, 4.2, "MAKAN MALAM", "A'HAN THAI<br>SEAFOOD")
+    t = v.shot("c261231_195324", 0.0, 5.0, "push", vol=.25, tr="spin")
+    v.chapter(t + .2, 4.2, "CAFE ATAS AIR &middot; SEAFOOD", "A'han Thai")
     t = v.shot("c261230_202104", 2.0, 3.6, "push", vol=.35)
     v.label(t + .1, 3.3, "cafe atas air")
     t = v.shot("c261230_202311", 0.0, 6.0, "still", vol=1.0, speech=True)
@@ -474,8 +585,8 @@ def vlog(v):
     v.photos(["IMG_261230_203713.jpg", "IMG_261230_213426.jpg", "IMG_261230_213455.jpg",
               "IMG_261230_213541.jpg", "IMG_261230_215234.jpg", "IMG_261230_215315.jpg"], .6)
     # ---- DAY 2: morning + activities
-    t = v.drone("lake", 5.0, tr="flash")
-    v.chapter(t + .2, 3.8, "DAY 2 &middot; 31 DIS", "SELAMAT PAGI!")
+    t = v.shot("c261231_102704", 0.0, 5.0, "push", vol=.25, tr="spin")
+    v.chapter(t + .2, 3.8, "DAY 2 &middot; 31 DIS", "Selamat Pagi")
     t = v.shot("c241223_174927", 0.0, 2.4, "push", vol=0)
     v.info(t + 1.3, 6.2, "15", "SEMUA aktiviti berbayar", "untuk tetamu yang stay kat resort")
     v.shot("c261231_114209", 3.0, 3.6, "push", vol=.5)
@@ -486,8 +597,8 @@ def vlog(v):
     # ---- NEW YEAR'S EVE
     t = v.photos(["IMG_261231_200337.jpg", "IMG_261231_200658.jpg", "IMG_261231_203812.jpg",
                   "IMG_261231_212526.jpg"], .9)
-    v.chapter(t + .1, 3.4, "31 DIS &middot; MALAM", "MALAM TAHUN BARU")
-    t = v.shot("IMG_261231_211417.jpg", 0, 2.2, "push", img=True, tr="whip")
+    v.chapter(t + .1, 3.4, "31 DIS &middot; MALAM", "Malam Tahun Baru")
+    t = v.shot("IMG_261231_211417.jpg", 0, 2.2, "push", img=True, tr="spin")
     v.label(t + .1, 2.0, "Wonder Hills Year-End Festival")
     v.shot("c261231_204008", 15.5, 4.5, "push", vol=.55)
     v.shot("c261231_204333", 0.0, 3.0, "panR", vol=.45)
@@ -508,28 +619,28 @@ def short(v):
     t0 = v.shot(FW, 28.0, 2.0, "push", vol=.7, lay="crop")
     for k, ms in [("c261231_204008", 16.0), ("c261230_181455", 30.3), ("c261231_211711", 21.0),
                   ("c261231_114209", 9.0), ("c261230_202311", 7.0), ("c261230_180802", 1.0)]:
-        v.shot(k, ms, .55, "push", vol=.35)
+        v.shot(k, ms, .55, "push", vol=.35, sil=False if k == "c261231_211711" else None)
         v.sfx("shutter", v.t - .53, .25)
-    v.title(t0, v.t - t0, "vlog cuti keluarga kami", "SAMBUT|*NEW *YEAR|KAT SINI!", size=124)
-    t = v.drone("aerial", 3.4, tr="flash")
-    v.title(t + .2, 3.2, "welcome to", "MONKEYS|*CANOPY RESORT", sub="30.12.2026 &ndash; 1.1.2027", size=130)
-    t = v.shot("c241223_145026", 0, 1.6, "push", vol=.2, tr="whip")
-    v.chapter(t + .05, 2.6, "30 DIS &ndash; 1 JAN", "CUTI NEW YEAR")
+    v.cine(t0 + .1, v.t - t0 - .1, "New Year 2027", "CUTI KELUARGA KAMI", size=112)
+    t = v.shot("fb_54482.jpg", 0, 3.4, "pull", img=True, tr="spin", sil=False)
+    v.cine(t + .15, 3.2, "Monkeys Canopy", "MALAYSIA", size=104)
+    t = v.shot("c241223_145026", 0, 1.6, "push", vol=.2, tr="spin")
+    v.chapter(t + .05, 2.6, "30 DIS &ndash; 1 JAN", "Cuti New Year", y=v.H * .66)
     v.shot("c261230_171126", 0.3, 1.5, "push", vol=.4)
     v.shot("c261230_171126", 12.3, 1.5, "pull", vol=.4)
     v.shot("c261230_171304", 0.0, 1.8, "push", vol=.5)
-    v.drone("garden", 3.0, tr="whip")
+    v.shot("c261230_180337", 0.0, 3.0, "push", vol=.2, tr="whip")
     v.shot("c261230_181455", 29.0, 3.2, "push", vol=.7)
     v.photos(["IMG_261230_180314.jpg", "IMG_261230_180648.jpg", "IMG_261230_190257.jpg",
               "IMG_261230_180734.jpg", "IMG_261230_190231.jpg", "IMG_261230_181342.jpg"], .5)
     v.shot("c261230_180802", 0.5, 2.2, "push", vol=.7)
     v.shot("c261230_184139", 1.5, 2.3, "push", vol=.6)
-    t = v.drone("pool", 2.9, tr="flash")
+    t = v.shot("c261230_191351", 0.0, 2.9, "push", vol=.25, tr="spin")
     v.label(t + .2, 2.6, "kolam infinity")
-    v.drone("view", 2.3)
+    v.shot("c261230_191359", 0.0, 2.3, "panR", vol=.2)
     v.photos(["IMG_261230_203713.jpg"], 2.0)
-    t = v.drone("cafe", 3.0, tr="flash")
-    v.chapter(t + .15, 2.8, "CAFE ATAS AIR", "A'HAN THAI<br>SEAFOOD")
+    t = v.shot("c261231_195324", 0.0, 3.0, "push", vol=.25, tr="spin")
+    v.chapter(t + .15, 2.8, "CAFE ATAS AIR &middot; SEAFOOD", "A'han Thai")
     v.shot("c261230_202104", 2.0, 1.6, "push", vol=.3)
     v.shot("c261230_202311", 6.5, 2.6, "still", vol=.8)
     t = v.shot("tl_211433_x2", 0.0, 3.2, "push", vol=0, lay="band")
@@ -537,15 +648,15 @@ def short(v):
     t = v.shot("c261230_204107", 0.0, 2.2, "push", vol=.4)
     v.info(t + .1, 3.0, "10", "makan kat A'HAN THAI SEAFOOD", "untuk tetamu yang stay kat resort")
     v.shot("tl_211433_x2", 20.0, 3.0, "push", vol=0, lay="band")
-    t = v.drone("lake", 3.0, tr="flash")
+    t = v.shot("c261231_102704", 0.0, 3.0, "push", vol=.25, tr="spin")
     v.label(t + .2, 2.6, "pagi hari kedua")
     t = v.shot("c241223_174927", 0.0, 1.8, "push", vol=0)
     v.info(t + 1.0, 4.6, "15", "SEMUA aktiviti berbayar", "untuk tetamu yang stay kat resort")
     v.shot("c261231_114209", 3.0, 2.0, "push", vol=.4)
     v.shot("c261231_114209", 12.0, 1.8, "push", vol=.4)
     v.shot("c261231_114401", 14.0, 2.4, "pull", vol=.5)
-    t = v.shot("IMG_261231_211417.jpg", 0, 2.4, "push", img=True, tr="whip")
-    v.chapter(t + .05, 2.6, "31 DIS", "MALAM TAHUN BARU")
+    t = v.shot("IMG_261231_211417.jpg", 0, 2.4, "push", img=True, tr="spin")
+    v.chapter(t + .05, 2.6, "31 DIS", "Malam Tahun Baru")
     v.photos(["IMG_261231_200658.jpg", "IMG_261231_212526.jpg"], .55)
     v.shot("c261231_211317", 8.5, 2.0, "push", vol=.5)
     v.shot("c261231_204008", 15.5, 3.0, "push", vol=.5)
