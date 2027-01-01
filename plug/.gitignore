@@ -1,0 +1,17 @@
+raw/
+assets/footage/
+assets/a_*.wav
+assets/graded/
+renders/
+send/
+snap*/
+sheets/
+tr/
+*/mix*.wav
+ids.txt
+node_modules/
+tools/models/
+*.log
+node_modules
+__pycache__/
+.hyperframes/

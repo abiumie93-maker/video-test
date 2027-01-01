@@ -1,0 +1,15 @@
+ref/
+snap*/
+sheets/
+tr/
+*.wav
+node_modules/
+tools/models/
+assets/footage/*
+assets/a_*.wav
+renders/
+send/
+*/mix*.wav
+relight.log
+__pycache__/
+.hyperframes/

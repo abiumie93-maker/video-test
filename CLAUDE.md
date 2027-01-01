@@ -149,6 +149,18 @@ Cutout perlu `pip install mediapipe && apt-get install -y libegl1 libgles2`.
 - Teks burned-in dalam footage pengguna (tajuk/label CapCut): jangan tindih, tambah `X.quiet` dan atur tajuk di luar masa itu.
 - Cover photo tetap wajib (lihat aliran kerja langkah 6).
 
+## Format "STUDIO" (klip rujukan UI explainer Flowmaster, 2027-01-01): guna bila pengguna minta "format macam ni / profesional"
+Pengguna: "Nanti try edit video aku format macam ni.. Nampak lebih profesional". Rujukan + analisa: `proref/README.md`,
+helper `proref/tools/studio.py` (kelas `Studio`), demo pertama `plug/tools/gen.py` → "Plug3Pin_Studio" (belum diluluskan,
+default kekal TOUR sampai pengguna kata lain).
+- Kanvas kelabu cerah + blob lembut, **lead serif italic** (Instrument Serif) + **kata kunci tebal rapat** (Inter Tight 800,
+  `[kata]` = merah `#EF3E2C`), kotak merah `hl`, kad putih bayang lembut, kad kaca gelap (bar / prompt menaip + kursor klik).
+- Transisi: **bulatan** masuk/keluar kanvas (`canvas_in/out`), **panel atas** turun tolak footage ke bawah (`panel`, hook
+  `instant=True` supaya frame 0 ada tajuk). Footage dalam kad (`vcard`) untuk langkah-langkah. Tag merah ✕ / hitam ✓,
+  pil putih, kaunter + cincin, cop APPROVED, butang beg kuning + kursor, kad follow @khalidkacak.
+- Sari kata 1–3 perkataan dalam pil gelap, disembunyi dalam kanvas. SFX UI: key, mouse, swish, blip, tickk (`proref/tools/sfx_ui.py`).
+- Talking head rumah → `proref/tools/relight.py` (latar gelap biru macam studio). NOMUSIC seperti biasa.
+
 ## Format "KINETIC" (klip rujukan reviewer "5 kekurangan", 2026-12-26) — guna bila pengguna minta "macam video ni" / kinetic
 Pengguna: "Cuba buat video lipokids macam video lagi 1 ni". Rujukan: `lkref/` (README, `lkref/tools/kin.py`, demo
 `lkref/tools/gen_k.py` → "LipoKids_Kisah_Anak"). Belum diluluskan sebagai default (default kekal TOUR).
