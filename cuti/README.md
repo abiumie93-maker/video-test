@@ -20,5 +20,8 @@ Bunyi (`tools/vmix.py`): bunyi asal setiap shot (fade 30 ms), SFX bundel, muzik 
 D–A–Bm–G, ukulele/glock, tiada sampel pihak ketiga) yang diperlahankan masa bercakap; loudnorm −15 LUFS / −1.5 dBTP.
 `NOMUSIC=1 python3 tools/vmix.py <proj> <render> <out>` untuk versi tanpa muzik.
 
-Shot "drone" ialah gerakan kamera simulasi (tolak naik perlahan + sedikit putar) atas shot lebar dan gambar udara resort
-(`FB_IMG_...4482`); tiada rakaman drone sebenar dalam folder.
+Drone shot = AI (`tools/drone.py`): tiada rakaman drone sebenar, jadi setiap gambar/frame lebar dianggar kedalamannya
+(Depth Anything V2 small, `pip install torch transformers opencv-python-headless`) dan kamera 2.5D "terbang" dengan parallax
+(benda dekat bergerak lebih laju dari bukit/langit). 6 shot: aerial (FB_IMG_...4482), pool (IMG 191401), view (191359),
+cafe (195324), lake (102704), garden (IMG 181216) → `assets/footage/dr_<nama>_{p,l}.mp4`. Time-lapse makan sekeluarga
+`VID_20261230_211433` (landscape, dipercepat 2x → `tl_211433_x2`) = jalur berbingkai dalam potrait, penuh skrin dalam landscape.
