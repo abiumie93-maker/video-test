@@ -49,11 +49,12 @@ class Vlog:
         return int(round(v * self.k))
 
     def _bg(self, src, ms, d, img):
-        """blurred dark still behind a vertical clip (landscape fill)."""
+        """blurred dark still behind a clip that does not fill the frame (landscape fill / portrait band)."""
         key = os.path.basename(src).rsplit(".", 1)[0]
-        out = f"{BG}{key}_{int(ms * 10)}.jpg"
+        out = f"{BG}{key}_{int(ms * 10)}_{self.W}.jpg"
         if not os.path.exists(out):
-            vf = "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,boxblur=38:2,eq=brightness=-0.12:saturation=1.15"
+            W, H = self.W, self.H
+            vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=38:2,eq=brightness=-0.12:saturation=1.15"
             if img:
                 cmd = ["ffmpeg", "-v", "error", "-y", "-i", src, "-vf", vf, "-frames:v", "1", "-q:v", "4", out]
             else:
@@ -66,6 +67,7 @@ class Vlog:
         "push": ({"scale": 1.0}, {"scale": 1.1}),
         "pull": ({"scale": 1.13}, {"scale": 1.0}),
         "still": ({"scale": 1.02}, {"scale": 1.04}),
+        "none": ({"scale": 1.0}, {"scale": 1.0}),
         "panL": ({"scale": 1.16, "xPercent": 5}, {"scale": 1.16, "xPercent": -5}),
         "panR": ({"scale": 1.16, "xPercent": -5}, {"scale": 1.16, "xPercent": 5}),
         "up": ({"scale": 1.16, "yPercent": 5}, {"scale": 1.16, "yPercent": -5}),
@@ -88,7 +90,18 @@ class Vlog:
         if lay is None:
             lay = "crop" if (mv.startswith("drone") or img and key.startswith("fb_")) else "fill"
         wrap_id = sid
-        if not self.land or lay == "crop":
+        if lay == "band" and not self.land:
+            # landscape footage in the portrait frame: full-width band over a blurred still of itself
+            bg = self._bg(src, ms, d, img)
+            bid = self.uid("b")
+            self.clips.append(f'<img id="{bid}" class="clip" src="{bg}" data-start="{t}" data-duration="{d}" data-track-index="{self.trk + 10}" '
+                              f'style="position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover;" />')
+            wrap_id = self.uid("w")
+            self.A(f"tl.set('#{wrap_id}', {{visibility:'visible'}}, {t}); tl.set('#{wrap_id}', {{visibility:'hidden'}}, {round(t + d, 3)});")
+            self.clips.append(f'<div id="{wrap_id}" class="fgw band" style="left:0; top:600px; width:1080px; height:690px;">'
+                              f'<{tag} id="{sid}" class="clip" src="{src}" data-start="{t}" data-duration="{d}" '
+                              f'data-track-index="{self.trk + 20}"{media} style="position:absolute; left:0; top:0; width:1080px; height:690px; object-fit:cover; object-position:{pos};" {"/" if img else ""}{end}></div>')
+        elif not self.land or lay in ("crop", "band"):
             st = f"position:absolute; left:0; top:0; width:{self.W}px; height:{self.H}px; object-fit:cover; object-position:{pos};"
             self.clips.append(f'<{tag} id="{sid}" class="clip" src="{src}" data-start="{t}" data-duration="{d}" '
                               f'data-track-index="{self.trk}"{media} style="{st}" {"/" if img else ""}{end}>')
@@ -119,6 +132,12 @@ class Vlog:
         if speech:
             self.duck.append([t, t + d])
         self.t = t + d
+        return t
+
+    def drone(self, name, d, ms=0.3, tr="cut"):
+        """AI drone-style shot (tools/drone.py: depth + parallax camera move baked into the clip)."""
+        t = self.shot(f"dr_{name}_{'l' if self.land else 'p'}", ms, d, "none", vol=0, lay="crop", tr=tr)
+        self.sfx("whoosh", t + .05, .3)
         return t
 
     def photos(self, names, each, mv_cycle=("push", "pull", "panR", "panL")):
@@ -294,6 +313,7 @@ class Vlog:
   * {{ margin:0; padding:0; box-sizing:border-box; }}
   html, body {{ margin:0; width:{self.W}px; height:{self.H}px; overflow:hidden; background:#000; }}
   body {{ font-family:Montserrat, sans-serif; }}
+  .band {{ border-radius:28px; border:6px solid #fff; }}
   .fgw {{ position:absolute; top:0; height:1080px; overflow:hidden; visibility:hidden; box-shadow:0 0 60px rgba(0,0,0,.6); }}
   .strip {{ position:absolute; inset:0; overflow:hidden; }}
   .strip img {{ will-change:transform; }}
@@ -398,7 +418,7 @@ def hook(v, short=False):
         v.shot(k, ms, d, "push", vol=.35)
         v.sfx("shutter", v.t - d + .02, .25)
     v.title(t0, v.t - t0, "vlog cuti keluarga kami", "SAMBUT|*NEW *YEAR|KAT SINI!", size=124)
-    t = v.shot("fb_54482.jpg", 0, 3.0 if short else 4.0, "drone", img=True, tr="flash")
+    t = v.drone("aerial", 3.0 if short else 4.0, tr="flash")
     v.title(t + .2, (2.8 if short else 3.8), "welcome to", "MONKEYS|*CANOPY RESORT", sub="30.12.2026 &ndash; 1.1.2027", size=130)
 
 
@@ -417,7 +437,7 @@ def vlog(v):
     t = v.shot("c261230_181455", 0.2, 7.5, "still", vol=1.0, speech=True, tr="whip")
     v.label(t + .3, 3.0, "jalan-jalan petang")
     SUBS.get("181455", lambda v, t: None)(v, t)
-    v.shot("c261230_180337", 0.0, 4.5, "drone", vol=.2)
+    v.drone("garden", 4.5)
     v.shot("c261230_180802", 0.5, 4.0, "push", vol=.8)
     v.photos(["IMG_261230_180314.jpg", "IMG_261230_180546.jpg", "IMG_261230_180648.jpg",
               "IMG_261230_181022.jpg", "IMG_261230_181342.jpg", "IMG_261230_180734.jpg"], .75)
@@ -429,31 +449,32 @@ def vlog(v):
     v.shot("c261230_184139", 1.5, 4.5, "push", vol=.7)
     v.photos(["IMG_261230_184114.jpg", "IMG_261230_184153.jpg"], .9)
     # ---- infinity pool (drone-style)
-    t = v.shot("c261230_191351", 0.0, 5.0, "drone", vol=.25, tr="flash")
+    t = v.drone("pool", 5.0, tr="flash")
     v.chapter(t + .2, 3.8, "WAKTU SENJA", "KOLAM INFINITY")
-    v.shot("c261230_191359", 0.0, 3.5, "droneL", vol=.2)
-    v.shot("IMG_261230_191401.jpg", 0, 2.5, "drone", img=True, lay="crop")
+    v.drone("view", 3.5)
+    v.shot("c261230_191351", 0.0, 2.5, "push", vol=.25)
     t = v.shot("c261230_193404", 2.0, 2.5, "push", vol=.35)
     v.label(t + .1, 2.3, "mandi kolam malam")
-    v.shot("c261230_194542", 8.0, 2.6, "push", vol=.45)
     v.shot("c261230_194403", 9.5, 2.4, "pull", vol=.35)
     # ---- dinner: A'HAN THAI SEAFOOD
-    t = v.shot("c261231_195324", 0.0, 5.0, "droneL", vol=.25, tr="flash")
+    t = v.drone("cafe", 5.0, tr="flash")
     v.chapter(t + .2, 4.2, "MAKAN MALAM", "A'HAN THAI<br>SEAFOOD")
     t = v.shot("c261230_202104", 2.0, 3.6, "push", vol=.35)
     v.label(t + .1, 3.3, "cafe atas air")
     t = v.shot("c261230_202311", 0.0, 6.0, "still", vol=1.0, speech=True)
     SUBS.get("202311", lambda v, t: None)(v, t)
     t = v.shot("c261230_204107", 0.0, 3.6, "push", vol=.5)
-    v.info(t + .2, 6.8, "10", "makan kat A'HAN THAI SEAFOOD", "untuk tetamu yang stay kat resort")
-    v.shot("c261230_204208", 3.0, 3.4, "push", vol=.5)
+    v.info(t + .2, 6.2, "10", "makan kat A'HAN THAI SEAFOOD", "untuk tetamu yang stay kat resort")
     v.shot("c261230_204303", 12.0, 3.0, "pull", vol=.6)
+    t = v.shot("tl_211433_x2", 0.0, 4.0, "push", vol=0, lay="band")
+    v.label(t + .1, 3.8, "time-lapse: makan sekeluarga")
     t = v.shot("c261230_203856", 0.0, 6.0, "still", vol=1.0, speech=True)
     SUBS.get("203856", lambda v, t: None)(v, t)
+    v.shot("tl_211433_x2", 20.0, 3.0, "push", vol=0, lay="band")
     v.photos(["IMG_261230_203713.jpg", "IMG_261230_213426.jpg", "IMG_261230_213455.jpg",
-              "IMG_261230_213541.jpg", "IMG_261230_215234.jpg", "IMG_261230_215315.jpg"], .75)
+              "IMG_261230_213541.jpg", "IMG_261230_215234.jpg", "IMG_261230_215315.jpg"], .6)
     # ---- DAY 2: morning + activities
-    t = v.shot("c261231_102704", 0.0, 5.0, "drone", vol=.25, tr="flash")
+    t = v.drone("lake", 5.0, tr="flash")
     v.chapter(t + .2, 3.8, "DAY 2 &middot; 31 DIS", "SELAMAT PAGI!")
     t = v.shot("c241223_174927", 0.0, 2.4, "push", vol=0)
     v.info(t + 1.3, 6.2, "15", "SEMUA aktiviti berbayar", "untuk tetamu yang stay kat resort")
@@ -463,12 +484,12 @@ def vlog(v):
     v.shot("c261231_114401", 14.0, 3.8, "pull", vol=.6)
     v.photos(["IMG_261231_151956.jpg", "IMG_261231_152208.jpg", "IMG_261231_094139.jpg"], .85)
     # ---- NEW YEAR'S EVE
-    t = v.photos(["IMG_261231_200337.jpg", "IMG_261231_200618.jpg", "IMG_261231_200658.jpg",
-                  "IMG_261231_200822.jpg", "IMG_261231_200853.jpg", "IMG_261231_203812.jpg"], .6)
+    t = v.photos(["IMG_261231_200337.jpg", "IMG_261231_200658.jpg", "IMG_261231_203812.jpg",
+                  "IMG_261231_212526.jpg"], .9)
     v.chapter(t + .1, 3.4, "31 DIS &middot; MALAM", "MALAM TAHUN BARU")
     t = v.shot("IMG_261231_211417.jpg", 0, 2.2, "push", img=True, tr="whip")
     v.label(t + .1, 2.0, "Wonder Hills Year-End Festival")
-    v.shot("c261231_204008", 14.5, 4.5, "push", vol=.55)
+    v.shot("c261231_204008", 15.5, 4.5, "push", vol=.55)
     v.shot("c261231_204333", 0.0, 3.0, "panR", vol=.45)
     v.shot("c261231_211711", 20.5, 4.0, "push", vol=.65)
     v.photos(["IMG_261231_212525.jpg", "IMG_261231_212527.jpg", "IMG_261231_211701.jpg"], .7)
@@ -483,49 +504,60 @@ def vlog(v):
 
 
 def short(v):
-    hook(v, short=True)
-    t = v.shot("c241223_145026", 0, 1.8, "push", vol=.2, tr="whip")
-    v.chapter(t + .05, 2.8, "30 DIS &ndash; 1 JAN", "CUTI NEW YEAR")
-    v.shot("c261230_171126", 0.3, 1.6, "push", vol=.4)
-    v.shot("c261230_171304", 0.0, 2.0, "push", vol=.5)
-    v.shot("c261230_171304", 16.5, 1.8, "push", vol=.3)
-    v.shot("c261230_180337", 0.0, 3.0, "drone", vol=.2, tr="whip")
-    v.shot("c261230_181455", 20.0, 3.0, "pull", vol=.5)
-    v.photos(["IMG_261230_180314.jpg", "IMG_261230_180648.jpg", "IMG_261230_181342.jpg",
-              "IMG_261230_190257.jpg", "IMG_261230_180734.jpg", "IMG_261230_190231.jpg"], .55)
+    """1:30 highlight: only happy / lively moments, AI drone shots, family dinner time-lapse."""
+    t0 = v.shot(FW, 28.0, 2.0, "push", vol=.7, lay="crop")
+    for k, ms in [("c261231_204008", 16.0), ("c261230_181455", 30.3), ("c261231_211711", 21.0),
+                  ("c261231_114209", 9.0), ("c261230_202311", 7.0), ("c261230_180802", 1.0)]:
+        v.shot(k, ms, .55, "push", vol=.35)
+        v.sfx("shutter", v.t - .53, .25)
+    v.title(t0, v.t - t0, "vlog cuti keluarga kami", "SAMBUT|*NEW *YEAR|KAT SINI!", size=124)
+    t = v.drone("aerial", 3.4, tr="flash")
+    v.title(t + .2, 3.2, "welcome to", "MONKEYS|*CANOPY RESORT", sub="30.12.2026 &ndash; 1.1.2027", size=130)
+    t = v.shot("c241223_145026", 0, 1.6, "push", vol=.2, tr="whip")
+    v.chapter(t + .05, 2.6, "30 DIS &ndash; 1 JAN", "CUTI NEW YEAR")
+    v.shot("c261230_171126", 0.3, 1.5, "push", vol=.4)
+    v.shot("c261230_171126", 12.3, 1.5, "pull", vol=.4)
+    v.shot("c261230_171304", 0.0, 1.8, "push", vol=.5)
+    v.drone("garden", 3.0, tr="whip")
+    v.shot("c261230_181455", 29.0, 3.2, "push", vol=.7)
+    v.photos(["IMG_261230_180314.jpg", "IMG_261230_180648.jpg", "IMG_261230_190257.jpg",
+              "IMG_261230_180734.jpg", "IMG_261230_190231.jpg", "IMG_261230_181342.jpg"], .5)
     v.shot("c261230_180802", 0.5, 2.2, "push", vol=.7)
-    v.shot("c261230_184139", 1.5, 2.6, "push", vol=.6)
-    t = v.shot("c261230_191351", 0.0, 3.6, "drone", vol=.2, tr="flash")
-    v.label(t + .2, 3.2, "kolam infinity")
-    v.shot("c261230_194542", 8.0, 2.2, "push", vol=.4)
-    v.shot("c261230_193404", 2.0, 1.8, "pull", vol=.3)
-    t = v.shot("c261231_195324", 0.0, 3.2, "droneL", vol=.2, tr="flash")
-    v.chapter(t + .15, 3.0, "CAFE ATAS AIR", "A'HAN THAI<br>SEAFOOD")
-    v.shot("c261230_202104", 2.0, 2.0, "push", vol=.3)
-    v.shot("c261230_202311", 5.5, 2.8, "still", vol=.8)
-    t = v.shot("c261230_204107", 0.0, 2.4, "push", vol=.4)
-    v.info(t + .1, 4.6, "10", "makan kat A'HAN THAI SEAFOOD", "untuk tetamu yang stay kat resort")
-    v.shot("c261230_204303", 12.0, 2.4, "pull", vol=.5)
-    v.photos(["IMG_261230_213541.jpg", "IMG_261230_215315.jpg", "IMG_261230_213455.jpg"], .55)
-    v.shot("c261231_102704", 0.0, 3.0, "drone", vol=.2, tr="flash")
+    v.shot("c261230_184139", 1.5, 2.3, "push", vol=.6)
+    t = v.drone("pool", 2.9, tr="flash")
+    v.label(t + .2, 2.6, "kolam infinity")
+    v.drone("view", 2.3)
+    v.photos(["IMG_261230_203713.jpg"], 2.0)
+    t = v.drone("cafe", 3.0, tr="flash")
+    v.chapter(t + .15, 2.8, "CAFE ATAS AIR", "A'HAN THAI<br>SEAFOOD")
+    v.shot("c261230_202104", 2.0, 1.6, "push", vol=.3)
+    v.shot("c261230_202311", 6.5, 2.6, "still", vol=.8)
+    t = v.shot("tl_211433_x2", 0.0, 3.2, "push", vol=0, lay="band")
+    v.label(t + .1, 3.0, "time-lapse: makan sekeluarga")
+    t = v.shot("c261230_204107", 0.0, 2.2, "push", vol=.4)
+    v.info(t + .1, 3.0, "10", "makan kat A'HAN THAI SEAFOOD", "untuk tetamu yang stay kat resort")
+    v.shot("tl_211433_x2", 20.0, 3.0, "push", vol=0, lay="band")
+    t = v.drone("lake", 3.0, tr="flash")
+    v.label(t + .2, 2.6, "pagi hari kedua")
     t = v.shot("c241223_174927", 0.0, 1.8, "push", vol=0)
     v.info(t + 1.0, 4.6, "15", "SEMUA aktiviti berbayar", "untuk tetamu yang stay kat resort")
     v.shot("c261231_114209", 3.0, 2.0, "push", vol=.4)
     v.shot("c261231_114209", 12.0, 1.8, "push", vol=.4)
     v.shot("c261231_114401", 14.0, 2.4, "pull", vol=.5)
-    t = v.photos(["IMG_261231_200618.jpg", "IMG_261231_200658.jpg", "IMG_261231_200853.jpg"], .5)
+    t = v.shot("IMG_261231_211417.jpg", 0, 2.4, "push", img=True, tr="whip")
     v.chapter(t + .05, 2.6, "31 DIS", "MALAM TAHUN BARU")
-    v.shot("c261231_204008", 14.5, 3.0, "push", vol=.5)
-    v.shot("c261231_204333", 0.0, 1.8, "panR", vol=.4)
-    v.shot("c261231_211711", 20.5, 2.6, "push", vol=.6)
-    v.photos(["IMG_261231_212525.jpg", "IMG_261231_212527.jpg", "IMG_261231_211701.jpg"], .45)
+    v.photos(["IMG_261231_200658.jpg", "IMG_261231_212526.jpg"], .55)
+    v.shot("c261231_211317", 8.5, 2.0, "push", vol=.5)
+    v.shot("c261231_204008", 15.5, 3.0, "push", vol=.5)
+    v.shot("c261231_211711", 20.5, 2.4, "push", vol=.6)
+    v.photos(["IMG_261231_212525.jpg", "IMG_261231_212527.jpg"], .45)
     t = v.shot("c261231_211859", 1.0, 3.2, "push", vol=.5)
     v.sfx("riser", t + 3.2 - 3.0, .3)
     v.countdown(t + 3.2 - 2.4)
-    t = v.shot(FW, 16.0, 8.0, "pull", vol=1.0, tr="flash", lay="crop")
-    v.hny(t + .15, 6.2)
-    t = v.shot("IMG_261230_180648.jpg", 0, 5.2, "push", img=True, tr="fade")
-    v.end(t + .15, 5.0)
+    t = v.shot(FW, 16.0, 7.2, "pull", vol=1.0, tr="flash", lay="crop")
+    v.hny(t + .15, 6.0)
+    t = v.shot("IMG_261230_180648.jpg", 0, 4.8, "push", img=True, tr="fade")
+    v.end(t + .15, 4.6)
 
 
 # speech subtitles, filled in from the transcripts (see tools/subs.py output) ------------------------------------------
